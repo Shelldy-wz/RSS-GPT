@@ -58,3 +58,12 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [请立即更新你的 iPhone！仅打开网页就可能被入侵，恶意代码已波及全球 178 家机构的网站](https://www.appinn.com/iphone-web-attacks-coruna-darksword/)
 append_entries: 2
 Finish: 2026-11-28 08:50:54.986013
+------------------------------------------------------
+Started: 2026-11-29 08:31:27.527926
+Existing_entries: 14
+Fetching from https://www.appinn.com/feed/
+Token length: 3740
+Summarized using deepseek-v4.1-flash-1017
+Append: [Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存](https://www.appinn.com/strata-0-2-23/)
+append_entries: 1
+Finish: 2026-11-29 08:32:37.208446

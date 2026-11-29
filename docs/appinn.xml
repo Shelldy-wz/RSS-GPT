@@ -5,12 +5,347 @@
 <link>https://www.appinn.com</link>
 
 <item>
+<title>Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存</title>
+<link>https://www.appinn.com/strata-0-2-23/</link>
+<guid>https://www.appinn.com/strata-0-2-23/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：Strata 0.2.23、Inkling-2-Mini、SQ-20 v2、DFlash 2、本地推理<br><br>总结: 0.2.23更新双引擎/两GGUF/SQ-20 v2/DFlash 2，需分引擎；Inkling-2-Mini：Apache 2.0，26.4B/5.4B激活/20GB，图文、思考、工具、Agent、编程、1M上下文；提示词提速；智力同Qwen3.8-27B，部分编程更强，激活约1/5；五版本按显存选；3090为94 tokens/s；v2降速且Agent骤降，建议暂留旧版；开源免费跨平台。 <div>
+<p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">青小蛙最近一直在使用的本地大模型推理工具 <a href="https://www.appinn.com/tag/strata/">Strata</a> 又更新了。</p>
+
+
+
+<p class="wp-block-paragraph">最新的 <strong>Strata 0.2.23</strong> 继续优化了推理性能，尤其是对新模型 <strong>Inkling-2-Mini</strong> 的支持。这个模型拥有 264 亿参数，综合能力接近 Qwen3.8-27B，原始权重只有约 20GB，使用一张 RTX 3060 12GB 就能在显存中完整运行量化版本，24GB 显卡则可以运行无损精度版本。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存 1" class="wp-image-61167" src="https://www.appinn.com/wp-content/uploads/2026/11/Copy-of-appinn-homework-2026-11-29T161753.227.jpg" title="Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存 1" /></figure>
+
+
+
+<h2 class="wp-block-heading">Strata 0.2.23 更新了什么？</h2>
+
+
+
+<p class="wp-block-paragraph">这次更新的主要内容包括：</p>
+
+
+
+<ul class="wp-block-list">
+<li>Strata 图形界面及命令行工具更新至 0.2.23。</li>
+
+
+
+<li>Qwen 推理引擎更新至 0.1.70，修复 Windows 下的启动崩溃问题。</li>
+
+
+
+<li>NVIDIA Inkling 推理引擎更新至 0.1.71。</li>
+
+
+
+<li>为 Inkling-2-Mini 新增 GSQ-RCO IQ3_S、Unsloth UD-Q4_K_XL 两种 GGUF 量化版本。</li>
+
+
+
+<li>更新原生无损模型 SQ-20 至 v2。</li>
+
+
+
+<li>使用 DFlash 2 推测解码器替代此前的 DSpark。</li>
+
+
+
+<li>大幅提升 Inkling-2-Mini IQ3_S 版本的提示词处理速度。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">注意：从这个版本开始，Strata 单独提供了针对 Inkling-2-Mini 模型的引擎文件，并且版本号也不同了，如果你同时使用 Qwen-Flash-Next 和 Inkling-2-Mini，则需要两份引擎了。</p>
+
+
+
+<h2 class="wp-block-heading">Inkling-2-Mini 是什么？</h2>
+
+
+
+<p class="wp-block-paragraph">Inkling-2-Mini 是 Thinking Machines Lab 发布的一款开放权重大模型，采用 Apache 2.0 许可证。Thinking Machines Lab 是由前 OpenAI 首席技术官 Mira Murati 创立的人工智能公司。</p>
+
+
+
+<p class="wp-block-paragraph">Inkling-2-Mini 的主要特点：</p>
+
+
+
+<ul class="wp-block-list">
+<li>264 亿总参数，34 亿激活参数，循环计算后等效激活 54 亿参数</li>
+
+
+
+<li>原始模型权重约 20GB</li>
+
+
+
+<li>支持文字、图片输入</li>
+
+
+
+<li>支持思考模式、工具调用、Agent、编程</li>
+
+
+
+<li>支持最高 100 万 tokens 上下文</li>
+
+
+
+<li>原生采用 NVFP4 与 MXFP8 混合精度</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">这个模型采用了一种比较有意思的循环 Transformer 架构，通过重复使用部分模型层，在不增加相应模型权重的情况下，增加每个 token 的计算深度。</p>
+
+
+
+<p class="wp-block-paragraph">简单来说，就是让同一批模型权重多工作几次，从而在控制模型体积的同时提升模型能力。</p>
+
+
+
+<p class="wp-block-paragraph">对于本地大模型用户来说，这种设计非常有吸引力。</p>
+
+
+
+<p class="wp-block-paragraph">其中，开发者公布了 Inkling-2-Mini IQ3_S 在不同设备上处理 4096 tokens 提示词的速度变化：</p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>设备</th><th>优化前</th><th>优化后</th><th>提升</th></tr><tr><td>RTX 4090</td><td>1360</td><td>3721</td><td>174%</td></tr><tr><td>DGX Spark</td><td>753</td><td>1450</td><td>93%</td></tr><tr><td>RTX A6000</td><td>315</td><td>1887</td><td>499%</td></tr><tr><td>Olares One</td><td>1088</td><td>2395</td><td>120%</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">RTX A6000 的提示词处理速度直接变成了原来的近 6 倍。</p>
+
+
+
+<h2 class="wp-block-heading">与 Qwen3.8-27B 相比怎么样？</h2>
+
+
+
+<p class="wp-block-paragraph">Thinking Machines Lab 在发布 Inkling-2-Mini 时，直接将它与 Qwen3.8-27B 进行了对比。</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><th>测试项目</th><th>Inkling-2-Mini</th><th>Qwen3.8-27B</th></tr><tr><td>总参数</td><td>26.4B</td><td>27B</td></tr><tr><td>等效激活参数</td><td>5.4B</td><td>27B</td></tr><tr><td>Artificial Analysis 智力指数 v5.0</td><td>20.1</td><td>20.1</td></tr><tr><td>FrontierCode v2.0</td><td><strong>15.1%</strong></td><td>14.9%</td></tr><tr><td>DeepSWE v1.1</td><td><strong>48.2%</strong></td><td>42.2%</td></tr><tr><td>Terminal Bench v4.0</td><td>5.6%</td><td>5.6%</td></tr><tr><td>Terminal Bench v2.1</td><td>71.6%</td><td><strong>73.0%</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">两者的综合智力指数完全相同，在部分编程测试中，Inkling-2-Mini 甚至超过了 Qwen3.8-27B。而 Inkling-2-Mini 每次生成 token 时的等效激活参数，只有 Qwen3.8-27B 的五分之一左右。</p>
+
+
+
+<p class="wp-block-paragraph">这意味着它有机会以更低的计算开销，获得接近同规模稠密模型的能力。</p>
+
+
+
+<h2 class="wp-block-heading">Strata 提供了五种 Inkling-2-Mini</h2>
+
+
+
+<p class="wp-block-paragraph">目前，Strata 0.2.23 提供了五种不同的 Inkling-2-Mini 模型版本：</p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>模型</th><th>权重体积</th><th>特点</th></tr><tr><td>SQ-20 v2</td><td>19.37GB</td><td>原始精度、无损</td></tr><tr><td>SQ-15</td><td>14.35GB</td><td>高质量、较低显存占用</td></tr><tr><td>SQ-10</td><td>10.47GB</td><td>低显存、高速度</td></tr><tr><td>GSQ-RCO IQ3_S</td><td>11.43GB</td><td>3.5-bit GGUF 量化</td></tr><tr><td>UD-Q4_K_XL</td><td>17.63GB</td><td>Unsloth 动态量化</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">其中 SQ-20、SQ-15、SQ-10 是 Strata 提供的原生 <code>.strata</code> 格式模型，另外两个则是比较常见的 GGUF 格式。</p>
+
+
+
+<p class="wp-block-paragraph">对于拥有 24GB 显存的用户，推荐使用 SQ-20，它能够无损保留原始模型权重的精度。</p>
+
+
+
+<p class="wp-block-paragraph">12GB 显存的用户可以考虑 SQ-10 或 IQ3_S。</p>
+
+
+
+<p class="wp-block-paragraph">而对于只有 4～8GB 显存的用户，也可以通过 Strata 的显存与系统内存混合运行方式，尝试 SQ-10。</p>
+
+
+
+<h2 class="wp-block-heading">实测：一张 RTX 3090，94 tokens/s</h2>
+
+
+
+<p class="wp-block-paragraph">青小蛙在自己的老电脑上进行了测试：</p>
+
+
+
+<ul class="wp-block-list">
+<li>CPU：Intel Core i7-5820K</li>
+
+
+
+<li>内存：48GB</li>
+
+
+
+<li>显卡：RTX 3090 24GB</li>
+
+
+
+<li>系统：Windows 10</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">11 月 26 日，使用 Strata 0.2.22 运行 Inkling-2-Mini SQ-20，开启思考模式，设置 512K 上下文，得到了以下成绩：</p>
+
+
+
+<ul class="wp-block-list">
+<li>文字生成速度：94 tokens/s</li>
+
+
+
+<li>提示词处理速度：1341.2 tokens/s</li>
+
+
+
+<li>首 token 延迟：458ms</li>
+
+
+
+<li>综合质量评分：78.0</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">作为参考，同一台电脑运行 Qwen3.8-Flash-Next IQ3_S 时，生成速度为 40.2 tokens/s，提示词处理速度为 156.8 tokens/s，综合质量评分为 83.5。</p>
+
+
+
+<p class="wp-block-paragraph">Inkling-2-Mini 的生成速度是其 2.3 倍，提示词处理速度是其 8.6 倍。</p>
+
+
+
+<p class="wp-block-paragraph">当然，这两个模型的规模、架构和综合能力都有差异，这里的数据纯粹用来展示生成速度。</p>
+
+
+
+<h2 class="wp-block-heading">新版 SQ-20 v2 怎么样？</h2>
+
+
+
+<p class="wp-block-paragraph">Strata 0.2.23 更新了 SQ-20 的模型文件布局，采用 16 KiB 对齐，同时使用 DFlash 2 推测解码器替代此前的 DSpark。</p>
+
+
+
+<p class="wp-block-paragraph">已经安装 SQ-20 的用户，会在 Strata 中看到模型更新提示。由于模型文件布局发生变化，需要重新下载约 20GB 的模型文件。</p>
+
+
+
+<p class="wp-block-paragraph">青小蛙也在第一时间更新了 SQ-20 v2，并使用最新的 0.1.71 推理引擎，分别测试了 512K 和 256K 上下文。</p>
+
+
+
+<p class="wp-block-paragraph">结果有些出乎意料。</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><th>测试项目</th><th>旧版 512K</th><th>v2 512K</th><th>v2 256K</th></tr><tr><td>生成速度（tokens/s）</td><td><strong>94.0</strong></td><td>67.8</td><td>78.6</td></tr><tr><td>提示词处理（tokens/s）</td><td>1341.2</td><td>1118.9</td><td><strong>1455.9</strong></td></tr><tr><td>首 token 延迟（ms）</td><td>458</td><td>556</td><td><strong>421</strong></td></tr><tr><td>综合质量</td><td><strong>78.0</strong></td><td>65.8</td><td>67.0</td></tr><tr><td>Agent</td><td><strong>74.1</strong></td><td>17.8</td><td>16.9</td></tr><tr><td>编程</td><td>79.4</td><td><strong>82.4</strong></td><td>77.2</td></tr><tr><td>角色扮演</td><td>80.4</td><td>80.3</td><td><strong>91.2</strong></td></tr><tr><td>研究</td><td>78.1</td><td><strong>82.8</strong></td><td>82.6</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">在相同的 512K 上下文设置下，新版生成速度下降了约 28%。</p>
+
+
+
+<p class="wp-block-paragraph">将上下文缩短至 256K 后，提示词处理速度超过了旧版，首 token 延迟也有所降低，但生成速度依旧没有恢复。</p>
+
+
+
+<p class="wp-block-paragraph">最让青小蛙意外的是 Agent 评分，从此前的 74.1 分跌至不足 18 分，而编程、角色扮演、研究能力并未出现类似的下降。</p>
+
+
+
+<p class="wp-block-paragraph">目前还不清楚是新版推理引擎、DFlash 2、工具调用兼容性，还是测试本身的问题。</p>
+
+
+
+<p class="wp-block-paragraph">所以，已经在使用旧版 SQ-20 的用户，可以暂时保留旧版模型和推理引擎，等进一步测试。</p>
+
+
+
+<p class="wp-block-paragraph">测试结果：</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://llm-bench.io/benchmarks/cmx1jbm7603mi01lmdsixmlrm" rel="noopener" target="_blank">SQ-20 v2 512K 测试</a></li>
+
+
+
+<li><a href="https://llm-bench.io/benchmarks/cmx1jvmq803mp01lml6g6t13v" rel="noopener" target="_blank">SQ-20 v2 256K 测试</a></li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">老显卡也能跑</h2>
+
+
+
+<p class="wp-block-paragraph">Strata 开发者还公布了一批不同硬件运行 Inkling-2-Mini 的测试结果：</p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>显卡</th><th>生成速度</th></tr><tr><td>RTX 5090</td><td>360.5 tokens/s（聊天）</td></tr><tr><td>RTX 5060 Ti 16GB</td><td>260.7 tokens/s（代码）</td></tr><tr><td>RTX 5070 12GB</td><td>96.9～119.5 tokens/s</td></tr><tr><td>RTX 5060 8GB</td><td>32.5～41.2 tokens/s</td></tr><tr><td>Tesla V100 32GB</td><td>135.6 tokens/s（JSON）</td></tr><tr><td>Tesla P100 16GB</td><td>45.1 tokens/s（计数）</td></tr><tr><td>Apple M5 Max</td><td>131.3 tokens/s（代码）</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://github.com/Niko1221/Strata" rel="noopener" target="_blank">Strata 官网</a></li>
+
+
+
+<li><a href="https://thinkingmachines.ai/news/inkling-2-mini/" rel="noopener" target="_blank">Inkling-2-Mini 模型介绍</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Strata 开源免费，支持 Windows、macOS、Linux。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/strata-0-2-23/</p>
+
+
+
+<p class="wp-block-paragraph">最后感慨一下，青小蛙在使用 llm-bench 进行基准测试时，能明显感觉到 Qwen-Flash-Next 与 Inkling-2-Mini 的速度差异，前者需要等待很长一段时间，而后者不到1分钟就能完成测速，用户体验差异太明显了，谁不喜欢更快的呢。</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/strata-macos-35b-model/" rel="bookmark" title="Permanent Link: Strata 现已支持 macOS，还能运行更轻量的 Qwen3.6-35B-A3B 大模型了">Strata 现已支持 macOS，还能运行更轻量的 Qwen3.6-35B-A3B 大模型了</a></li><li><a href="https://www.appinn.com/strata-0-2-10/" rel="bookmark" title="Permanent Link: Strata 0.2.10 发布：本地 AI 大模型继续提速，默认使用 DFlash2 降低显存需求，8GB 显卡也能开启 128K 上下文">Strata 0.2.10 发布：本地 AI 大模型继续提速，默认使用 DFlash2 降低显存需求，8GB 显卡也能开启 128K 上下文</a></li><li><a href="https://www.appinn.com/splash-1-4/" rel="bookmark" title="Permanent Link: 卷起来了！昨天 Strata 刚升级，今天 Splash 1.4 就宣布快了 30%">卷起来了！昨天 Strata 刚升级，今天 Splash 1.4 就宣布快了 30%</a></li><li><a href="https://www.appinn.com/strata-0-2-7/" rel="bookmark" title="Permanent Link: Strata 0.2.8 发布：取消默认开启的 12GB 及以下显存加速功能，RTX 3060 生成代码快了 37%｜支持 NVIDIA DGX Spark">Strata 0.2.8 发布：取消默认开启的 12GB 及以下显存加速功能，RTX 3060 生成代码快了 37%｜支持 NVIDIA DGX Spark</a></li><li><a href="https://www.appinn.com/strata-0-2-18/" rel="bookmark" title="Permanent Link: Strata 0.2.18 新增 220B 开源大模型 Hy4-Flash，门槛上涨至 64GB 内存">Strata 0.2.18 新增 220B 开源大模型 Hy4-Flash，门槛上涨至 64GB 内存</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/strata-0-2-23/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/strata-0-2-23/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 08:19:18 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 08:19:18 +0000</pubDate>
+</item>
+
+<item>
 <title>10 款热门开源项目｜旧手机当控制面板，Mac 刘海变文件架</title>
 <link>https://www.appinn.com/open-source-roundup-20261128/</link>
 <guid>https://www.appinn.com/open-source-roundup-20261128/</guid>
 <content:encoded><![CDATA[
 <div> 关键词：外设电量、本地纪要、刘海暂存、容器域名、多源下载
-<br><br>总结: 1.BatteryHubX显外设电量；2.Yogurt本地转写生纪要并导MD；3.ILoveNotch刘海暂存截图可预览/隔空投送；4.Kiri为Docker容器配本地域名；5.OpenMotion依参考视频生可编辑动效并导MP4；6.Ghost-Downloader-3统一下载文件/BT/视频及字幕；7.AutoClip长视频选片段裁竖屏加字幕；8.PhoneBox闲置安卓机做桌面控制面板，切OBS、免Root；9.Mika虚拟屏后台看群聊摘要，需Android12+；10.AFFiNE文档白板同区、离线/自托管。 <div>
+<br /><br />总结: 1.BatteryHubX显外设电量；2.Yogurt本地转写生纪要并导MD；3.ILoveNotch刘海暂存截图可预览/隔空投送；4.Kiri为Docker容器配本地域名；5.OpenMotion依参考视频生可编辑动效并导MP4；6.Ghost-Downloader-3统一下载文件/BT/视频及字幕；7.AutoClip长视频选片段裁竖屏加字幕；8.PhoneBox闲置安卓机做桌面控制面板，切OBS、免Root；9.Mika虚拟屏后台看群聊摘要，需Android12+；10.AFFiNE文档白板同区、离线/自托管。 <div>
 <figure class="wp-block-image size-full"><img alt="桌上的笔记本、无线鼠标和当作控制面板使用的旧手机" src="https://eucf.appinn.net/wp-content/uploads/2026/11/open-source-roundup-20261128.jpg" title="10 款热门开源项目｜旧手机当控制面板，Mac 刘海变文件架 1" /></figure>
 
 
@@ -153,7 +488,6 @@
 <a href="https://www.appinn.com/open-source-roundup-20261128/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/open-source-roundup-20261128/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Sat, 28 Nov 2026 07:28:18 +0000</pubDate>
-<pubDate>Sat, 28 Nov 2026 07:28:18 +0000</pubDate>
 </item>
 <item>
 <title>请立即更新你的 iPhone！仅打开网页就可能被入侵，恶意代码已波及全球 178 家机构的网站</title>
@@ -161,7 +495,7 @@
 <guid>https://www.appinn.com/iphone-web-attacks-coruna-darksword/</guid>
 <content:encoded><![CDATA[
 <div> Coruna、DarkSword、Optimizely、旧版iOS、更新
-<br><br>总结: ①Coruna、DarkSword令旧版iOS打开网页即中招。②11月16日Optimizely脚本被篡改，1611份中188份、178家机构受影响，含BBC、CNN、Zoom、Salesforce、GitLab、宜家、汇丰；可换加密货币地址、收集银行卡资料并攻击旧iOS。③已清除复查，截至11月25无感染报告。④Coruna影响iOS13–17.2.1，DarkSword影响18.4–18.7；苹果已警告并修复，杜罗夫提醒更新。⑤按机型升最新小版本：iPhone11+ 27.2.1/26.7.3，XS/XR 18.7.12，8/X 16.7.16，6s/7/SE1 15.8.8；iOS13/14先升至少15，不升少用。 <div>
+<br /><br />总结: ①Coruna、DarkSword令旧版iOS打开网页即中招。②11月16日Optimizely脚本被篡改，1611份中188份、178家机构受影响，含BBC、CNN、Zoom、Salesforce、GitLab、宜家、汇丰；可换加密货币地址、收集银行卡资料并攻击旧iOS。③已清除复查，截至11月25无感染报告。④Coruna影响iOS13–17.2.1，DarkSword影响18.4–18.7；苹果已警告并修复，杜罗夫提醒更新。⑤按机型升最新小版本：iPhone11+ 27.2.1/26.7.3，XS/XR 18.7.12，8/X 16.7.16，6s/7/SE1 15.8.8；iOS13/14先升至少15，不升少用。 <div>
 <p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">目前爆出两套攻击工具：<strong>Coruna</strong>、<strong>DarkSword</strong>，旧版 iOS 中，只需要打开包含恶意代码的网页，就可能中招。</p>
 
 
@@ -292,9 +626,7 @@
 <a href="https://www.appinn.com/iphone-web-attacks-coruna-darksword/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/iphone-web-attacks-coruna-darksword/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Sat, 28 Nov 2026 01:09:25 +0000</pubDate>
-<pubDate>Sat, 28 Nov 2026 01:09:25 +0000</pubDate>
 </item>
-
 <item>
 <title>NodeWarden – 不用服务器，在 Cloudflare 上免费自建密码管理器【续】</title>
 <link>https://www.appinn.com/nodewarden-update-1/</link>

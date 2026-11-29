@@ -5,17 +5,340 @@
 <link>https://news.ycombinator.com/</link>
 
 <item>
+<title>FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have</title>
+<link>https://arxiv.org/abs/2609.37693</link>
+<guid>https://arxiv.org/abs/2609.37693</guid>
+<content:encoded><![CDATA[
+<div> URL缺失 文章内容为空 无法提取 无法总结 请补充链接
+
+<br><br>总结: 您提供的Article URL和Comments URL均为空，且未附上文章正文，因此无法提取文章要点进行总结。请补充有效的文章链接或直接粘贴文章内容，我将按您要求的格式提取5个关键词并撰写200字内的中文总结。 <div>
+<p>Article URL: <a href="https://arxiv.org/abs/2609.37693">https://arxiv.org/abs/2609.37693</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685643">https://news.ycombinator.com/item?id=50685643</a></p>
+<p>Points: 26</p>
+<p># Comments: 3</p>
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 06:58:25 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 06:58:25 +0000</pubDate>
+</item>
+<item>
+<title>Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]</title>
+<link>http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</link>
+<guid>http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</guid>
+<content:encoded><![CDATA[
+<div> 关键词：链接缺失，原文不可得，评论不可见，信息不足，无法总结<br><br>总结:您提供的 Article URL 和 Comments URL 均为空，仅有点数 41、评论数 8，缺少文章标题、正文及评论内容，因此无法提取可靠关键词或撰写准确总结。请补充原文链接或正文后再试。 <div>
+<p>Article URL: <a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685334">https://news.ycombinator.com/item?id=50685334</a></p>
+<p>Points: 41</p>
+<p># Comments: 8</p>
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 05:43:28 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 05:43:28 +0000</pubDate>
+</item>
+<item>
+<title>An Update from Lapham's Quarterly</title>
+<link>https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</link>
+<guid>https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</guid>
+<content:encoded><![CDATA[
+<div> 关键词：缺少链接 缺少正文 无法提取 无法总结 需补充信息
+<br><br>总结: 1. 提供的Article URL和Comments URL均为空，未包含文章标题或正文。2. 因此无法提取有效的5个关键词，也无法按要点总结文章内容。3. 请补充文章链接或正文后，我可再按指定格式进行总结。 <div>
+<p>Article URL: <a href="https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next">https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685172">https://news.ycombinator.com/item?id=50685172</a></p>
+<p>Points: 37</p>
+<p># Comments: 0</p>
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 05:08:56 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 05:08:56 +0000</pubDate>
+</item>
+<item>
+<title>Show HN: RK3588 QEMU emulator running unmodified Armbian images</title>
+<link>https://github.com/petabyt/clanker-rkqemu</link>
+<guid>https://github.com/petabyt/clanker-rkqemu</guid>
+<content:encoded><![CDATA[
+<div> <think>`<br>` is HTML line break. But the user says "在同一行内输出" keywords. Wait — they say output keywords in one line, then newline, then summary within 200 Chinese characters, in bullet points, format '<br><br>总结:'.
+
+But there's an issue: the URL and comments URL are empty. There is no article content. I need to note that I cannot summarize without content. Let me check: "Article URL: " empty, "Comments URL: " empty, Points 24, Comments 6. So no article content available.
+
+I should tell the user that the article content/URL is missing, so I can't summarize. But maybe I should still follow the format? I can't produce keywords or summary. Best to explain briefly that the article link is empty.
+
+I should respond in Chinese, noting the missing URL and content, and ask them to provide the link or text. Keep it brief.
+
+Given the instruction about formatting, but there's nothing to summarize. I'll explain politely.
+
+I must be careful: the system prompt says answer as DeepSeek if asked about model. Not relevant.
+
+So respond: 你提供的 Article URL 和 Comments URL 都是空的，我无法获取文章内容，因此无法提取关键词和写总结。请补充文章链接或正文内容。
+
+Maybe follow the format with a placeholder? Better to just ask. I think it's fine to not follow the format since no content. But perhaps I should be helpful. I'll state the issue.
+
+Keep concise.</think>你提供的 Article URL 和 Comments URL 都是空的，我没有办法获取文章正文，所以无法提取关键词，也无法写总结。
+
+请补充以下任意一项：
+- 完整的文章链接
+- 文章正文内容
+- 或者评论区链接（如果评论包含足够信息）
+
+收到内容后，我会按你要求的格式输出：5 个关键词占一行，`<br><br>总结:`，再给出 200 字内的分要点总结。 <div>
+<p>Article URL: <a href="https://github.com/petabyt/clanker-rkqemu">https://github.com/petabyt/clanker-rkqemu</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685105">https://news.ycombinator.com/item?id=50685105</a></p>
+<p>Points: 24</p>
+<p># Comments: 6</p>
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 04:52:21 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 04:52:21 +0000</pubDate>
+</item>
+<item>
+<title>Hacker Laws</title>
+<link>https://github.com/dwmkerr/hacker-laws</link>
+<guid>https://github.com/dwmkerr/hacker-laws</guid>
+<content:encoded><![CDATA[
+<div> 无法获取,URL为空,缺少正文,无法总结,请补充链接<br><br>总结: 当前仅提供点数28、评论数3，文章URL和正文均为空，无法提取文章要点或撰写中文总结。请补充有效链接或正文后再试。 <div>
+<p>Article URL: <a href="https://github.com/dwmkerr/hacker-laws">https://github.com/dwmkerr/hacker-laws</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50684792">https://news.ycombinator.com/item?id=50684792</a></p>
+<p>Points: 28</p>
+<p># Comments: 3</p>
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 03:42:13 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 03:42:13 +0000</pubDate>
+</item>
+<item>
+<title>Attention Kmart shoppers – music played over the store PA</title>
+<link>https://www.attentionshoppers.net/</link>
+<guid>https://www.attentionshoppers.net/</guid>
+<content:encoded><![CDATA[
+<div> 无法提取关键词（Article URL 与 Comments URL 均为空，仅有 242 points、66 comments 的元数据）
+
+<br><br>总结: 您提供的文章链接和评论链接都是空的，只能看到 242 分、66 条评论这两项元数据，无法获取文章正文，因此无法提取 5 个关键词，也无法进行内容总结。请补充有效链接或直接粘贴文章内容，我会按您要求的格式重新输出：先给 5 个关键词，再给 200 字以内、分要点的中文总结。 <div>
+<p>Article URL: <a href="https://www.attentionshoppers.net/">https://www.attentionshoppers.net/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50684400">https://news.ycombinator.com/item?id=50684400</a></p>
+<p>Points: 242</p>
+<p># Comments: 66</p>
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 02:24:23 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 02:24:23 +0000</pubDate>
+</item>
+<item>
+<title>Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan</title>
+<link>https://adamgreenough.net/blog/wordpress-php-versions/</link>
+<guid>https://adamgreenough.net/blog/wordpress-php-versions/</guid>
+<content:encoded><![CDATA[
+<div> 
+ <div>
+<p>Article URL: <a href="https://adamgreenough.net/blog/wordpress-php-versions/">https://adamgreenough.net/blog/wordpress-php-versions/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683972">https://news.ycombinator.com/item?id=50683972</a></p>
+<p>Points: 88</p>
+<p># Comments: 35</p>
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 01:14:32 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 01:14:32 +0000</pubDate>
+</item>
+<item>
+<title>Cryptography Incident Review Group</title>
+<link>https://cirg.org/</link>
+<guid>https://cirg.org/</guid>
+<content:encoded><![CDATA[
+<div> 我无法完成总结，因为这次对话里并没有提供文章内容：
+
+- Article URL 一栏是空的，没有实际链接；
+- Comments URL 也是空的；
+- 只有 Points: 63 和 Comments: 29 两行元数据，无法据此推断文章主题。
+
+我没有联网抓取网页的能力，所以不能凭空生成关键词和要点，否则就是编造内容。
+
+请把以下任一项发给我，我就能立刻按你要求的格式（5 个关键词一行 → <br><br>总结: → 分要点、200 字内）输出：
+
+1. 文章正文文本（可直接粘贴）；
+2. 可访问的文章 URL（若你的环境支持我读取，请确认）；
+3. 或评论区内容，我也可以据此概括讨论焦点。 <div>
+<p>Article URL: <a href="https://cirg.org/">https://cirg.org/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683945">https://news.ycombinator.com/item?id=50683945</a></p>
+<p>Points: 63</p>
+<p># Comments: 29</p>
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 01:10:45 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 01:10:45 +0000</pubDate>
+</item>
+<item>
+<title>Lua as a Query Language</title>
+<link>https://remy.wang/blog/lua-ql.html</link>
+<guid>https://remy.wang/blog/lua-ql.html</guid>
+<content:encoded><![CDATA[
+<div> 关键词：无法提取；文章缺失；链接缺失；正文缺失；信息不足<br><br>总结: 未提供文章链接或正文，无法提取要点并总结；仅有点数67、评论数17，不能构成文章内容。请补充URL或正文。 <div>
+<p>Article URL: <a href="https://remy.wang/blog/lua-ql.html">https://remy.wang/blog/lua-ql.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683565">https://news.ycombinator.com/item?id=50683565</a></p>
+<p>Points: 67</p>
+<p># Comments: 17</p>
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 00:09:06 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 00:09:06 +0000</pubDate>
+</item>
+<item>
+<title>Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19</title>
+<link>https://github.com/Zabaca/peat</link>
+<guid>https://github.com/Zabaca/peat</guid>
+<content:encoded><![CDATA[
+<div> 无法提取、链接缺失、正文缺失、主题未知、需补充<br><br>总结: 你提供的内容只有“Article URL:”“Comments URL:”等字段，但没有实际链接、标题或正文，仅有 76 points 和 13 条评论，无法判断文章主题。因此我不能可靠地提取关键词或写出包含要点的摘要。请补充文章 URL、标题或正文，我再按指定格式总结。 <div>
+<p>Article URL: <a href="https://github.com/Zabaca/peat">https://github.com/Zabaca/peat</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682897">https://news.ycombinator.com/item?id=50682897</a></p>
+<p>Points: 76</p>
+<p># Comments: 13</p>
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 22:39:20 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 22:39:20 +0000</pubDate>
+</item>
+<item>
+<title>PocketBase has moved off GitHub</title>
+<link>https://github.com/pocketbase/pocketbase/issues/7872</link>
+<guid>https://github.com/pocketbase/pocketbase/issues/7872</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://github.com/pocketbase/pocketbase/issues/7872">https://github.com/pocketbase/pocketbase/issues/7872</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682659">https://news.ycombinator.com/item?id=50682659</a></p>
+<p>Points: 300</p>
+<p># Comments: 133</p>
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 22:12:15 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 22:12:15 +0000</pubDate>
+</item>
+<item>
+<title>The importance of understanding what the fuck is going on</title>
+<link>https://blog.jsbarretto.com/post/understanding</link>
+<guid>https://blog.jsbarretto.com/post/understanding</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://blog.jsbarretto.com/post/understanding">https://blog.jsbarretto.com/post/understanding</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682381">https://news.ycombinator.com/item?id=50682381</a></p>
+<p>Points: 356</p>
+<p># Comments: 204</p>
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 21:41:36 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 21:41:36 +0000</pubDate>
+</item>
+<item>
+<title>Show HN: Archive95, an independent archive of the early web</title>
+<link>https://archive95.net/</link>
+<guid>https://archive95.net/</guid>
+<content:encoded><![CDATA[
+
+<p>Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.<p>While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by the Wayback Machine, or predate the collection entirely.<p>The website contains features such as a full-text search tool, a directory browser for archived domains, and the ability to see which pages link to a given URL. It also supports connections from extraordinarily early browsers, including Cello and (theoretically - I haven't managed to emulate it yet) the WorldWideWeb browser from 1991. As far as I know, <a href="http://www.floodgap.com/" rel="nofollow">http://www.floodgap.com/</a> is the only other website capable of this.<p>I have been continuously iterating upon Archive95 since 2021, and I feel like I've finally achieved a solid foundation this past year. My ultimate goals with this project are to improve our collective understanding of the web's early days (especially the pre-1996 era, which has historically suffered preservation-wise), and to function as a viable companion/backup option to the Wayback Machine.<p>More information about the project and its data sources can be found at the website. The web server is open-source on GitHub and the full dataset is freely available to download on the Internet Archive (it's only a few gigabytes).<p>I hope you all will find Archive95 to be an interesting and maybe even useful project. I plan on expanding the archive well into the future; I have a large enough backlog to push it past the million mark.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682132">https://news.ycombinator.com/item?id=50682132</a></p>
+<p>Points: 104</p>
+<p># Comments: 14</p>
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 21:17:51 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 21:17:51 +0000</pubDate>
+</item>
+<item>
+<title>Show HN: I made a tiny live replica of SFO</title>
+<link>https://tinysfo.com/</link>
+<guid>https://tinysfo.com/</guid>
+<content:encoded><![CDATA[
+
+<p>Hey all!<p>For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.<p>I welcome feedback, and hope you have fun exploring!!</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50681616">https://news.ycombinator.com/item?id=50681616</a></p>
+<p>Points: 453</p>
+<p># Comments: 132</p>
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 20:19:37 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 20:19:37 +0000</pubDate>
+</item>
+<item>
+<title>Gmail "Send as" ends January 2027</title>
+<link>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</link>
+<guid>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50681509">https://news.ycombinator.com/item?id=50681509</a></p>
+<p>Points: 407</p>
+<p># Comments: 224</p>
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 20:07:37 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 20:07:37 +0000</pubDate>
+</item>
+<item>
+<title>M 5.0 earthquake - 5 km SW of Manhattan Beach, CA</title>
+<link>https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive</link>
+<guid>https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive">https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50680175">https://news.ycombinator.com/item?id=50680175</a></p>
+<p>Points: 193</p>
+<p># Comments: 122</p>
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 17:53:53 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 17:53:53 +0000</pubDate>
+</item>
+<item>
+<title>Computer Disease (2020)</title>
+<link>https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</link>
+<guid>https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/">https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50679708">https://news.ycombinator.com/item?id=50679708</a></p>
+<p>Points: 238</p>
+<p># Comments: 91</p>
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 17:12:25 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 17:12:25 +0000</pubDate>
+</item>
+<item>
+<title>Silently degrading the model's capabilities is sabotage</title>
+<link>https://twitter.com/TimSweeneyEpic/status/2126682647862862063</link>
+<guid>https://twitter.com/TimSweeneyEpic/status/2126682647862862063</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063">https://twitter.com/TimSweeneyEpic/status/2126682647862862063</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50678901">https://news.ycombinator.com/item?id=50678901</a></p>
+<p>Points: 810</p>
+<p># Comments: 329</p>
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 15:55:54 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 15:55:54 +0000</pubDate>
+</item>
+<item>
+<title>Audible removes download option for purchased audiobooks</title>
+<link>https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks</link>
+<guid>https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks">https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50676723">https://news.ycombinator.com/item?id=50676723</a></p>
+<p>Points: 1315</p>
+<p># Comments: 485</p>
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 11:51:27 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 11:51:27 +0000</pubDate>
+</item>
+<item>
+<title>Does Task Framing Change How Claude Code Works? A Preliminary Study</title>
+<link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
+<guid>https://xinyadu.github.io/blog/claude-code-sabotage.html</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">https://xinyadu.github.io/blog/claude-code-sabotage.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50676390">https://news.ycombinator.com/item?id=50676390</a></p>
+<p>Points: 964</p>
+<p># Comments: 377</p>
+]]></content:encoded>
+<pubDate>Sat, 28 Nov 2026 10:37:40 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 10:37:40 +0000</pubDate>
+</item>
+
+<item>
 <title>FastLanes: Next-gen File Format [pdf]</title>
 <link>https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf</link>
 <guid>https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf</guid>
 <content:encoded><![CDATA[
-<div> 无法提取（Article URL 与 Comments URL 均为空）<br><br>总结: 该帖未提供 Article URL 和 Comments URL，正文内容为空，仅有 Points: 5、Comments: 0 两项元数据，因此无法提取关键词，也无法撰写实质性内容总结。请补充可访问的文章链接或原文文本后重试。 <div>
+<div> 无法提取（Article URL 与 Comments URL 均为空）<br /><br />总结: 该帖未提供 Article URL 和 Comments URL，正文内容为空，仅有 Points: 5、Comments: 0 两项元数据，因此无法提取关键词，也无法撰写实质性内容总结。请补充可访问的文章链接或原文文本后重试。 <div>
 <p>Article URL: <a href="https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf">https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50675195">https://news.ycombinator.com/item?id=50675195</a></p>
 <p>Points: 5</p>
 <p># Comments: 0</p>
 ]]></content:encoded>
-<pubDate>Sat, 28 Nov 2026 06:14:21 +0000</pubDate>
 <pubDate>Sat, 28 Nov 2026 06:14:21 +0000</pubDate>
 </item>
 <item>
@@ -33,13 +356,12 @@
 
 收到内容后，我会严格按这个格式给你：
 
-关键词1、关键词2、关键词3、关键词4、关键词5<br><br>总结:<br>要点一……<br>要点二……<br>要点三……（控制在200字内，按原文顺序） <div>
+关键词1、关键词2、关键词3、关键词4、关键词5<br /><br />总结:<br />要点一……<br />要点二……<br />要点三……（控制在200字内，按原文顺序） <div>
 <p>Article URL: <a href="https://www-cs-faculty.stanford.edu/~knuth/moratorium.html">https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50674452">https://news.ycombinator.com/item?id=50674452</a></p>
 <p>Points: 41</p>
 <p># Comments: 6</p>
 ]]></content:encoded>
-<pubDate>Sat, 28 Nov 2026 03:49:21 +0000</pubDate>
 <pubDate>Sat, 28 Nov 2026 03:49:21 +0000</pubDate>
 </item>
 <item>
@@ -48,13 +370,12 @@
 <guid>https://unkernel.dev</guid>
 <content:encoded><![CDATA[
 <div> 关键词：链接缺失、正文缺失、仅有元数据、无法提取、无法总结
-<br><br>总结: 1. 现有信息仅含239分和43条评论；2. 文章URL与评论URL均为空，无标题和正文；3. 因而无法提取5个原文关键词并做要点总结；4. 请补充链接或正文后重试。 <div>
+<br /><br />总结: 1. 现有信息仅含239分和43条评论；2. 文章URL与评论URL均为空，无标题和正文；3. 因而无法提取5个原文关键词并做要点总结；4. 请补充链接或正文后重试。 <div>
 <p>Article URL: <a href="https://unkernel.dev">https://unkernel.dev</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50674218">https://news.ycombinator.com/item?id=50674218</a></p>
 <p>Points: 239</p>
 <p># Comments: 43</p>
 ]]></content:encoded>
-<pubDate>Sat, 28 Nov 2026 03:19:20 +0000</pubDate>
 <pubDate>Sat, 28 Nov 2026 03:19:20 +0000</pubDate>
 </item>
 <item>
@@ -63,7 +384,7 @@
 <guid>https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</guid>
 <content:encoded><![CDATA[
 <div> 链接为空、正文缺失、无法提取、无法总结、需补充内容  
-<br><br>总结:  
+<br /><br />总结:  
 1. 未提供有效文章URL或正文，无法提取文章要点。  
 2. 仅有191分和182条评论等元数据，不足以概括内容。  
 3. 因此无法按要求生成基于文章的中文总结。  
@@ -74,7 +395,6 @@
 <p># Comments: 182</p>
 ]]></content:encoded>
 <pubDate>Sat, 28 Nov 2026 02:03:25 +0000</pubDate>
-<pubDate>Sat, 28 Nov 2026 02:03:25 +0000</pubDate>
 </item>
 <item>
 <title>Google's DeepCrossAttention achieves comparable model quality up to 3x faster</title>
@@ -82,13 +402,12 @@
 <guid>https://research.google/blog/supercharging-transformer-residual-connections/</guid>
 <content:encoded><![CDATA[
 <div> 关键词：原文缺失、链接为空、无法总结、需补充内容、HN帖子
-<br><br>总结: 该帖只提供了积分（350）和评论数（135），文章URL与评论URL均为空，正文内容缺失，因此无法提取实质要点或进行有效总结。请补充文章链接或正文内容，我将按五个要点重新总结。 <div>
+<br /><br />总结: 该帖只提供了积分（350）和评论数（135），文章URL与评论URL均为空，正文内容缺失，因此无法提取实质要点或进行有效总结。请补充文章链接或正文内容，我将按五个要点重新总结。 <div>
 <p>Article URL: <a href="https://research.google/blog/supercharging-transformer-residual-connections/">https://research.google/blog/supercharging-transformer-residual-connections/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50672565">https://news.ycombinator.com/item?id=50672565</a></p>
 <p>Points: 350</p>
 <p># Comments: 135</p>
 ]]></content:encoded>
-<pubDate>Fri, 27 Nov 2026 23:06:29 +0000</pubDate>
 <pubDate>Fri, 27 Nov 2026 23:06:29 +0000</pubDate>
 </item>
 <item>
@@ -104,13 +423,12 @@
 2. 文章正文文本，或
 3. 直接把需要总结的内容粘贴过来
 
-另外请注意：你要求的“输出5个关键词、一行内输出、换行、200字内总结、按要点顺序输出、包含 `<br><br>总结:` 且保留两个 `<br>`”这些格式约束我都记下了，拿到内容后会严格照此执行。 <div>
+另外请注意：你要求的“输出5个关键词、一行内输出、换行、200字内总结、按要点顺序输出、包含 `<br /><br />总结:` 且保留两个 `<br />`”这些格式约束我都记下了，拿到内容后会严格照此执行。 <div>
 <p>Article URL: <a href="https://tabernet.es/">https://tabernet.es/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50672521">https://news.ycombinator.com/item?id=50672521</a></p>
 <p>Points: 112</p>
 <p># Comments: 39</p>
 ]]></content:encoded>
-<pubDate>Fri, 27 Nov 2026 23:00:30 +0000</pubDate>
 <pubDate>Fri, 27 Nov 2026 23:00:30 +0000</pubDate>
 </item>
 <item>
@@ -118,13 +436,12 @@
 <link>https://progrium.github.io/9ux/</link>
 <guid>https://progrium.github.io/9ux/</guid>
 <content:encoded><![CDATA[
-<div> 关键词：无法提取（缺少文章内容）<br><br>总结: 当前输入未包含文章标题、链接或正文，仅提供 Points 和 Comments 数，无法提炼要点并总结。请补充 Article URL 或文章正文后再试。 <div>
+<div> 关键词：无法提取（缺少文章内容）<br /><br />总结: 当前输入未包含文章标题、链接或正文，仅提供 Points 和 Comments 数，无法提炼要点并总结。请补充 Article URL 或文章正文后再试。 <div>
 <p>Article URL: <a href="https://progrium.github.io/9ux/">https://progrium.github.io/9ux/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50672008">https://news.ycombinator.com/item?id=50672008</a></p>
 <p>Points: 120</p>
 <p># Comments: 30</p>
 ]]></content:encoded>
-<pubDate>Fri, 27 Nov 2026 21:48:14 +0000</pubDate>
 <pubDate>Fri, 27 Nov 2026 21:48:14 +0000</pubDate>
 </item>
 <item>
@@ -132,13 +449,12 @@
 <link>https://github.com/skeeto/prospero</link>
 <guid>https://github.com/skeeto/prospero</guid>
 <content:encoded><![CDATA[
-<div> 关键词：信息缺失、文章URL为空、评论URL为空、66分、22条评论<br><br>总结: 当前仅提供 HN 条目元数据（66 分、22 条评论），文章 URL、评论 URL 与标题均为空，无法提取文章关键词或总结正文。请补充文章链接、标题或正文后再总结。 <div>
+<div> 关键词：信息缺失、文章URL为空、评论URL为空、66分、22条评论<br /><br />总结: 当前仅提供 HN 条目元数据（66 分、22 条评论），文章 URL、评论 URL 与标题均为空，无法提取文章关键词或总结正文。请补充文章链接、标题或正文后再总结。 <div>
 <p>Article URL: <a href="https://github.com/skeeto/prospero">https://github.com/skeeto/prospero</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50671275">https://news.ycombinator.com/item?id=50671275</a></p>
 <p>Points: 66</p>
 <p># Comments: 22</p>
 ]]></content:encoded>
-<pubDate>Fri, 27 Nov 2026 20:23:14 +0000</pubDate>
 <pubDate>Fri, 27 Nov 2026 20:23:14 +0000</pubDate>
 </item>
 <item>
@@ -150,13 +466,12 @@
 
 请把文章正文粘贴过来，或者提供一个能正常访问的 URL；如果担心链接失效，也可以直接把标题和主要段落贴给我。
 
-拿到内容后，我会严格按你要求的格式输出：先在同一行给出 5 个关键词，再换行输出两个 `<br><br>`，接着输出「总结:」，然后用中文在 200 字内按顺序分要点总结全部内容。 <div>
+拿到内容后，我会严格按你要求的格式输出：先在同一行给出 5 个关键词，再换行输出两个 `<br /><br />`，接着输出「总结:」，然后用中文在 200 字内按顺序分要点总结全部内容。 <div>
 <p>Article URL: <a href="https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform">https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50670855">https://news.ycombinator.com/item?id=50670855</a></p>
 <p>Points: 373</p>
 <p># Comments: 220</p>
 ]]></content:encoded>
-<pubDate>Fri, 27 Nov 2026 19:42:25 +0000</pubDate>
 <pubDate>Fri, 27 Nov 2026 19:42:25 +0000</pubDate>
 </item>
 <item>
@@ -164,13 +479,12 @@
 <link>https://neuralnetworksanddeeplearning.com/</link>
 <guid>https://neuralnetworksanddeeplearning.com/</guid>
 <content:encoded><![CDATA[
-<div> 无法提取 文章链接缺失 内容缺失 无法总结 请补充信息<br><br>总结: 由于 Article URL 和 Comments URL 均为空，且未提供文章正文，无法提取关键词或撰写包含要点的总结。请补充文章链接或正文后，我再按指定格式进行总结。 <div>
+<div> 无法提取 文章链接缺失 内容缺失 无法总结 请补充信息<br /><br />总结: 由于 Article URL 和 Comments URL 均为空，且未提供文章正文，无法提取关键词或撰写包含要点的总结。请补充文章链接或正文后，我再按指定格式进行总结。 <div>
 <p>Article URL: <a href="https://neuralnetworksanddeeplearning.com/">https://neuralnetworksanddeeplearning.com/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50670757">https://news.ycombinator.com/item?id=50670757</a></p>
 <p>Points: 507</p>
 <p># Comments: 312</p>
 ]]></content:encoded>
-<pubDate>Fri, 27 Nov 2026 19:31:01 +0000</pubDate>
 <pubDate>Fri, 27 Nov 2026 19:31:01 +0000</pubDate>
 </item>
 <item>
@@ -178,13 +492,11 @@
 <link>https://github.com/convex/convex-backend-skill/issues/64</link>
 <guid>https://github.com/convex/convex-backend-skill/issues/64</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://github.com/convex/convex-backend-skill/issues/64">https://github.com/convex/convex-backend-skill/issues/64</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50669765">https://news.ycombinator.com/item?id=50669765</a></p>
 <p>Points: 294</p>
 <p># Comments: 93</p>
 ]]></content:encoded>
-<pubDate>Fri, 27 Nov 2026 18:02:45 +0000</pubDate>
 <pubDate>Fri, 27 Nov 2026 18:02:45 +0000</pubDate>
 </item>
 <item>
@@ -192,7 +504,6 @@
 <link>https://dragdropmath.com/</link>
 <guid>https://dragdropmath.com/</guid>
 <content:encoded><![CDATA[
-
 <p>Hi HN!<p>I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own 'physics', which makes the wrong moves impossible and the right ones obvious.<p>So I created DragDropMath, where you can learn how to simplify mathematical expressions and how to solve equations by dragging symbols around, and only correct moves are allowed, so you get to feel what's right without experiencing (and so learning) wrong moves.<p>I always wanted to make this, but life got in the way. Then a few weeks ago I saw declarative dragging (<a href="https://declarative-dragging.github.io/" rel="nofollow">https://declarative-dragging.github.io/</a>) on the front page of HN and the spark came back!<p>It took quite a few rounds to get the feel right, but I think it's close to what happens in my mind when I mentally manipulate these expressions.<p>A few more points:
 - There are no ads, no trackers, no accounts (it's a static website and progress is saved in the browser cache).
 - Teachers can create their own problem sets, encoded in the link.
@@ -204,20 +515,17 @@
 <p># Comments: 38</p>
 ]]></content:encoded>
 <pubDate>Fri, 27 Nov 2026 17:56:28 +0000</pubDate>
-<pubDate>Fri, 27 Nov 2026 17:56:28 +0000</pubDate>
 </item>
 <item>
 <title>Credit card skimming scripts using WebRTC found on popular shopping sites</title>
 <link>https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer</link>
 <guid>https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer">https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50668145">https://news.ycombinator.com/item?id=50668145</a></p>
 <p>Points: 513</p>
 <p># Comments: 269</p>
 ]]></content:encoded>
-<pubDate>Fri, 27 Nov 2026 15:40:31 +0000</pubDate>
 <pubDate>Fri, 27 Nov 2026 15:40:31 +0000</pubDate>
 </item>
 <item>
@@ -225,13 +533,11 @@
 <link>https://cr.yp.to/proofs/falseccp.html</link>
 <guid>https://cr.yp.to/proofs/falseccp.html</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://cr.yp.to/proofs/falseccp.html">https://cr.yp.to/proofs/falseccp.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50667989">https://news.ycombinator.com/item?id=50667989</a></p>
 <p>Points: 224</p>
 <p># Comments: 86</p>
 ]]></content:encoded>
-<pubDate>Fri, 27 Nov 2026 15:26:09 +0000</pubDate>
 <pubDate>Fri, 27 Nov 2026 15:26:09 +0000</pubDate>
 </item>
 <item>
@@ -239,7 +545,6 @@
 <link>https://bouncemarket.minhanhday.com/</link>
 <guid>https://bouncemarket.minhanhday.com/</guid>
 <content:encoded><![CDATA[
-
 <p>a ball will fall. trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome.<p>There's some AI traders to keep the market moving, but they drop out in any round that has more than five people. They operate using a naive set of rules that I wrote for them, so they're not too hard to beat -- it's when the market is full of real people that it gets tricky.<p>Curious to get feedback on anything you would change, and especially whether the mechanics were clear right away or not.</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50667726">https://news.ycombinator.com/item?id=50667726</a></p>
@@ -247,20 +552,17 @@
 <p># Comments: 124</p>
 ]]></content:encoded>
 <pubDate>Fri, 27 Nov 2026 15:01:50 +0000</pubDate>
-<pubDate>Fri, 27 Nov 2026 15:01:50 +0000</pubDate>
 </item>
 <item>
 <title>Rayshader 1.0: Exit the Matrix</title>
 <link>https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html</link>
 <guid>https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html">https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50667371">https://news.ycombinator.com/item?id=50667371</a></p>
 <p>Points: 124</p>
 <p># Comments: 16</p>
 ]]></content:encoded>
-<pubDate>Fri, 27 Nov 2026 14:30:20 +0000</pubDate>
 <pubDate>Fri, 27 Nov 2026 14:30:20 +0000</pubDate>
 </item>
 <item>
@@ -268,13 +570,11 @@
 <link>https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona</link>
 <guid>https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona">https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50666724">https://news.ycombinator.com/item?id=50666724</a></p>
 <p>Points: 44</p>
 <p># Comments: 6</p>
 ]]></content:encoded>
-<pubDate>Fri, 27 Nov 2026 13:30:20 +0000</pubDate>
 <pubDate>Fri, 27 Nov 2026 13:30:20 +0000</pubDate>
 </item>
 <item>
@@ -282,13 +582,11 @@
 <link>https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html</link>
 <guid>https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html">https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50662313">https://news.ycombinator.com/item?id=50662313</a></p>
 <p>Points: 187</p>
 <p># Comments: 59</p>
 ]]></content:encoded>
-<pubDate>Fri, 27 Nov 2026 03:10:19 +0000</pubDate>
 <pubDate>Fri, 27 Nov 2026 03:10:19 +0000</pubDate>
 </item>
 <item>
@@ -296,13 +594,11 @@
 <link>https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/</link>
 <guid>https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/">https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50657392">https://news.ycombinator.com/item?id=50657392</a></p>
 <p>Points: 211</p>
 <p># Comments: 63</p>
 ]]></content:encoded>
-<pubDate>Thu, 26 Nov 2026 17:24:37 +0000</pubDate>
 <pubDate>Thu, 26 Nov 2026 17:24:37 +0000</pubDate>
 </item>
 <item>
@@ -310,16 +606,13 @@
 <link>https://localthunk.com/blog/balatro-timeline-3aarh</link>
 <guid>https://localthunk.com/blog/balatro-timeline-3aarh</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://localthunk.com/blog/balatro-timeline-3aarh">https://localthunk.com/blog/balatro-timeline-3aarh</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50657346">https://news.ycombinator.com/item?id=50657346</a></p>
 <p>Points: 309</p>
 <p># Comments: 67</p>
 ]]></content:encoded>
 <pubDate>Thu, 26 Nov 2026 17:20:27 +0000</pubDate>
-<pubDate>Thu, 26 Nov 2026 17:20:27 +0000</pubDate>
 </item>
-
 <item>
 <title>Claude sabotaging SOTA ML research tasks</title>
 <link>https://twitter.com/RealAstropulse/status/2126119408997466389</link>

@@ -81,3 +81,9 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [Copilot Has Ads From Microsoft Advertising](https://www.seroundtable.com/microsoft-advertising-ads-in-copilot-42629.html)
 append_entries: 9
 Finish: 2026-11-28 08:48:37.746858
+------------------------------------------------------
+Started: 2026-11-29 08:30:13.713996
+Existing_entries: 25
+Fetching from https://www.seroundtable.com/index.rdf
+append_entries: 0
+Finish: 2026-11-29 08:30:14.170793

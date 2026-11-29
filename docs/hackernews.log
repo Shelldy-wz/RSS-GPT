@@ -134,3 +134,49 @@ Append: [First images of the impact of DART asteroid deflection experiment](http
 Append: [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh)
 append_entries: 20
 Finish: 2026-11-28 08:50:07.743554
+------------------------------------------------------
+Started: 2026-11-29 08:30:14.747575
+Existing_entries: 58
+Fetching from https://hnrss.org/frontpage
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [An Update from Lapham's Quarterly](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
+Token length: 55
+Summarized using deepseek-v4.1-flash-1017
+Append: [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Cryptography Incident Review Group](https://cirg.org/)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
+Append: [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
+Append: [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
+Append: [Show HN: Archive95, an independent archive of the early web](https://archive95.net/)
+Append: [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
+Append: [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
+Append: [M 5.0 earthquake - 5 km SW of Manhattan Beach, CA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
+Append: [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
+Append: [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
+Append: [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
+Append: [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+append_entries: 20
+Finish: 2026-11-29 08:31:27.484450
