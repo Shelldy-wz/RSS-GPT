@@ -67,3 +67,24 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存](https://www.appinn.com/strata-0-2-23/)
 append_entries: 1
 Finish: 2026-11-29 08:32:37.208446
+------------------------------------------------------
+Started: 2026-11-30 09:41:16.932593
+Existing_entries: 15
+Fetching from https://www.appinn.com/feed/
+Token length: 2046
+Summarized using deepseek-v4.1-flash-1017
+Append: [互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了](https://www.appinn.com/archive95/)
+Token length: 1549
+Summarized using deepseek-v4.1-flash-1017
+Append: [SRTQuickLook – 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！](https://www.appinn.com/srtquicklook/)
+Token length: 1273
+Summarized using deepseek-v4.1-flash-1017
+Append: [发现频道：10款大家发现的好评软件[2026年第48期]](https://www.appinn.com/faxian-top10-2648/)
+Token length: 1224
+Summarized using deepseek-v4.1-flash-1017
+Append: [本周赛博领鸡蛋（11.27~12.3）：《面包和年糕》《小贴纸故事》《火之石 – 放置点击英雄RPG》](https://www.appinn.com/eggs-261127/)
+Token length: 1646
+Summarized using deepseek-v4.1-flash-1017
+Append: [TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper](https://www.appinn.com/telemetrycleaner/)
+append_entries: 5
+Finish: 2026-11-30 09:43:33.675202

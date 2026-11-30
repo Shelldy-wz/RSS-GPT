@@ -5,11 +5,1052 @@
 <link>https://www.appinn.com</link>
 
 <item>
+<title>互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了</title>
+<link>https://www.appinn.com/archive95/</link>
+<guid>https://www.appinn.com/archive95/</guid>
+<content:encoded><![CDATA[
+<div> Archive95、互联网档案馆、旧光盘、GIF、孤儿文件
+<br><br>总结:1.互联网档案馆存超1万亿网页，小众软件有1.4万多快照。2.Archive95专收遗漏网页，来源含旧光盘、缓存、备份磁盘；37来源中20 CD-ROM、10备份磁盘，最早1994年。3.存268,205文件，GIF 142,513最多，PNG仅4；孤儿文件97,296占36.3%；207万超链接仅39.2%目标已存档，内嵌资源存档86.4%。4.纯HTML界面兼容古董浏览器；数据集8版共14.4GB，最新2026-11-24发布。 <div>
+<figure class="wp-block-image size-full"><img alt="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 1" class="wp-image-61203" src="https://www.appinn.com/wp-content/uploads/2026/11/E4BA92E88194E7BD91E6A1A3E6A188E9A686E69CAAE694B6E5BD95E79A84E7BD91E9A1B5.jpg" title="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 1" /></figure>
+
+
+
+<p class="wp-block-paragraph">在大模型时代之前，想要了解<a href="https://www.appinn.com/tag/%e5%8f%a4%e4%bb%a3%e4%ba%92%e8%81%94%e7%bd%91/">古代互联网</a>是什么样子的，只有<strong>互联网档案馆</strong>的互联网时光机（<a href="https://archive.org/?utm_source=appinn.com" rel="noopener" target="_blank">Wayback Machine</a>）可以实现。它目前保存了超过1万亿个网页的历史快照。</p>
+
+
+
+<p class="wp-block-paragraph">小众软件也有14000多个快照被保存进去了：</p>
+
+
+
+<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-full"><img alt="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 2" class="wp-image-61192" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-3.28.37-PM402x.avif" title="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 2" /></figure>
+</div>
+
+
+
+<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-full"><img alt="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 3" class="wp-image-61193" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-3.35.51-PM402x.png" title="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 3" /></figure>
+</div>
+</div>
+
+
+
+<h2 class="wp-block-heading"><strong>Archive95</strong> &#8211; 保存互联网档案馆没保存的网页</h2>
+
+
+
+<p class="wp-block-paragraph">有位开发者干起了互联网考古的活儿，专门从上世纪90年代发行的旧光盘、浏览器缓存、备份磁盘中，寻找那些被互联网档案馆遗漏的网页，并重新将它们放回互联网上。</p>
+
+
+
+<p class="wp-block-paragraph">这个项目叫做 <strong>Archive95</strong>。</p>
+
+
+
+<h3 class="wp-block-heading">上世纪90年代的知名网站</h3>
+
+
+
+<p class="wp-block-paragraph">Archive95 主要保存的内容，就是下列网站。排名第一的公司，可能现在很多人都没听过：</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>网站</th><th>存档条目数量</th></tr></thead><tbody><tr><td>SGI（硅图公司）</td><td>6,051</td></tr><tr><td>Creative（创新科技）</td><td>4,183</td></tr><tr><td>微软</td><td>3,441</td></tr><tr><td>CUCUG（计算机用户组织）</td><td>3,205</td></tr><tr><td>HotWired</td><td>2,706</td></tr><tr><td>巴黎旅游网站</td><td>2,103</td></tr><tr><td>日本秋叶原</td><td>2,052</td></tr><tr><td>Gateway 2000（捷威电脑）</td><td>2,019</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">SGI 是当年赫赫有名的图形工作站厂商，Creative 则是很多老电脑用户熟悉的声卡厂商。</p>
+
+
+
+<p class="wp-block-paragraph">另外，苹果官网首页拥有13个历史存档版本，排名第一。微软和网景各有9个，雅虎有7个。</p>
+
+
+
+<p class="wp-block-paragraph">下面分别是苹果、微软和雅虎的历史首页：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 4" class="wp-image-61196" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-4.46.55-PM402x.avif" title="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 4" /></figure>
+
+
+
+<figure class="wp-block-image size-full"><img alt="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 5" class="wp-image-61197" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-4.47.00-PM402x.avif" title="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 5" /></figure>
+
+
+
+<figure class="wp-block-image size-full"><img alt="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 6" class="wp-image-61198" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-4.47.03-PM402x.avif" title="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 6" /></figure>
+
+
+
+<p class="wp-block-paragraph">另外，青小蛙也找到了几个中文网站：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 7" class="wp-image-61199" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-4.49.36-PM402x.avif" title="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 7" /><figcaption class="wp-element-caption">China News Digest（华夏文摘）</figcaption></figure>
+
+
+
+<figure class="wp-block-image size-full"><img alt="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 8" class="wp-image-61200" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-4.50.15-PM402x.avif" title="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 8" /><figcaption class="wp-element-caption">中国科学院高能物理研究所</figcaption></figure>
+
+
+
+<figure class="wp-block-image size-full"><img alt="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 9" class="wp-image-61201" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-4.50.17-PM402x.avif" title="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 9" /><figcaption class="wp-element-caption">清华大学</figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">喜欢考古的同学可以继续研究研究，还有不少。</p>
+
+
+
+<h2 class="wp-block-heading">14万张 GIF，只有4张 PNG</h2>
+
+
+
+<p class="wp-block-paragraph">一些统计数据也很有趣：<strong>Archive95</strong> 目前保存了268,205个网页及媒体文件，其中数量最多的，居然是 GIF 图片。</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>文件格式</th><th>数量</th></tr></thead><tbody><tr><td>GIF 图片</td><td>142,513</td></tr><tr><td>HTML 网页</td><td>106,924</td></tr><tr><td>JPEG 图片</td><td>22,319</td></tr><tr><td>纯文本</td><td>1,236</td></tr><tr><td>X Bitmap 图片</td><td>993</td></tr><tr><td>WAV 音频</td><td>362</td></tr><tr><td>PDF 文档</td><td>102</td></tr><tr><td>MIDI 音乐</td><td>84</td></tr><tr><td>MPEG 视频</td><td>75</td></tr><tr><td>QuickTime 视频</td><td>67</td></tr><tr><td>Flash 文件</td><td>5</td></tr><tr><td>PNG 图片</td><td>4</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">GIF 图片的数量是 JPEG 的6.4倍，而如今常见的 PNG 图片，居然只有4张。</p>
+
+
+
+<p class="wp-block-paragraph">在那个年代，GIF 被大量用于网页按钮、导航栏、分隔线、小图标，以及各种闪闪发光的动画。</p>
+
+
+
+<p class="wp-block-paragraph">还有 MIDI 音乐。不知道还有多少同学记得，打开一个人的个人主页，突然就响起了背景音乐。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>那时候做网站，恨不得把自己会的所有网页特效都用上。</strong></p>
+
+
+
+<p class="wp-block-paragraph">现在的AI做网站，有时候也瞎添加功能。</p>
+
+
+
+<h2 class="wp-block-heading">近10万个互联网孤儿</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Archive95</strong> 中有一类特殊的文件，被称为 Orphans（孤儿文件），一共有97,296个，占整个有效档案的36.3%。</p>
+
+
+
+<p class="wp-block-paragraph">这些文件的内容都还在，但是它们的原始网址已经找不到了。</p>
+
+
+
+<p class="wp-block-paragraph">比如，当年制作互联网光盘的时候，制作者可能将不同网站的图片全部放进了同一个文件夹，却没有记录这些图片原本来自哪里。</p>
+
+
+
+<p class="wp-block-paragraph">几十年后，即便拿到了这张光盘，也很难恢复它们当年的身份。</p>
+
+
+
+<h2 class="wp-block-heading">207万个超链接，只找回了不到四成</h2>
+
+
+
+<p class="wp-block-paragraph">Archive95 从保存下来的网页中，统计出了超过207万个超链接。</p>
+
+
+
+<p class="wp-block-paragraph">其中：</p>
+
+
+
+<ul class="wp-block-list">
+<li>链接目标已存档：39.2%</li>
+
+
+
+<li>链接目标尚未存档：40.7%</li>
+
+
+
+<li>死胡同链接：20.2%</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">只有不到四成的链接目标已经被 Archive95 收录。</p>
+
+
+
+<p class="wp-block-paragraph">还有一个好消息：网页内嵌资源的存档率达到了86.4%，所以相当一部分网页仍然能够还原当年的视觉效果。</p>
+
+
+
+<h2 class="wp-block-heading">为什么要从旧光盘里找网页？</h2>
+
+
+
+<p class="wp-block-paragraph">在上世纪90年代，互联网还没有普及，拨号上网又慢又贵，于是出现了一类很特殊的光盘产品：<strong>Internet CD</strong>。</p>
+
+
+
+<p class="wp-block-paragraph">制作者将互联网上的网页下载下来，刻录进 CD-ROM 光盘，再发行给用户。即便电脑没有联网，也可以体验离线网络。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 10" class="wp-image-61202" src="https://www.appinn.com/wp-content/uploads/2026/11/E4B99DE58D81E5B9B4E4BBA3E4BA92E88194E7BD91E58589E79B98E6A18CE99DA2_setup.avif" title="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 10" /></figure>
+
+
+
+<p class="wp-block-paragraph">Archive95 目前的37个数据来源中，有20个是 CD-ROM 光盘，还有10个是备份磁盘。最早的数据来源可以追溯到1994年4月。</p>
+
+
+
+<p class="wp-block-paragraph">Archive95 是开发者 Ian Edmonds 于2021年启动的个人兴趣项目。除了寻找旧光盘，他还会寻找古老的浏览器缓存、散落在互联网上的网页备份，甚至从 Usenet 新闻组中寻找历史资料。</p>
+
+
+
+<p class="wp-block-paragraph">而且，Archive95 这个名字和网站 Logo 的灵感，均来自 Windows 95。</p>
+
+
+
+<h2 class="wp-block-heading">用上世纪的浏览器，访问上世纪的互联网</h2>
+
+
+
+<p class="wp-block-paragraph">Archive95 还专门为古董浏览器提供了纯 HTML 界面。</p>
+
+
+
+<p class="wp-block-paragraph">即便你使用的是1994年9月发布的 <strong>Netscape b0.5</strong> 浏览器，依旧可以使用 Archive95 的绝大部分功能。</p>
+
+
+
+<p class="wp-block-paragraph">用上世纪的电脑、上世纪的浏览器，访问上世纪的互联网。</p>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://archive95.net/" rel="noopener" target="_blank">官网</a></li>
+</ul>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/archive95/</p>
+
+
+
+<p class="wp-block-paragraph">最后还有一件挺有意思的事情：你猜 Archive95 将完整的档案数据集保存在哪里了？</p>
+
+
+
+<p class="wp-block-paragraph">&#8230;</p>
+
+
+
+<p class="wp-block-paragraph">&#8230;</p>
+
+
+
+<p class="wp-block-paragraph"><strong><a href="https://archive.org/details/archive95-dataset?utm_source=appinn.com" rel="noopener" target="_blank">互联网档案馆</a></strong>，目前共保存了8个历史版本的数据集，总计14.4GB。最新版本于2026年11月24日发布。</p>
+<hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/archive95/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/archive95/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Mon, 30 Nov 2026 09:02:24 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 09:02:24 +0000</pubDate>
+</item>
+<item>
+<title>SRTQuickLook – 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！</title>
+<link>https://www.appinn.com/srtquicklook/</link>
+<guid>https://www.appinn.com/srtquicklook/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：SRTQuickLook、字幕预览、QuickLook插件、macOS、纯文本
+<br><br>总结:1.因macOS不能预览字幕，作者开发SRTQuickLook。2.支持SRT/ASS/SSA/VTT/LRC/SUB/SBV七种格式，状态栏显示格式、数量、时长及编码切换。3.支持双语合并、ASS过滤特效、Command+F搜索、跨行复制去时间轴、查询翻译、识别GBK等编码，LRC可预览。4.Swift零依赖，支持macOS14+和双架构，无Dock/常驻/联网，不改默认打开方式；未公证首次需终端命令。5.关闭扩展后系统已能纯文本预览字幕；建议装一次后关闭或删除，让软件失去意义。 <div>
+<figure class="wp-block-image size-full"><img alt="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 11" class="wp-image-61188" src="https://www.appinn.com/wp-content/uploads/2026/11/macOSE5AD97E5B995E9A284E8A788E5AEA3E4BCA0E59BBE.jpg" title="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 11" /></figure>
+
+
+
+<p class="wp-block-paragraph">青小蛙今天遇到的问题是下载了字幕，想空格看一下效果，但 macOS 自带的预览并不支持字幕文件，于是按了个寂寞：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 12" class="wp-image-61181" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-1.34.50-PM402x.avif" title="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 12" /></figure>
+
+
+
+<p class="wp-block-paragraph">但是，在 AI 编程如此发达的今天，我已经不想去再找一款合适的工具了，直接写一个新的就好了。</p>
+
+
+
+<div class="wp-block-rank-math-toc-block" id="rank-math-toc"><h2>目录</h2><nav><ul><li class=""><a href="#srt-quick-look">SRTQuickLook</a></li><li class=""><a href="#获取">获取</a></li><li class=""><a href="#但是，青小蛙建议请安装后立即卸载">但是，青小蛙建议请安装后立即卸载</a></li><li class=""><a href="#第一位用户居然是-mac-os">第一位用户居然是 macOS</a></li><li class=""><a href="#欢迎各位帮忙测试">欢迎各位帮忙测试</a></li></ul></nav></div>
+
+
+
+<h2 class="wp-block-heading">SRTQuickLook</h2>
+
+
+
+<p class="wp-block-paragraph">非常简单的一个小插件。</p>
+
+
+
+<p class="wp-block-paragraph">安装后，在 Finder 中选中字幕文件，按下空格键，就能直接阅读字幕内容。支持 SRT、ASS、SSA、VTT、LRC、SUB、SBV 7 种格式。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 13" class="wp-image-61183" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-12.03.52-PM402x.avif" title="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 13" /></figure>
+
+
+
+<figure class="wp-block-image size-full"><img alt="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 14" class="wp-image-61184" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-12.04.07-PM402x.avif" title="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 14" /></figure>
+
+
+
+<p class="wp-block-paragraph">非常简单，原生界面，只在底部增加了状态栏，包括具体的格式、字幕数量、时长，以及一个切换编码的菜单。</p>
+
+
+
+<p class="wp-block-paragraph">还有一些专门的的优化：</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>双语字幕</strong>：自动合并同一时间轴的双语字幕，通过不同的字号和颜色区分上下两行。</li>
+
+
+
+<li><strong>ASS 特效字幕</strong>：自动过滤特效代码、重复描边以及矢量绘图指令，只保留台词。</li>
+
+
+
+<li><strong>搜索字幕</strong>：使用 macOS 熟悉的 Command + F 快捷键查找台词。</li>
+
+
+
+<li><strong>复制字幕</strong>：可以跨行选择文字，复制时自动去掉时间轴，只保留字幕正文，也可以选择连同时间轴一起复制。</li>
+
+
+
+<li><strong>查词与翻译</strong>：支持 macOS 原生的查询和翻译功能。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">另外，对于一些年代久远的字幕文件，SRTQuickLook 还支持自动识别 GBK、GB18030、Big5、Shift-JIS 等字符编码，遇到乱码也可以手动切换编码。</p>
+
+
+
+<p class="wp-block-paragraph">除了字幕，LRC 歌词文件也可以直接按空格预览。</p>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<p class="wp-block-paragraph">SRTQuickLook 使用 Swift 开发，零第三方依赖，支持 macOS 14 及以上版本，兼容 Intel 和 Apple Silicon Mac。</p>
+
+
+
+<p class="wp-block-paragraph">没有 Dock 图标，没有后台常驻进程，也没有任何网络请求，不会修改字幕文件的默认打开方式。</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://github.com/scavin/SRTQuickLook" rel="noopener" target="_blank">GitHub</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">下载解压后，将 SRTQuickLook.app 拖入应用程序目录。</p>
+
+
+
+<p class="wp-block-paragraph">由于没有进行 Apple 公证，首次使用需要在终端运行以下两条命令：</p>
+
+
+<div class="wp-block-syntaxhighlighter-code "><pre class="brush: plain; title: ; notranslate">
+xattr -cr /Applications/SRTQuickLook.app
+open /Applications/SRTQuickLook.app
+</pre></div>
+
+
+<p class="wp-block-paragraph">之后就可以忘掉 SRTQuickLook 这个应用了。</p>
+
+
+
+<p class="wp-block-paragraph">需要查看字幕的时候，选中文件，按下空格，就这么简单。</p>
+
+
+
+<h2 class="wp-block-heading">但是，青小蛙建议请安装后立即卸载</h2>
+
+
+
+<p class="wp-block-paragraph">青小蛙以为事情到此结束，问题解决了。</p>
+
+
+
+<p class="wp-block-paragraph">万万没想到，当我为了写这篇文章，准备从头再来一次进行最终验证的时候，出现了偏差。</p>
+
+
+
+<p class="wp-block-paragraph">我首先在系统设置中，关闭了 SRTQuickLook 的快速查看权限：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 15" class="wp-image-61185" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-1.50.05-PM402x.avif" title="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 15" /></figure>
+
+
+
+<p class="wp-block-paragraph">然后重新对着字幕文件，按下空格测试：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 16" class="wp-image-61186" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-12.19.15-PM402x.avif" title="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 16" /></figure>
+
+
+
+<figure class="wp-block-image size-full"><img alt="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 17" class="wp-image-61187" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-30-at-12.19.34-PM402x.avif" title="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 17" /></figure>
+
+
+
+<p class="wp-block-paragraph">是的，与开头那张截图不同，这次系统认出了字幕文件，不再需要任何第三方插件 <img alt="😂" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png" style="height: 1em;" /></p>
+
+
+
+<p class="wp-block-paragraph">青小蛙也去了解了一下，原来 <strong>SRTQuickLook</strong> 在安装的时候，顺手教会了 macOS 系统：SRT、ASS 这些字幕文件其实都是纯文本文件。</p>
+
+
+
+<p class="wp-block-paragraph">于是，macOS 学会了使用自带的纯文本预览器来预览字幕。</p>
+
+
+
+<p class="wp-block-paragraph"><img alt="😱" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f631.png" style="height: 1em;" /></p>
+
+
+
+<h2 class="wp-block-heading">第一位用户居然是 macOS</h2>
+
+
+
+<p class="wp-block-paragraph">好家伙，虽然开发这个软件不怎么辛苦，但第一位用户居然是 macOS 自己，还是那种用完即抛，不需要再次打开的。</p>
+
+
+
+<p class="wp-block-paragraph">所以，如果你只需要最基础的字幕预览功能，安装一次 SRTQuickLook，再把扩展关掉就行了。</p>
+
+
+
+<p class="wp-block-paragraph">不，请直接删除刚刚下载的 SRTQuickLook.app，不需要留下任何痕迹。</p>
+
+
+
+<p class="wp-block-paragraph">虽然我很想写一个脚本，直接解决这件事，但我不想真的完全浪费 Token，本次代码由 Antigravity 完成，测试由青小蛙完成。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/srtquicklook/</p>
+
+
+
+<h2 class="wp-block-heading">欢迎各位帮忙测试</h2>
+
+
+
+<p class="wp-block-paragraph">最后，争取早日让这个软件失去存在的意义</p>
+<hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/srtquicklook/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/srtquicklook/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Mon, 30 Nov 2026 05:59:28 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 05:59:28 +0000</pubDate>
+</item>
+<item>
+<title>发现频道：10款大家发现的好评软件[2026年第48期]</title>
+<link>https://www.appinn.com/faxian-top10-2648/</link>
+<guid>https://www.appinn.com/faxian-top10-2648/</guid>
+<content:encoded><![CDATA[
+<div> 热门排行榜、桌面工具、在线服务、电子书阅读、微信归档<br><br>总结:10日热门榜（系统生成）：1.万能下载：本地优先桌面下载器，多平台；2.BooMO：Chrome书签管理器，每日整理；3.IPSEE：在线IP查询、纯净度与风险检测，中英双语；4.红军长征地图：在线可视化长征军事人文地理事件；5.Rede：开源轻量原生中文阅读器，macOS/iOS同步，多格式；6.语阅：本地读书听书，无账号，多端无Linux；7.ZPad：轻量原生文本编辑器，跨平台五无；8.残留清理者：Windows清360残留；9.Krss：Web/Docker自托管类Folo RSS阅读器；10.聊记：Windows/Mac归档搜索微信记录并导出网页。 <div>
+<figure class="wp-block-image size-large"><img alt="发现频道：10款大家发现的好评软件[2026年第48期] 18" src="https://static3cdn.appinn.com/images/2026/01/Copy-of-appinn-homework-16.jpg" title="发现频道：10款大家发现的好评软件[2026年第48期] 18" /></figure>
+
+
+
+<p class="wp-block-paragraph">最近10日，来自<a href="https://meta.appinn.net/" rel="noreferrer noopener" target="_blank">小众软件论坛</a>的<a href="https://meta.appinn.net/c/faxian/10" rel="noreferrer noopener" target="_blank">发现频道</a>的热门排行榜，由系统自动生成，直接列出来：</p>
+
+
+
+<h3 class="wp-block-heading">1&#x20e3; 万能下载 VersaDown· 本文介绍版本：0.3.2</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/96739" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/96739</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Windows 10、11、x64、macOS12 及以上、Linux、x86 64、提供 DEB、RPM、AppImage</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：本地优先的桌面下载客户端。</p>
+
+
+
+<h3 class="wp-block-heading">2&#x20e3; BooMO·书签整理</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/96706" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/96706</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：桌面版 Chrome（Windows、macOS、Linux）</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：一个美观、直观的 Chrome 书签管理器插件，每天还能整理一组吃灰收藏。</p>
+
+
+
+<h3 class="wp-block-heading">3&#x20e3; IPSEE</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97199" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97199</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：在线服务（WEB网站）、提供中英文双语界面</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：集IP地址查询、IP纯净度、IP风险评分及网络环境检测于一体的在线工具。</p>
+
+
+
+<h3 class="wp-block-heading">4&#x20e3; 红军长征地图</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97063" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97063</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：在线服务</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：把红军长征路上的军事、人文、地理全部融合到一张图里面，可视化了解红军长征的重要事件</p>
+
+
+
+<h3 class="wp-block-heading">5&#x20e3; Rede</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97014" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97014</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：macOS（26.0+）、iOS（26.0+）</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：一款开源、轻量的原生电子书阅读器，专门为中文阅读设计，支持 macOS 与 iOS 双端 iCloud 同步，支持 EPUB、AZW3、MOBI、TXT 格式。</p>
+
+
+
+<h3 class="wp-block-heading">6&#x20e3; 语阅</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97107" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97107</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Windows 10 1809 及以上、Windows 11（64 位 x64 、 ARM64）、macOS14 及以上（Apple 芯片 、 Intel）、Android 8.0 及以上、iPhone、iPad（iOS 17 及以上）、提供中文界面。目前没有 Linux 桌面版</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：读书、听书的本地阅读器；没有账号，不用登录，书和笔记都留在你自己的设备上。</p>
+
+
+
+<h3 class="wp-block-heading">7&#x20e3; ZPad 文本编辑器</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/96852" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/96852</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Windows、macOS、Linux</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：ZPad 是一款轻量、原生、纯粹的文本编辑器，基于 MyGo 框架进行开发，没有插件、没有云同步、没有 Git、没有 AI、也没有 WebView 的五无产品，使用跨平台原生渲染。</p>
+
+
+
+<h3 class="wp-block-heading">8&#x20e3; 残留清理者 ResidualCleaner【日更博主】</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/96713" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/96713</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Windows（后续考虑其他平台）</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：不调用官方卸载器，按固定工序拆进程、清服务、收目录、删注册表，把 360 全家桶残留逐项清干净。</p>
+
+
+
+<h3 class="wp-block-heading">9&#x20e3; Krss</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/96655" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/96655</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Web（Docker自托管在 NAS 、 电脑 、 服务器、桌面和手机浏览器都能用）</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：类Folo的自部署 RSS 阅读器。</p>
+
+
+
+<h3 class="wp-block-heading"><img alt="🔟" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f51f.png" style="height: 1em;" /> 聊记</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/96719" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/96719</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Windows x64。Mac 测试版支持 macOS14 及以上的 M 系列电脑。桌面端可在本机使用、首次建档需要电脑微信处于登录状态</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：在电脑上归档、搜索微信聊天记录，也可以把指定会话和日期范围导出成离线网页包。</p>
+
+
+
+<h2 class="wp-block-heading">上期回顾</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://www.appinn.com/faxian-top10-2647/">发现频道近10日热门排行榜[2026年第47期]</a></li>
+</ul>
+
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/appinn-2023-top-15-list-2/" rel="bookmark" title="Permanent Link: 小众软件 2023年度精选.2">小众软件 2023年度精选.2</a></li><li><a href="https://www.appinn.com/appinn-2023-top-15-list-1/" rel="bookmark" title="Permanent Link: 小众软件 2023 年度精选.1">小众软件 2023 年度精选.1</a></li><li><a href="https://www.appinn.com/faxian-327/" rel="bookmark" title="Permanent Link: 每日发现：即时翻译聊天、HDR 修图、兴趣社区、照片统一收集、聊天聚合等">每日发现：即时翻译聊天、HDR 修图、兴趣社区、照片统一收集、聊天聚合等</a></li><li><a href="https://www.appinn.com/faxian-201603/" rel="bookmark" title="Permanent Link: 每日发现：云收藏『勺子』、云算、硬盘女神、杰客等">每日发现：云收藏『勺子』、云算、硬盘女神、杰客等</a></li><li><a href="https://www.appinn.com/faxian-160227/" rel="bookmark" title="Permanent Link: 每日发现：大法媒体工具、Mac 高仿 Win、AHK 输入法自动切换、校园直播、Windows 版的 Alfred 等等">每日发现：大法媒体工具、Mac 高仿 Win、AHK 输入法自动切换、校园直播、Windows 版的 Alfred 等等</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/faxian-top10-2648/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/faxian-top10-2648/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Mon, 30 Nov 2026 01:00:40 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 01:00:40 +0000</pubDate>
+</item>
+<item>
+<title>本周赛博领鸡蛋（11.27~12.3）：《面包和年糕》《小贴纸故事》《火之石 – 放置点击英雄RPG》</title>
+<link>https://www.appinn.com/eggs-261127/</link>
+<guid>https://www.appinn.com/eggs-261127/</guid>
+<content:encoded><![CDATA[
+<div> Epic限免；面包和年糕；小贴纸故事；火之石礼包；三平台领取
+<br><br>总结:1.Epic本周送《面包和年糕》《小贴纸故事》及《火之石》礼包，后者三平台可领，三款均支持中文。2.面包：双人绳连企鹅平台跳跃，本地/在线/单人；PC版2023-5-23，多半好评78%、最近51%。3.小贴纸：解谜冒险，小驴揭贴纸改环境；手机版2024-2-28，特别好评97%。4.火之石：免费放置RPG，五人队离线战斗；100美元礼包含皮肤、宝箱、200宝石，需Epic安装登录，新玩家15关；PC2024-4-1、安卓2022-9-23、iOS2023-9-27，多半好评77%、最近80%。 <div>
+<p class="wp-block-paragraph">本周<a href="https://www.appinn.com/tag/%e8%b5%9b%e5%8d%9a%e9%a2%86%e9%b8%a1%e8%9b%8b/">赛博领鸡蛋</a> Epic 送出 2 款游戏和 1 份礼包：电脑端可领《面包和年糕 / Bread &amp; Fred》，手机端可领《小贴纸故事 / A Tiny Sticker Tale》。《火之石 – 放置点击英雄RPG / Firestone – Idle Clicker Online RPG》的礼包，电脑、Android 和 iOS 都能领。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="赛博领鸡蛋，雪山上用绳索互相帮助的两只企鹅" class="wp-image-58708" height="350" src="https://eucf.appinn.net/wp-content/uploads/2026/11/eggs-261127-cover-804x350-1.jpg" title="本周赛博领鸡蛋（11.27~12.3）：《面包和年糕》《小贴纸故事》《火之石 – 放置点击英雄RPG》 19" width="804" /></figure>
+
+
+
+<h2 class="wp-block-heading">《面包和年糕 / Bread &amp; Fred》</h2>
+
+
+
+<p class="wp-block-paragraph">这是一款双人合作平台跳跃游戏。两名玩家分别操控被一根绳子拴在一起的企鹅，配合跳跃、攀住山壁，还可以让一只企鹅站稳，借绳子的摆荡把另一只送过缺口。游戏支持本地和在线合作，也可以在单人模式里拴上一块石头独自登山。</p>
+
+
+
+<p class="wp-block-paragraph">适合叫上一个摔回山脚还愿意再来一把的朋友。</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://store.steampowered.com/app/1607680/?l=schinese" rel="noopener" target="_blank">Steam 评价</a>：</p>
+
+
+
+<ul class="wp-block-list">
+<li>总体评价：多半好评（4,272 篇，78% 好评）</li>
+
+
+
+<li>最近评价：褒贬不一（27 篇，51% 好评）</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Epic 媒体评分：</p>
+
+
+
+<ul class="wp-block-list">
+<li>Shacknews：8 / 10</li>
+
+
+
+<li>COGconnected：60 / 100</li>
+
+
+
+<li>CGMagazine：6 / 10</li>
+</ul>
+
+
+
+<ul class="wp-block-list">
+<li>发行日期：2023 年 5 月 23 日（电脑版）</li>
+
+
+
+<li>是否支持中文：是</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">限免地址：<a href="https://store.epicgames.com/zh-CN/p/bread-and-fred-1db362" rel="noopener" target="_blank">https://store.epicgames.com/zh-CN/p/bread-and-fred-1db362</a></p>
+
+
+
+<h2 class="wp-block-heading">《小贴纸故事 / A Tiny Sticker Tale》</h2>
+
+
+
+<p class="wp-block-paragraph">这是一款解谜冒险游戏。玩家扮演小驴弗林，在岛上探索，把场景中的物件揭下来变成贴纸，再贴到其他地方，改变环境、解开谜题，帮岛上的居民完成任务。收集来的贴纸也可以用来布置岛屿。</p>
+
+
+
+<p class="wp-block-paragraph">喜欢在地图上东翻翻、西找找的可以收下，看到有用的东西就先揭下来带走。</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://store.steampowered.com/app/2322180/?l=schinese" rel="noopener" target="_blank">Steam 评价（电脑版）</a>：</p>
+
+
+
+<ul class="wp-block-list">
+<li>总体评价：特别好评（478 篇，97% 好评）</li>
+</ul>
+
+
+
+<ul class="wp-block-list">
+<li>发行日期：2024 年 2 月 28 日（Android / iOS 版）</li>
+
+
+
+<li>是否支持中文：是</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Android 版</p>
+
+
+
+<p class="wp-block-paragraph">限免地址：<a href="https://store.epicgames.com/zh-CN/p/a-tiny-sticker-tale-android-7c58b7" rel="noopener" target="_blank">https://store.epicgames.com/zh-CN/p/a-tiny-sticker-tale-android-7c58b7</a></p>
+
+
+
+<p class="wp-block-paragraph">iOS 版</p>
+
+
+
+<p class="wp-block-paragraph">限免地址：<a href="https://store.epicgames.com/zh-CN/p/a-tiny-sticker-tale-ios-3aad92" rel="noopener" target="_blank">https://store.epicgames.com/zh-CN/p/a-tiny-sticker-tale-ios-3aad92</a></p>
+
+
+
+<h2 class="wp-block-heading">《火之石 – 放置点击英雄RPG / Firestone – Idle Clicker Online RPG》</h2>
+
+
+
+<p class="wp-block-paragraph">这是一款免费游玩的奇幻放置 RPG。玩家招募英雄，组成五人队伍，通过调整阵容、升级装备和培养天赋来闯关。离线时队伍也能继续战斗，重新上线后可以领取金币和战利品。</p>
+
+
+
+<p class="wp-block-paragraph">喜欢下线前排好阵容、上线后收装备的可以试试。Epic 本周送出标注价值 100 美元的礼包，内含英雄皮肤、宝箱和 200 颗宝石。领取时需通过 Epic 安装并登录游戏，新玩家还要打到第 15 关。</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://store.steampowered.com/app/1013320/?l=schinese" rel="noopener" target="_blank">Steam 评价（电脑版）</a>：</p>
+
+
+
+<ul class="wp-block-list">
+<li>总体评价：多半好评（7,144 篇，77% 好评）</li>
+
+
+
+<li>最近评价：特别好评（90 篇，80% 好评）</li>
+</ul>
+
+
+
+<ul class="wp-block-list">
+<li>发行日期：2024 年 4 月 1 日（Steam 正式版）、2022 年 9 月 23 日（Android 版）、2023 年 9 月 27 日（iOS 版）</li>
+
+
+
+<li>是否支持中文：是</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">电脑版</p>
+
+
+
+<p class="wp-block-paragraph">限免地址：<a href="https://store.epicgames.com/zh-CN/p/firestone-online-idle-rpg-bfd04b" rel="noopener" target="_blank">https://store.epicgames.com/zh-CN/p/firestone-online-idle-rpg-bfd04b</a></p>
+
+
+
+<p class="wp-block-paragraph">Android 版</p>
+
+
+
+<p class="wp-block-paragraph">限免地址：<a href="https://store.epicgames.com/zh-CN/p/firestone-online-idle-rpg-android-fb0ce6" rel="noopener" target="_blank">https://store.epicgames.com/zh-CN/p/firestone-online-idle-rpg-android-fb0ce6</a></p>
+
+
+
+<p class="wp-block-paragraph">iOS 版</p>
+
+
+
+<p class="wp-block-paragraph">限免地址：<a href="https://store.epicgames.com/zh-CN/p/firestone-online-idle-rpg-ios-b0619c" rel="noopener" target="_blank">https://store.epicgames.com/zh-CN/p/firestone-online-idle-rpg-ios-b0619c</a></p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/eggs-2643/" rel="bookmark" title="Permanent Link: 本周赛博领鸡蛋[4.3~4.9]">本周赛博领鸡蛋[4.3~4.9]</a></li><li><a href="https://www.appinn.com/eggs-26619/" rel="bookmark" title="Permanent Link: 本周赛博领鸡蛋:《ROBOBEAT》《深空梦里人》（6.19~6.25）">本周赛博领鸡蛋:《ROBOBEAT》《深空梦里人》（6.19~6.25）</a></li><li><a href="https://www.appinn.com/eggs-26731/" rel="bookmark" title="Permanent Link: 本周赛博领鸡蛋（7.31~8.6）：孤狼 OTXO、寻日之旅、变异小镇">本周赛博领鸡蛋（7.31~8.6）：孤狼 OTXO、寻日之旅、变异小镇</a></li><li><a href="https://www.appinn.com/eggs-26814/" rel="bookmark" title="Permanent Link: 本周赛博领鸡蛋（8.14~8.20）：《漫漫长路 沙巫之旅》、《旁观者：列车长》">本周赛博领鸡蛋（8.14~8.20）：《漫漫长路 沙巫之旅》、《旁观者：列车长》</a></li><li><a href="https://www.appinn.com/eggs-261106/" rel="bookmark" title="Permanent Link: 本周赛博领鸡蛋（11.6~11.12）：《遗忘国度：放置勇士》《浮游世界》《巴别塔圣歌》">本周赛博领鸡蛋（11.6~11.12）：《遗忘国度：放置勇士》《浮游世界》《巴别塔圣歌》</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/eggs-261127/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/eggs-261127/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 09:45:13 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 09:45:13 +0000</pubDate>
+</item>
+<item>
+<title>TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper</title>
+<link>https://www.appinn.com/telemetrycleaner/</link>
+<guid>https://www.appinn.com/telemetrycleaner/</guid>
+<content:encoded><![CDATA[
+<div> TelemetryCleaner、运营商预装应用、隐私数据收集、卸载与恢复、Shizuku
+<br><br>总结:1. TelemetryCleaner免费开源、免Root，检测卸载国行安卓中无图标、难卸载的运营商预装应用，卸载后可恢复。2. 组件后台上传手机号、设备/SIM标识、基站定位、应用列表及各应用流量；研究称移动组件传应用列表，OPPO上联通SystemHelper传位置、标识、列表和流量。3. 支持权限查看、多空间、自动清理（默认关）；需Shizuku，Root可直接用，部分机型需Dhizuku/Root。4. 覆盖小米、OPPO、华为、荣耀、魅族、vivo等；免Root仅卸用户空间，原包保留可恢复；建议先扫描再决定。免费MIT，Android10+，GitHub近3800星。 <div>
+<p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">你知道吗？部分国行安卓手机中，预装了一些没有桌面图标、无法通过常规方式卸载的运营商应用。</p>
+
+
+
+<p class="wp-block-paragraph">这些系统应用会在后台收集用户手机信息，并上传手机号码、设备唯一标识、SIM 卡信息、基站位置、定位信息、已安装的应用列表、每个应用消耗的网络流量等数据。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="TelemetryCleaner &#8211; 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper 19" class="wp-image-61170" src="https://www.appinn.com/wp-content/uploads/2026/11/E5858DRootE58DB8E8BDBDE99A90E7A781E5BA94E794A8E5AEA3E4BCA0E6A8AAE5B985.jpg" title="TelemetryCleaner &#8211; 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper 20" /></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>TelemetryCleaner</strong> 是一款专门用来检测、卸载这些预装应用的免费开源工具，无需 Root，支持多个主流国产手机品牌，卸载后还可以恢复。@Appinn</p>
+
+
+
+<h2 class="wp-block-heading">这些预装应用都在收集什么？</h2>
+
+
+
+<p class="wp-block-paragraph">早在 2023 年，来自爱丁堡大学和都柏林圣三一学院的研究人员，就在一篇发表于 ACM WiSec 2023 安全会议的<a href="https://www.scss.tcd.ie/Doug.Leith/pubs/wisecfp034-liu.pdf" rel="noopener" target="_blank">论文</a>（PDF）中，研究了小米、realme、一加三款国行手机的隐私数据收集行为。</p>
+
+
+
+<p class="wp-block-paragraph">其中，研究人员发现，部分手机中预装的中国移动组件会上传用户已安装的应用列表，但研究人员未能确定收集这些数据的用途。</p>
+
+
+
+<p class="wp-block-paragraph">而 TelemetryCleaner 的开发者也在自己的 OPPO 手机上发现，预装的中国联通 <strong>SystemHelper</strong> 组件会读取并上传以下数据：</p>
+
+
+
+<ul class="wp-block-list">
+<li>地理位置信息</li>
+
+
+
+<li>设备及 SIM 卡标识</li>
+
+
+
+<li>已安装的应用列表</li>
+
+
+
+<li>按应用统计的网络流量</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">也就是说，除了知道你在哪里、使用什么手机之外，这些数据还可以反映出你安装了哪些应用，以及各个应用消耗了多少网络流量。</p>
+
+
+
+<p class="wp-block-paragraph">于是，就有了 TelemetryCleaner。</p>
+
+
+
+<h2 class="wp-block-heading">TelemetryCleaner</h2>
+
+
+
+<p class="wp-block-paragraph">TelemetryCleaner 的使用很简单，安装之后，通过 <strong><a href="https://www.appinn.com/tag/shizuku/">Shizuku</a></strong> 授权，就能扫描手机中已知的运营商数据采集组件。</p>
+
+
+
+<p class="wp-block-paragraph">主要功能包括：</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>检测</strong>：查看手机中预装了哪些运营商组件。</li>
+
+
+
+<li><strong>权限查看</strong>：查看这些组件申请了哪些系统权限。</li>
+
+
+
+<li><strong>卸载与恢复</strong>：选择需要卸载的组件，也可以在卸载后重新安装。</li>
+
+
+
+<li><strong>多空间管理</strong>：支持分别处理主空间、系统分身中的组件。</li>
+
+
+
+<li><strong>自动清理</strong>：定期检查并卸载指定组件，默认关闭。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">无需 Root，也无需解锁 Bootloader。对于已经 Root 的手机，可以直接使用 Root 模式，无需安装 Shizuku。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="TelemetryCleaner &#8211; 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper 20" class="wp-image-61171" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-29-at-5.10.24-PM402x.avif" title="TelemetryCleaner &#8211; 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper 21" /></figure>
+
+
+
+<h2 class="wp-block-heading">支持哪些手机？</h2>
+
+
+
+<p class="wp-block-paragraph">目前，TelemetryCleaner 内置的运营商组件检测清单已经覆盖了不少主流国产手机品牌：</p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>手机品牌</th><th>涉及运营商</th></tr><tr><td>跨品牌通用组件</td><td>联通</td></tr><tr><td>OPPO、一加、realme</td><td>移动、电信</td></tr><tr><td>小米、Redmi、POCO</td><td>移动、电信</td></tr><tr><td>华为及旧荣耀</td><td>移动、电信</td></tr><tr><td>荣耀</td><td>移动、电信</td></tr><tr><td>魅族</td><td>移动</td></tr><tr><td>vivo</td><td>移动、电信</td></tr><tr><td>初代红魔</td><td>电信</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">不过，部分手机系统对这些组件进行了额外保护，比如 vivo 的 <code>com.vivo.devicereg</code>、ColorOS 的 <code>com.oplus.olc</code>，需要借助 Dhizuku 提供的设备所有者权限，或者使用 Root 模式进行卸载。</p>
+
+
+
+<h2 class="wp-block-heading">卸载之后，还能恢复吗？</h2>
+
+
+
+<p class="wp-block-paragraph">可以。</p>
+
+
+
+<p class="wp-block-paragraph">TelemetryCleaner 在免 Root 模式下，只会针对指定的 Android 用户空间卸载这些组件，系统分区中的原始安装包依然保留。</p>
+
+
+
+<p class="wp-block-paragraph">如果卸载后发现手机出现异常，可以通过 TelemetryCleaner 恢复这些组件。</p>
+
+
+
+<p class="wp-block-paragraph">开发者也特别说明，运营商在手机入网、自注册、网络运维等场景中，确实存在收集数据的需求。</p>
+
+
+
+<p class="wp-block-paragraph">所以，青小蛙建议各位可以先用 <strong>TelemetryCleaner</strong> 扫描一下自己的手机，看看究竟预装了哪些运营商组件，再决定是否卸载。</p>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<p class="wp-block-paragraph">TelemetryCleaner 完全免费，采用 MIT 开源协议，支持 Android 10 及以上版本。</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://github.com/Eynnzerr/TelemetryCleaner" rel="noopener" target="_blank">GitHub</a> / <a href="https://d.appinn.com/telemetrycleaner/" rel="noopener" target="_blank">搬运</a></li>
+
+
+
+<li><a href="https://github.com/RikkaApps/Shizuku/releases" rel="noopener" target="_blank">Shizuku 下载</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">对于 Android 11 及以上版本的用户，可以通过无线调试启动 Shizuku，整个过程连电脑都不需要。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>TelemetryCleaner</strong> 于 11 月 11 日上线，短短半个多月，就已经在 GitHub 上获得了近 3800 颗星。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/telemetrycleaner/</p>
+<hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/telemetrycleaner/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/telemetrycleaner/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Sun, 29 Nov 2026 09:15:13 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 09:15:13 +0000</pubDate>
+</item>
+
+<item>
 <title>Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存</title>
 <link>https://www.appinn.com/strata-0-2-23/</link>
 <guid>https://www.appinn.com/strata-0-2-23/</guid>
 <content:encoded><![CDATA[
-<div> 关键词：Strata 0.2.23、Inkling-2-Mini、SQ-20 v2、DFlash 2、本地推理<br><br>总结: 0.2.23更新双引擎/两GGUF/SQ-20 v2/DFlash 2，需分引擎；Inkling-2-Mini：Apache 2.0，26.4B/5.4B激活/20GB，图文、思考、工具、Agent、编程、1M上下文；提示词提速；智力同Qwen3.8-27B，部分编程更强，激活约1/5；五版本按显存选；3090为94 tokens/s；v2降速且Agent骤降，建议暂留旧版；开源免费跨平台。 <div>
+<div> 关键词：Strata 0.2.23、Inkling-2-Mini、SQ-20 v2、DFlash 2、本地推理<br /><br />总结: 0.2.23更新双引擎/两GGUF/SQ-20 v2/DFlash 2，需分引擎；Inkling-2-Mini：Apache 2.0，26.4B/5.4B激活/20GB，图文、思考、工具、Agent、编程、1M上下文；提示词提速；智力同Qwen3.8-27B，部分编程更强，激活约1/5；五版本按显存选；3090为94 tokens/s；v2降速且Agent骤降，建议暂留旧版；开源免费跨平台。 <div>
 <p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">青小蛙最近一直在使用的本地大模型推理工具 <a href="https://www.appinn.com/tag/strata/">Strata</a> 又更新了。</p>
 
 
@@ -336,9 +1377,7 @@
 <a href="https://www.appinn.com/strata-0-2-23/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/strata-0-2-23/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Sun, 29 Nov 2026 08:19:18 +0000</pubDate>
-<pubDate>Sun, 29 Nov 2026 08:19:18 +0000</pubDate>
 </item>
-
 <item>
 <title>10 款热门开源项目｜旧手机当控制面板，Mac 刘海变文件架</title>
 <link>https://www.appinn.com/open-source-roundup-20261128/</link>

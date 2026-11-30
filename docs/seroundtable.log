@@ -87,3 +87,18 @@ Existing_entries: 25
 Fetching from https://www.seroundtable.com/index.rdf
 append_entries: 0
 Finish: 2026-11-29 08:30:14.170793
+------------------------------------------------------
+Started: 2026-11-30 09:39:02.265724
+Existing_entries: 25
+Fetching from https://www.seroundtable.com/index.rdf
+Token length: 238
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Search Hanukkah Menorah Is Live For 2026](https://www.seroundtable.com/google-hanukkah-menorah-easter-egg-42641.html)
+Token length: 297
+Summarized using deepseek-v4.1-flash-1017
+Append: [Click Data Coming To Google Search Console Generative Al Report](https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html)
+Token length: 350
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Search Ranking Volatility - The Calm Before The Storm](https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html)
+append_entries: 3
+Finish: 2026-11-30 09:39:29.026050

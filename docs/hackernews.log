@@ -180,3 +180,49 @@ Append: [Audible removes download option for purchased audiobooks](https://consu
 Append: [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html)
 append_entries: 20
 Finish: 2026-11-29 08:31:27.484450
+------------------------------------------------------
+Started: 2026-11-30 09:39:29.677176
+Existing_entries: 78
+Fetching from https://hnrss.org/frontpage
+Token length: 52
+Summarized using deepseek-v4.1-flash-1017
+Append: [AWS Launches Quick Docs, Sheets and Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/)
+Token length: 55
+Summarized using deepseek-v4.1-flash-1017
+Append: [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
+Token length: 56
+Summarized using deepseek-v4.1-flash-1017
+Append: [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)
+Token length: 56
+Summarized using deepseek-v4.1-flash-1017
+Append: [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies)
+Token length: 44
+Summarized using deepseek-v4.1-flash-1017
+Append: [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
+Token length: 55
+Summarized using deepseek-v4.1-flash-1017
+Append: [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/)
+Token length: 56
+Summarized using deepseek-v4.1-flash-1017
+Append: [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum)
+Append: [Banned from Google?](https://bannedfromgoogle.com/)
+Append: [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864)
+Append: [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
+Append: [Underrated reasons to be thankful VI](https://dynomight.net/thanks-6/)
+Append: [Microplastics in household dust](https://idw-online.de/en/news881452)
+Append: [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
+Append: [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
+Append: [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
+Append: [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
+Append: ["This message has been on the screen for almost two hours now."](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/)
+append_entries: 20
+Finish: 2026-11-30 09:41:16.859092
