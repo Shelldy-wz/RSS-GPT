@@ -88,3 +88,24 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper](https://www.appinn.com/telemetrycleaner/)
 append_entries: 5
 Finish: 2026-11-30 09:43:33.675202
+------------------------------------------------------
+Started: 2026-12-01 17:18:53.251565
+Existing_entries: 20
+Fetching from https://www.appinn.com/feed/
+Token length: 1376
+Summarized using deepseek-v4.1-flash-1017
+Append: [插上U盘就获得 root 权限，Linux 曝出只在电影里才能见到的安全漏洞 usb2shell（CVE-2026-98232）](https://www.appinn.com/linux-usb2shell/)
+Token length: 2599
+Summarized using deepseek-v4.1-flash-1017
+Append: [15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum](https://www.appinn.com/file-browser-quantum/)
+Token length: 1672
+Summarized using deepseek-v4.1-flash-1017
+Append: [下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元](https://www.appinn.com/fluxdown/)
+Token length: 350
+Summarized using deepseek-v4.1-flash-1017
+Append: [123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费](https://www.appinn.com/123pan-free-upload-download-restrictions/)
+Token length: 654
+Summarized using deepseek-v4.1-flash-1017
+Append: [CloudCone 2026 黑五加场：洛杉矶 VPS 年付 11.99 美元起，续费同价](https://www.appinn.com/cloudcone-cyber-monday-2026/)
+append_entries: 5
+Finish: 2026-12-01 17:21:34.965670

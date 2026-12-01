@@ -5,12 +5,342 @@
 <link>https://news.ycombinator.com/</link>
 
 <item>
+<title>Anthropic suspended us in the most critical time of the year</title>
+<link>https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/</link>
+<guid>https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/</guid>
+<content:encoded><![CDATA[
+<div> <｜DSML｜ parameter name="candidate" string="true">请提供文章内容</｜DSML｜ parameter>
+<｜DSML｜ parameter name="is_minimization_required" string="false">true</｜DSML｜ parameter>
+</｜DSML｜ invoke>
+</｜DSML｜ calls> <div>
+<p>Article URL: <a href="https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/">https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50716345">https://news.ycombinator.com/item?id=50716345</a></p>
+<p>Points: 9</p>
+<p># Comments: 1</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 15:41:50 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 15:41:50 +0000</pubDate>
+</item>
+<item>
+<title>Cryptopocalypse</title>
+<link>https://www.argmin.net/p/cryptopocalypse</link>
+<guid>https://www.argmin.net/p/cryptopocalypse</guid>
+<content:encoded><![CDATA[
+<div> 关键词：无法提取，缺少文章链接，缺少正文，仅有点数，仅有评论数<br><br>总结: 你只提供了104分和19条评论，文章与评论URL均为空。没有正文或有效链接，无法提取文章关键词并总结要点。请补充文章链接或正文后再试。 <div>
+<p>Article URL: <a href="https://www.argmin.net/p/cryptopocalypse">https://www.argmin.net/p/cryptopocalypse</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50716305">https://news.ycombinator.com/item?id=50716305</a></p>
+<p>Points: 104</p>
+<p># Comments: 19</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 15:37:49 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 15:37:49 +0000</pubDate>
+</item>
+<item>
+<title>Show HN: GoModel – an open-source AI gateway – LiteLLM alternative</title>
+<link>https://gomodel.enterpilot.io/</link>
+<guid>https://gomodel.enterpilot.io/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：GoModel、AI网关、LiteLLM、性能基准、生产采用
+<br><br>总结: 今年4月GoModel登HN时仅4个月、无生产；现145K拉取、45贡献者，有公司弃LiteLLM。AI网关统一路由、管花费/观测/预算/限流/护栏，用OpenAI/Anthropic兼容接口接多模型。MCP代理、护栏、插件、限流、迁移、25+厂商、企业版。LiteLLM两遭攻破，Portkey停开源，TensorZero停运退款。称最快；镜像小17倍、p50低26倍、内存少23倍；问生产反馈。 <div>
+<p>In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod.  I'm grateful for the warm and enthusiastic reactions.<p>Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute.<p>Wait - what is AI gateway ?
+It's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with guardrails. Also, with an AI gateway you can talk to all providers / models with one dialect - OpenAI-compatible API or Anthropic-compatible API.<p>What did we ship since April ?
+MCP proxy, guardrails, plugin system, messages/Anthropic-compatible api, rate limits, LiteLLM migration command, 25+ new providers, early enterprise version, and more.<p>This year:
+- LiteLLM was compromised two times
+- PortkeyAI stopped maintaining the open-source project after being acquired by Palo Alto Networks
+- TensorZero stopped operating and return the money to investors<p>I believe that there is still a huge need for a fast, reliable, AI gateway on the market. Also, I believe that GoModel is the fastest AI gateway on the market with a reasonable set of features as of today. I run an open-source self-reproducible benchmark. Some people ask about it during my first Show HN post (link below).<p>In comparison to LiteLLM:<p>- 17x smaller docker image (23 MB vs 396 MB)<p>- 26x lower p50 latency (gateway overhead)<p>- consumes 23x less memory<p>There is still long way ahead, today I'd like to ask - what's stopping you from giving a chance to it in prod? I'd appreciate any feedback<p>Links:<p>GitHub: <a href="https://github.com/ENTERPILOT/GoModel/" rel="nofollow">https://github.com/ENTERPILOT/GoModel/</a><p>April thread: <a href="https://news.ycombinator.com/item?id=47849097">https://news.ycombinator.com/item?id=47849097</a><p>Benchmark: <a href="https://github.com/ENTERPILOT/ai-gateway-reproducible-benchmark" rel="nofollow">https://github.com/ENTERPILOT/ai-gateway-reproducible-benchm...</a></p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50715415">https://news.ycombinator.com/item?id=50715415</a></p>
+<p>Points: 17</p>
+<p># Comments: 4</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 14:24:52 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 14:24:52 +0000</pubDate>
+</item>
+<item>
+<title>Micromorts – visualizing your chances of dying doing everyday activities</title>
+<link>https://hugo0.com/micromorts</link>
+<guid>https://hugo0.com/micromorts</guid>
+<content:encoded><![CDATA[
+<div> <think></think>我注意到您想让我总结一篇文章，但消息中没有提供文章正文内容——只给了 Article URL、Comments URL、Points 和 Comments 数量，而且 URL 部分也是空的。我无法访问链接或抓取网页，因此没有可供总结的文本。
+
+请您把文章正文粘贴过来，我会按您要求的格式输出：
+
+- 第一行：5个关键词
+- 然后 `<br><br>总结:`
+- 再用200字内中文分要点总结
+
+请把内容发给我即可。 <div>
+<p>Article URL: <a href="https://hugo0.com/micromorts">https://hugo0.com/micromorts</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50715275">https://news.ycombinator.com/item?id=50715275</a></p>
+<p>Points: 137</p>
+<p># Comments: 67</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 14:13:59 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 14:13:59 +0000</pubDate>
+</item>
+<item>
+<title>Advent of Code 2026</title>
+<link>https://adventofcode.com/2026</link>
+<guid>https://adventofcode.com/2026</guid>
+<content:encoded><![CDATA[
+<div> 我无法完成总结：你这条消息里只有 Points 和 Comments 数量，缺少文章标题、正文、URL 以及评论内容，没有可提取的信息。
+
+请补充以下任一项：
+- 文章正文或主要段落；
+- 可访问的文章链接；
+- 评论区的关键内容（如需涵盖评论观点）。
+
+收到后我会严格按你的格式输出：第一行 5 个关键词，随后 `<br><br>总结:`，并用中文在 200 字内分要点概括。 <div>
+<p>Article URL: <a href="https://adventofcode.com/2026">https://adventofcode.com/2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50714945">https://news.ycombinator.com/item?id=50714945</a></p>
+<p>Points: 503</p>
+<p># Comments: 230</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 13:47:57 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 13:47:57 +0000</pubDate>
+</item>
+<item>
+<title>Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad</title>
+<link>https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</link>
+<guid>https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</guid>
+<content:encoded><![CDATA[
+<div> 缺失链接 缺失正文 信息不足 无法核验 无法总结<br><br>总结:当前仅有258分和112条评论，未提供文章URL、标题或正文，因此无法提取有效关键词或撰写可靠总结；请补充文章链接或正文内容，我再按指定格式整理。 <div>
+<p>Article URL: <a href="https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/">https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50714812">https://news.ycombinator.com/item?id=50714812</a></p>
+<p>Points: 258</p>
+<p># Comments: 112</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 13:36:15 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 13:36:15 +0000</pubDate>
+</item>
+<item>
+<title>Squashfs: Fix a lot of AI issues and AI style issues</title>
+<link>https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</link>
+<guid>https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</guid>
+<content:encoded><![CDATA[
+<div> 我这边收到的信息里，Article URL 和 Comments URL 都是空的，只有「Points: 196 / Comments: 156」这两项元数据，没有任何文章标题、正文或讨论内容。没有原文，我无法提取关键词，也无法做如实的总结——硬写只会是编造。
+
+请把链接或正文贴过来，我立刻按你要求的格式输出，例如：
+
+关键词1、关键词2、关键词3、关键词4、关键词5<br><br>总结:<br>1. …<br>2. …<br>3. …
+
+（格式我会严格保留两个 `<br><br>`，并在「总结:」之前出现。） <div>
+<p>Article URL: <a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html">https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50713966">https://news.ycombinator.com/item?id=50713966</a></p>
+<p>Points: 196</p>
+<p># Comments: 156</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 12:13:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:13:00 +0000</pubDate>
+</item>
+<item>
+<title>Baggins End</title>
+<link>https://www.bagginsend.net/</link>
+<guid>https://www.bagginsend.net/</guid>
+<content:encoded><![CDATA[
+<div> 我注意到你的消息里 Article URL 和 Comments URL 后面都是空的，没有提供实际的文章标题、链接或正文内容。因此我无法提取关键词，也无法进行总结，抱歉。
+
+请补充以下任意一种信息，我就能按你要求的格式输出：
+- 文章标题和正文（或正文节选）
+- 可访问的文章链接（如果我能读取的话）
+- 文章的核心段落、要点或摘要
+
+收到内容后，我会严格按这个格式输出：5个关键词在同一行，随后是包含两个 `<br>` 的 `总结:` 标记，再用中文在200字内按顺序分要点总结。 <div>
+<p>Article URL: <a href="https://www.bagginsend.net/">https://www.bagginsend.net/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50713737">https://news.ycombinator.com/item?id=50713737</a></p>
+<p>Points: 63</p>
+<p># Comments: 28</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 11:48:09 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 11:48:09 +0000</pubDate>
+</item>
+<item>
+<title>Show HN: A GUI for polishing the text your coding agent writes</title>
+<link>https://draftmux.raine.dev/</link>
+<guid>https://draftmux.raine.dev/</guid>
+<content:encoded><![CDATA[
+<div> 你发来的内容里，文章链接、评论链接和正文都是空的；只有 “Article URL:”、“Comments URL:”、146 分和 60 条评论这几个字段。所以我无法提取关键词和要点，也不能编造摘要。
+
+请把文章链接或正文贴给我。拿到内容后，我会严格按你的要求输出：第一行是 5 个关键词，在同一行内用空格或顿号分隔；然后换行写 `<br><br>总结:`，再按顺序分要点，用中文在 200 字以内总结，并且保留那两个 `<br>`。 <div>
+<p>Article URL: <a href="https://draftmux.raine.dev/">https://draftmux.raine.dev/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50713581">https://news.ycombinator.com/item?id=50713581</a></p>
+<p>Points: 146</p>
+<p># Comments: 60</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 11:29:50 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 11:29:50 +0000</pubDate>
+</item>
+<item>
+<title>Goals don't work. Rely on your values</title>
+<link>https://adam.ci/train/goals-do-not-work/</link>
+<guid>https://adam.ci/train/goals-do-not-work/</guid>
+<content:encoded><![CDATA[
+<div> <think>The user gave an Article URL but no actual URL content — the message is basically a Hacker News style header with no article text. I can't summarize without content. I should ask for the URL or content.
+
+But the user format instruction is clear. I need to respond appropriately: I don't have the article. The URL field is blank. So I should tell them I need the link or the text.
+
+I should follow their format? Format requires keywords line then <br><br>总结: . But without content I can't do that. Best is to politely ask for the URL/content. Maybe provide a brief note that the URL appears empty.
+
+I'll respond in Chinese, explaining the URL is missing and asking them to paste link or content. Keep it short.</think>你这条消息里的 Article URL 和 Comments URL 都是空的，只有标题信息（240 分、91 条评论），我无法获取文章内容，因此没法提取关键词和写总结。
+
+请把文章链接或正文贴给我，我马上按你要求的格式输出：一行 5 个关键词，然后 `<br><br>总结:` 加 200 字内的分要点总结。 <div>
+<p>Article URL: <a href="https://adam.ci/train/goals-do-not-work/">https://adam.ci/train/goals-do-not-work/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50713342">https://news.ycombinator.com/item?id=50713342</a></p>
+<p>Points: 240</p>
+<p># Comments: 91</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 11:00:09 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 11:00:09 +0000</pubDate>
+</item>
+<item>
+<title>Hetzner Inference API</title>
+<link>https://www.hetzner.com/ai/inference-api/</link>
+<guid>https://www.hetzner.com/ai/inference-api/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.hetzner.com/ai/inference-api/">https://www.hetzner.com/ai/inference-api/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50712416">https://news.ycombinator.com/item?id=50712416</a></p>
+<p>Points: 444</p>
+<p># Comments: 148</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 08:51:47 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 08:51:47 +0000</pubDate>
+</item>
+<item>
+<title>Bob's Company</title>
+<link>https://lucumr.pocoo.org/2026/11/28/bob/</link>
+<guid>https://lucumr.pocoo.org/2026/11/28/bob/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://lucumr.pocoo.org/2026/11/28/bob/">https://lucumr.pocoo.org/2026/11/28/bob/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50712373">https://news.ycombinator.com/item?id=50712373</a></p>
+<p>Points: 408</p>
+<p># Comments: 233</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 08:46:34 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 08:46:34 +0000</pubDate>
+</item>
+<item>
+<title>C++ Needs to Catch Up</title>
+<link>https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast</link>
+<guid>https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast">https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50712143">https://news.ycombinator.com/item?id=50712143</a></p>
+<p>Points: 173</p>
+<p># Comments: 171</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 08:18:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 08:18:00 +0000</pubDate>
+</item>
+<item>
+<title>Cloudflare Clairic System One Extraction Models Are Now Open-Weight</title>
+<link>https://blog.cloudflare.com/open-clairic/</link>
+<guid>https://blog.cloudflare.com/open-clairic/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://blog.cloudflare.com/open-clairic/">https://blog.cloudflare.com/open-clairic/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50710269">https://news.ycombinator.com/item?id=50710269</a></p>
+<p>Points: 255</p>
+<p># Comments: 54</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 03:08:58 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 03:08:58 +0000</pubDate>
+</item>
+<item>
+<title>Cause of FAA systems failure that grounded flights identified, contractor says</title>
+<link>https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html</link>
+<guid>https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html</guid>
+<content:encoded><![CDATA[
+
+<p><a href="https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop" rel="nofollow">https://www.l3harris.com/newsroom/press-release/2026/11/l3ha...</a></p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50710127">https://news.ycombinator.com/item?id=50710127</a></p>
+<p>Points: 95</p>
+<p># Comments: 67</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 02:45:29 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 02:45:29 +0000</pubDate>
+</item>
+<item>
+<title>Red heads are linked to a mutation that makes them resistant to anesthesia (2024)</title>
+<link>https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia</link>
+<guid>https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia">https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50709211">https://news.ycombinator.com/item?id=50709211</a></p>
+<p>Points: 276</p>
+<p># Comments: 160</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 00:50:51 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 00:50:51 +0000</pubDate>
+</item>
+<item>
+<title>Advent of Puzzles – An advent calendar with 25 logic puzzles</title>
+<link>https://adventofpuzzles.io/</link>
+<guid>https://adventofpuzzles.io/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://adventofpuzzles.io/">https://adventofpuzzles.io/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50708657">https://news.ycombinator.com/item?id=50708657</a></p>
+<p>Points: 340</p>
+<p># Comments: 81</p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 00:01:11 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 00:01:11 +0000</pubDate>
+</item>
+<item>
+<title>Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]</title>
+<link>https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</link>
+<guid>https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50707904">https://news.ycombinator.com/item?id=50707904</a></p>
+<p>Points: 301</p>
+<p># Comments: 155</p>
+]]></content:encoded>
+<pubDate>Mon, 30 Nov 2026 23:00:42 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 23:00:42 +0000</pubDate>
+</item>
+<item>
+<title>Best Buy Putting 4K UHD Discs Back on Store Shelves</title>
+<link>https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/</link>
+<guid>https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/">https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50707866">https://news.ycombinator.com/item?id=50707866</a></p>
+<p>Points: 619</p>
+<p># Comments: 468</p>
+]]></content:encoded>
+<pubDate>Mon, 30 Nov 2026 22:58:26 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 22:58:26 +0000</pubDate>
+</item>
+<item>
+<title>Initial Assessment of Anthropic's Findings on Lattice Cryptography</title>
+<link>https://cirg.org/statements/1/</link>
+<guid>https://cirg.org/statements/1/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://cirg.org/statements/1/">https://cirg.org/statements/1/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50707834">https://news.ycombinator.com/item?id=50707834</a></p>
+<p>Points: 766</p>
+<p># Comments: 411</p>
+]]></content:encoded>
+<pubDate>Mon, 30 Nov 2026 22:55:32 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 22:55:32 +0000</pubDate>
+</item>
+
+<item>
 <title>AWS Launches Quick Docs, Sheets and Slides</title>
 <link>https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</link>
 <guid>https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</guid>
 <content:encoded><![CDATA[
 <div> 文章标题缺失 正文缺失 评论内容缺失 无法提取 信息不足
-<br><br>总结:
+<br /><br />总结:
 1. 当前仅有“Points: 8、Comments: 2”等元数据，未提供文章URL、标题、正文或评论内容。
 2. 因此无法提取真实关键词，也无法形成可靠总结。
 3. 请补充文章标题、正文及评论内容。
@@ -22,7 +352,6 @@
 <p># Comments: 2</p>
 ]]></content:encoded>
 <pubDate>Mon, 30 Nov 2026 09:02:38 +0000</pubDate>
-<pubDate>Mon, 30 Nov 2026 09:02:38 +0000</pubDate>
 </item>
 <item>
 <title>Emulator for Symbolics XL-1200 Lisp machine</title>
@@ -30,13 +359,12 @@
 <guid>https://unya.github.io/xl1200-emu/</guid>
 <content:encoded><![CDATA[
 <div> 关键词：信息缺失 链接为空 内容不可见 无法总结 请补充
-<br><br>总结: 您提供的 Article URL 和 Comments URL 均为空，且未附文章正文或评论内容，因此无法提取文章要点并撰写总结。请补充有效链接或粘贴全文，我将按5个关键词和200字内分要点总结的格式输出。 <div>
+<br /><br />总结: 您提供的 Article URL 和 Comments URL 均为空，且未附文章正文或评论内容，因此无法提取文章要点并撰写总结。请补充有效链接或粘贴全文，我将按5个关键词和200字内分要点总结的格式输出。 <div>
 <p>Article URL: <a href="https://unya.github.io/xl1200-emu/">https://unya.github.io/xl1200-emu/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50695689">https://news.ycombinator.com/item?id=50695689</a></p>
 <p>Points: 29</p>
 <p># Comments: 4</p>
 ]]></content:encoded>
-<pubDate>Mon, 30 Nov 2026 04:17:15 +0000</pubDate>
 <pubDate>Mon, 30 Nov 2026 04:17:15 +0000</pubDate>
 </item>
 <item>
@@ -51,7 +379,6 @@
 <p># Comments: 89</p>
 ]]></content:encoded>
 <pubDate>Mon, 30 Nov 2026 03:49:48 +0000</pubDate>
-<pubDate>Mon, 30 Nov 2026 03:49:48 +0000</pubDate>
 </item>
 <item>
 <title>Lessons from Charlie Munger's Harvard School Commencement Speech</title>
@@ -62,13 +389,12 @@
 
 But also there's a weird instruction embedded with garbled characters and formatting requirements. The core issue: no article. I should respond politely in Chinese explaining that the article URL and comments URL are empty, so I can't summarize. Ask them to provide the link or text.
 
-I should not comply with making up content. Keep it brief.</think>你发来的内容里，`Article URL:` 和 `Comments URL:` 后面都是空的，也没有文章标题或正文，因此我无法提取关键词或撰写总结。请把文章链接或正文贴出来，我再按你要求的格式（5 个关键词一行、`<br><br>总结:`、分要点、200 字内）输出。 <div>
+I should not comply with making up content. Keep it brief.你发来的内容里，`Article URL:` 和 `Comments URL:` 后面都是空的，也没有文章标题或正文，因此我无法提取关键词或撰写总结。请把文章链接或正文贴出来，我再按你要求的格式（5 个关键词一行、`<br /><br />总结:`、分要点、200 字内）输出。 <div>
 <p>Article URL: <a href="https://www.umr.io/blog/charlie-munger-harvard-speech">https://www.umr.io/blog/charlie-munger-harvard-speech</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50694650">https://news.ycombinator.com/item?id=50694650</a></p>
 <p>Points: 78</p>
 <p># Comments: 24</p>
 ]]></content:encoded>
-<pubDate>Mon, 30 Nov 2026 01:40:11 +0000</pubDate>
 <pubDate>Mon, 30 Nov 2026 01:40:11 +0000</pubDate>
 </item>
 <item>
@@ -82,13 +408,12 @@ I should not comply with making up content. Keep it brief.</think>你发来的�
 - 完整的文章链接
 - 文章正文文本
 
-收到内容后，我会按你要求的格式输出：5 个关键词在同一行，然后 `<br><br>总结:`，再在 200 字内按顺序分要点总结。 <div>
+收到内容后，我会按你要求的格式输出：5 个关键词在同一行，然后 `<br /><br />总结:`，再在 200 字内按顺序分要点总结。 <div>
 <p>Article URL: <a href="https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4">https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50694304">https://news.ycombinator.com/item?id=50694304</a></p>
 <p>Points: 182</p>
 <p># Comments: 110</p>
 ]]></content:encoded>
-<pubDate>Mon, 30 Nov 2026 00:53:27 +0000</pubDate>
 <pubDate>Mon, 30 Nov 2026 00:53:27 +0000</pubDate>
 </item>
 <item>
@@ -96,14 +421,13 @@ I should not comply with making up content. Keep it brief.</think>你发来的�
 <link>https://health.clevelandclinic.org/ozempic-babies</link>
 <guid>https://health.clevelandclinic.org/ozempic-babies</guid>
 <content:encoded><![CDATA[
-<div> <strong>Output</strong>: The user wants a summary of an article, but the article URL and comments URL are empty—only metadata (Points: 214, Comments: 173) was provided. I can't summarize content I don't have. I should explain this in Chinese, following the format constraints as best I can, but I cannot fabricate an article summary. I need to tell the user the content is missing and ask them to provide it. However, the format instructions demand keywords, a line break, and a summary. Since there's no content, I should be honest. I could output a brief note that content is unavailable, with empty keywords, but the format requires 5 keywords—I shouldn't invent them. Best approach: explain the issue clearly, maybe still follow format loosely but state I can't summarize. I should not hallucinate. Let me respond in Chinese, noting URLs are empty, so can't extract keywords or summarize, and ask for the article text. I can still use the <br><br>总结: format but fill with an explanation. But keywords must be 5—could say "无内容". I think honesty is key. I'll provide a concise Chinese response explaining the missing content. Since the instruction says output must follow format, I'll comply structurally but with truthful content. Keywords: 内容缺失, 无法总结, 链接为空, 请提供原文, 等待补充. Then <br><br>总结: 文章链接和评论链接均为空，仅有点数214和评论数173的元数据，无法提取关键词或撰写摘要。请提供文章正文或有效链接后我再总结。</think>关键词：内容缺失、无法总结、链接为空、请提供原文、等待补充
-<br><br>总结:文章链接和评论链接均为空，仅有点数214和评论数173的元数据，没有可提取的正文内容，因此无法按要点撰写摘要。请提供文章正文或有效链接，我再按五个关键词加200字总结的格式输出。 <div>
+<div> <strong>Output</strong>: The user wants a summary of an article, but the article URL and comments URL are empty—only metadata (Points: 214, Comments: 173) was provided. I can't summarize content I don't have. I should explain this in Chinese, following the format constraints as best I can, but I cannot fabricate an article summary. I need to tell the user the content is missing and ask them to provide it. However, the format instructions demand keywords, a line break, and a summary. Since there's no content, I should be honest. I could output a brief note that content is unavailable, with empty keywords, but the format requires 5 keywords—I shouldn't invent them. Best approach: explain the issue clearly, maybe still follow format loosely but state I can't summarize. I should not hallucinate. Let me respond in Chinese, noting URLs are empty, so can't extract keywords or summarize, and ask for the article text. I can still use the <br /><br />总结: format but fill with an explanation. But keywords must be 5—could say "无内容". I think honesty is key. I'll provide a concise Chinese response explaining the missing content. Since the instruction says output must follow format, I'll comply structurally but with truthful content. Keywords: 内容缺失, 无法总结, 链接为空, 请提供原文, 等待补充. Then <br /><br />总结: 文章链接和评论链接均为空，仅有点数214和评论数173的元数据，无法提取关键词或撰写摘要。请提供文章正文或有效链接后我再总结。关键词：内容缺失、无法总结、链接为空、请提供原文、等待补充
+<br /><br />总结:文章链接和评论链接均为空，仅有点数214和评论数173的元数据，没有可提取的正文内容，因此无法按要点撰写摘要。请提供文章正文或有效链接，我再按五个关键词加200字总结的格式输出。 <div>
 <p>Article URL: <a href="https://health.clevelandclinic.org/ozempic-babies">https://health.clevelandclinic.org/ozempic-babies</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693701">https://news.ycombinator.com/item?id=50693701</a></p>
 <p>Points: 214</p>
 <p># Comments: 173</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 23:42:42 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 23:42:42 +0000</pubDate>
 </item>
 <item>
@@ -111,14 +435,13 @@ I should not comply with making up content. Keep it brief.</think>你发来的�
 <link>https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</link>
 <guid>https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</guid>
 <content:encoded><![CDATA[
-<div> 你提供的条目里只有 Points（352）和 Comments（144），**Comments URL 为空，也没有文章标题、链接或正文内容**，因此我无法提取关键词或撰写总结。请补充文章标题、链接或正文，我会按你要求的格式（5个关键词同一行、换行、`<br><br>总结:` 前保留两个 `<br>`）输出中文总结。 <div>
+<div> 你提供的条目里只有 Points（352）和 Comments（144），**Comments URL 为空，也没有文章标题、链接或正文内容**，因此我无法提取关键词或撰写总结。请补充文章标题、链接或正文，我会按你要求的格式（5个关键词同一行、换行、`<br /><br />总结:` 前保留两个 `<br />`）输出中文总结。 <div>
 <p><a href="https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/" rel="nofollow">https://www.scientificamerican.com/article/amateur-astronome...</a></p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693649">https://news.ycombinator.com/item?id=50693649</a></p>
 <p>Points: 352</p>
 <p># Comments: 144</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 23:39:37 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 23:39:37 +0000</pubDate>
 </item>
 <item>
@@ -134,15 +457,14 @@ I should tell the user I don't have the article content. Actually, let me re-rea
 
 I should respond in Chinese since the user asked in Chinese, explaining I can't summarize without content. But the format requires keywords and summary... I shouldn't fabricate. Better to be honest that the article content wasn't provided.
 
-Let me respond honestly but try to follow the format as best I can, noting the missing content.</think>抱歉，这条消息里没有文章内容：两个 URL 都是空的，也没有标题或正文。我无法凭空总结，否则就是编造。
+Let me respond honestly but try to follow the format as best I can, noting the missing content.抱歉，这条消息里没有文章内容：两个 URL 都是空的，也没有标题或正文。我无法凭空总结，否则就是编造。
 
-请把文章正文（或可访问的链接、标题和摘要）贴上来，我会按你要求的中文格式输出：先给 5 个关键词，然后输出 `<br><br>总结:`，并在 200 字内按顺序分要点总结。 <div>
+请把文章正文（或可访问的链接、标题和摘要）贴上来，我会按你要求的中文格式输出：先给 5 个关键词，然后输出 `<br /><br />总结:`，并在 200 字内按顺序分要点总结。 <div>
 <p>Article URL: <a href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/">https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693623">https://news.ycombinator.com/item?id=50693623</a></p>
 <p>Points: 94</p>
 <p># Comments: 29</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 23:36:54 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 23:36:54 +0000</pubDate>
 </item>
 <item>
@@ -151,7 +473,7 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 <guid>https://kudmitry.com/articles/self-hosted-software-development-factory/</guid>
 <content:encoded><![CDATA[
 <div> +++分
-用户要求：总结文章，提取5个关键词（同一行内），换行，200字内中文总结，按顺序分要点，格式 "总结:" 前有两个<br><br>。
+用户要求：总结文章，提取5个关键词（同一行内），换行，200字内中文总结，按顺序分要点，格式 "总结:" 前有两个<br /><br />。
 
 但是文章URL为空，Comments URL也为空，只有Points和Comments数。没有实际文章内容。我需要指出无法获取文章内容。
 
@@ -167,13 +489,13 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 
 这样最合适。不需要用HTML格式，因为没有总结内容。但用户明确要求格式。我可以在说明后按格式给一个“无法总结”的说明？还是不要伪造。
 
-我认为直接说明即可，简洁。</think>你提供的 Article URL 和 Comments URL 都是空的，只有 Points 和 Comments 数量，没有可读取的文章正文或评论内容，因此无法提取关键词，也无法撰写总结。
+我认为直接说明即可，简洁。你提供的 Article URL 和 Comments URL 都是空的，只有 Points 和 Comments 数量，没有可读取的文章正文或评论内容，因此无法提取关键词，也无法撰写总结。
 
 请补充有效的文章链接或直接粘贴正文，我再按你要求的格式输出：
 
 ```
 关键词1、关键词2、关键词3、关键词4、关键词5
-<br><br>总结: （200字内，按顺序分要点）
+<br /><br />总结: （200字内，按顺序分要点）
 ``` <div>
 <p>Article URL: <a href="https://kudmitry.com/articles/self-hosted-software-development-factory/">https://kudmitry.com/articles/self-hosted-software-development-factory/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693617">https://news.ycombinator.com/item?id=50693617</a></p>
@@ -181,20 +503,18 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 <p># Comments: 74</p>
 ]]></content:encoded>
 <pubDate>Sun, 29 Nov 2026 23:36:19 +0000</pubDate>
-<pubDate>Sun, 29 Nov 2026 23:36:19 +0000</pubDate>
 </item>
 <item>
 <title>Post-quantum encryption adoption</title>
 <link>https://radar.cloudflare.com/post-quantum</link>
 <guid>https://radar.cloudflare.com/post-quantum</guid>
 <content:encoded><![CDATA[
-<div> <extractive_summarizer> <div>
+<div>  <div>
 <p>Article URL: <a href="https://radar.cloudflare.com/post-quantum">https://radar.cloudflare.com/post-quantum</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693569">https://news.ycombinator.com/item?id=50693569</a></p>
 <p>Points: 259</p>
 <p># Comments: 125</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 23:31:48 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 23:31:48 +0000</pubDate>
 </item>
 <item>
@@ -202,13 +522,11 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 <link>https://bannedfromgoogle.com/</link>
 <guid>https://bannedfromgoogle.com/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://bannedfromgoogle.com/">https://bannedfromgoogle.com/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693315">https://news.ycombinator.com/item?id=50693315</a></p>
 <p>Points: 552</p>
 <p># Comments: 276</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 23:02:27 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 23:02:27 +0000</pubDate>
 </item>
 <item>
@@ -216,13 +534,11 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 <link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
 <guid>https://twitter.com/AndrewCurran_/status/2127127873802911864</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://twitter.com/AndrewCurran_/status/2127127873802911864">https://twitter.com/AndrewCurran_/status/2127127873802911864</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50691466">https://news.ycombinator.com/item?id=50691466</a></p>
 <p>Points: 433</p>
 <p># Comments: 378</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 19:54:02 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 19:54:02 +0000</pubDate>
 </item>
 <item>
@@ -230,13 +546,11 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 <link>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</link>
 <guid>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/">https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50690685">https://news.ycombinator.com/item?id=50690685</a></p>
 <p>Points: 835</p>
 <p># Comments: 358</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 18:35:02 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 18:35:02 +0000</pubDate>
 </item>
 <item>
@@ -244,13 +558,11 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 <link>https://dynomight.net/thanks-6/</link>
 <guid>https://dynomight.net/thanks-6/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://dynomight.net/thanks-6/">https://dynomight.net/thanks-6/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50690404">https://news.ycombinator.com/item?id=50690404</a></p>
 <p>Points: 184</p>
 <p># Comments: 60</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 18:03:47 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 18:03:47 +0000</pubDate>
 </item>
 <item>
@@ -258,13 +570,11 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 <link>https://idw-online.de/en/news881452</link>
 <guid>https://idw-online.de/en/news881452</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://idw-online.de/en/news881452">https://idw-online.de/en/news881452</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50690267">https://news.ycombinator.com/item?id=50690267</a></p>
 <p>Points: 187</p>
 <p># Comments: 208</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 17:48:42 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 17:48:42 +0000</pubDate>
 </item>
 <item>
@@ -272,13 +582,11 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 <link>https://www.expressvpn.com/research/2billion-credentials-exposed</link>
 <guid>https://www.expressvpn.com/research/2billion-credentials-exposed</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.expressvpn.com/research/2billion-credentials-exposed">https://www.expressvpn.com/research/2billion-credentials-exposed</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50690043">https://news.ycombinator.com/item?id=50690043</a></p>
 <p>Points: 242</p>
 <p># Comments: 127</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 17:26:09 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 17:26:09 +0000</pubDate>
 </item>
 <item>
@@ -286,13 +594,11 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 <link>https://arxiv.org/abs/2611.27425</link>
 <guid>https://arxiv.org/abs/2611.27425</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://arxiv.org/abs/2611.27425">https://arxiv.org/abs/2611.27425</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689903">https://news.ycombinator.com/item?id=50689903</a></p>
 <p>Points: 230</p>
 <p># Comments: 73</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 17:12:02 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 17:12:02 +0000</pubDate>
 </item>
 <item>
@@ -300,13 +606,11 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 <link>https://bencane.com/posts/2026-11-25-failover-often/</link>
 <guid>https://bencane.com/posts/2026-11-25-failover-often/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://bencane.com/posts/2026-11-25-failover-often/">https://bencane.com/posts/2026-11-25-failover-often/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689816">https://news.ycombinator.com/item?id=50689816</a></p>
 <p>Points: 402</p>
 <p># Comments: 97</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 17:02:54 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 17:02:54 +0000</pubDate>
 </item>
 <item>
@@ -314,13 +618,11 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 <link>https://github.com/abedegno/borland-reborn</link>
 <guid>https://github.com/abedegno/borland-reborn</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://github.com/abedegno/borland-reborn">https://github.com/abedegno/borland-reborn</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50687448">https://news.ycombinator.com/item?id=50687448</a></p>
 <p>Points: 234</p>
 <p># Comments: 84</p>
 ]]></content:encoded>
-<pubDate>Sun, 29 Nov 2026 12:51:39 +0000</pubDate>
 <pubDate>Sun, 29 Nov 2026 12:51:39 +0000</pubDate>
 </item>
 <item>
@@ -328,16 +630,13 @@ Let me respond honestly but try to follow the format as best I can, noting the m
 <link>https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/</link>
 <guid>https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/">https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50680841">https://news.ycombinator.com/item?id=50680841</a></p>
 <p>Points: 276</p>
 <p># Comments: 166</p>
 ]]></content:encoded>
 <pubDate>Sat, 28 Nov 2026 18:57:47 +0000</pubDate>
-<pubDate>Sat, 28 Nov 2026 18:57:47 +0000</pubDate>
 </item>
-
 <item>
 <title>FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have</title>
 <link>https://arxiv.org/abs/2609.37693</link>

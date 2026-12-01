@@ -71,3 +71,27 @@ Existing_entries: 21
 Fetching from https://www.semrush.com/blog/feed/
 append_entries: 0
 Finish: 2026-11-30 09:39:29.630962
+------------------------------------------------------
+Started: 2026-12-01 17:15:39.831473
+Existing_entries: 21
+Fetching from https://www.semrush.com/blog/feed/
+Token length: 110
+Summarized using deepseek-v4.1-flash-1017
+Append: [Can search engines detect AI content? (And do they care?)](https://www.semrush.com/blog/can-search-engines-detect-ai-content/)
+Token length: 133
+Summarized using deepseek-v4.1-flash-1017
+Append: [ChatGPT ads: How to run them and control your costs](https://www.semrush.com/blog/run-ads-on-chatgpt/)
+Token length: 104
+Summarized using deepseek-v4.1-flash-1017
+Append: [What is content engineering? A step-by-step guide](https://www.semrush.com/blog/content-engineering/)
+Token length: 154
+Summarized using deepseek-v4.1-flash-1017
+Append: [Reddit strategy for AI visibility: What's changed for 2027?](https://www.semrush.com/blog/reddit-strategy-for-ai-visibility/)
+Token length: 93
+Summarized using deepseek-v4.1-flash-1017
+Append: [DIY SEO: 6 steps anyone can follow to get results](https://www.semrush.com/blog/diy-seo/)
+Token length: 144
+Summarized using deepseek-v4.1-flash-1017
+Append: [What can you do with a free Semrush account?](https://www.semrush.com/blog/what-can-i-do-with-a-free-account-from-semrush/)
+append_entries: 6
+Finish: 2026-12-01 17:16:35.978095

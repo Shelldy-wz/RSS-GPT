@@ -4,6 +4,47 @@
 <title>Google Search Central Blog</title>
 <link>https://developers.google.com/search/blog/</link>
 
+<item>
+<title>How to be heard within the AI search conversation</title>
+<link>https://developers.google.com/search/blog/2026/12/the-ai-search-conversation</link>
+<guid>https://developers.google.com/search/blog/2026/12/the-ai-search-conversation</guid>
+<content:encoded><![CDATA[
+<div> Switching to Chinese summary: extract 5 keywords first on one line, then a 200-character Chinese summary with all points in order, formatted with '<br><br>总结:' exactly. The text: Google says as search behavior changes, site owners/businesses/creators wonder what to do to succeed in Google Search and AI features. Generative AI search features (AI Overviews, AI Mode) build on core Search ranking and quality systems, so years of SEO guidance remain valid. Keep under 200 Chinese characters. Keywords 5, one line. Then <br><br>总结: then summary. Need ensure format. Likely no need extra. Keep concise. Chinese chars count under 200. Let's draft keywords: 搜索方式变化、网站所有者、AI搜索功能、核心排名系统、SEO指南. That's 5. Summary: 随着人们搜索方式变化，网站所有者、企业、创作者等想知道如何在Google搜索及其AI功能中取得成功。Google的生成式AI搜索功能（如AI概览和AI模式）建立在核心搜索排名与质量系统之上，因此多年来提供的SEO指导仍然有效。 Count ~100. Output exactly. Ensure "<br><br>总结:" before summary. No extra punctuation? Fine.</think>搜索方式变化、网站所有者、AI搜索功能、核心排名系统、SEO指南
+<br><br>总结:随着人们搜索方式变化，网站所有者、企业、创作者等想知道如何在Google搜索及其AI功能中取得成功。Google的生成式AI搜索功能（如AI概览和AI模式）建立在核心搜索排名与质量系统之上，因此多年来提供的SEO指导仍然有效。 <div>
+<p>
+      As the way people are searching changes, we know website owners, businesses, creators and others
+  are wondering what new things they should be doing to succeed in Google Search and its AI
+  features. Our generative AI search features (such as AI Overviews and AI Mode) are built on our
+  core Search ranking and quality systems, so the SEO guidance we've given over the years remains
+  valid.
+      </p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Deeper insights into your Search generative AI and property group performance in Search Console</title>
+<link>https://developers.google.com/search/blog/2026/12/search-generative-ai-insights</link>
+<guid>https://developers.google.com/search/blog/2026/12/search-generative-ai-insights</guid>
+<content:encoded><![CDATA[
+<div> <think></think>关键词：AI搜索、细致问题、多格式内容、可信来源、Search Console  
+<br><br>总结:  
+1. AI 搜索让用户提出更细致、更具体的问题。  
+2. 用户越来越多地寻找多种媒体格式的内容。  
+3. 用户更倾向于来自可信来源的内容。  
+4. Google 正在 Search Console 中构建新的报告工具。  
+5. 这些工具帮助发布商、品牌和创作者了解内容在 Google 搜索中的发现方式，并获得更清晰的可见性。 <div>
+<p>
+      With AI in Search, people are bringing more nuanced and specific questions to Google, while
+  increasingly seeking out content across a range of media formats and from sources they trust. To
+  help publishers, brands, and creators get discovered, we have been building new reporting tools
+  in Search Console that provide clearer visibility into how people find their content on Google
+  Search.
+      </p>
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
 <title>New filtering and reporting capabilities in the Search Analytics API</title>

@@ -5,12 +5,934 @@
 <link>https://www.appinn.com</link>
 
 <item>
+<title>插上U盘就获得 root 权限，Linux 曝出只在电影里才能见到的安全漏洞 usb2shell（CVE-2026-98232）</title>
+<link>https://www.appinn.com/linux-usb2shell/</link>
+<guid>https://www.appinn.com/linux-usb2shell/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：usb2shell（CVE-2026-98232）、Linux内核、恶意USB、root权限、修复补丁
+<br><br>总结:1.插入特制USB即可获root，无需密码/登录/点击/打开文件/挂载，锁屏也可。2.USB识别时内核内存越界，看内容前或已完成。3.Linux 6.5起；6.6/6.12/6.18/7.2/7.3修复；Android仅信息泄露未root。4.波及NAS、车机、充电桩、自助机、POS、工控等。5.8月发现、9月报修、10月公告、11月公开演示；发行版可能移植补丁，不能只看版本，不更新设备有风险。 <div>
+<p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">电影里经常有这样的情节：黑客来到一台电脑前，插入一个神秘的 USB 设备，屏幕开始滚动代码，几秒钟之后，就获得了整台电脑的控制权。</p>
+
+
+
+<p class="wp-block-paragraph">现在，这个场景真的在 Linux 上实现了。</p>
+
+
+
+<p class="wp-block-paragraph">安全研究人员近日公开了一个名为 <strong>usb2shell（CVE-2026-98232）</strong> 的 Linux 内核安全漏洞，只需要将特制的恶意 USB 设备插入电脑，就能获得系统的 root 权限。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="插上U盘就获得 root 权限，Linux 曝出只在电影里才能见到的安全漏洞 usb2shell（CVE-2026-98232） 1" class="wp-image-61242" src="https://www.appinn.com/wp-content/uploads/2026/12/UE79B98E68F92E585A5E58DB3E88EB7RootE69D83E99990.jpg" title="插上U盘就获得 root 权限，Linux 曝出只在电影里才能见到的安全漏洞 usb2shell（CVE-2026-98232） 1" /></figure>
+
+
+
+<h2 class="wp-block-heading">不用密码，甚至不用解锁电脑</h2>
+
+
+
+<p class="wp-block-paragraph">这个漏洞只需要黑客肉身在服务器/电脑旁边，并且：</p>
+
+
+
+<ul class="wp-block-list">
+<li>不需要知道电脑密码</li>
+
+
+
+<li>不需要登录系统</li>
+
+
+
+<li>不需要用户点击任何按钮</li>
+
+
+
+<li>不需要打开 USB 设备中的文件</li>
+
+
+
+<li>不需要挂载 U 盘</li>
+
+
+
+<li>电脑处于锁屏状态也可能受到攻击</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>只需要插入 USB 设备，就行了。</strong></p>
+
+
+
+<p class="wp-block-paragraph">当 USB 存储设备插入电脑时，Linux 内核会主动与设备进行通信，以识别设备的类型、容量以及其他信息。而 <strong>usb2shell</strong> 正是利用了这个过程中存在的内核内存越界漏洞。</p>
+
+
+
+<p class="wp-block-paragraph">在用户还没看到 U盘内容之前，攻击就可能已经完成了。</p>
+
+
+
+<h2 class="wp-block-heading">哪些设备可能被攻破？</h2>
+
+
+
+<p class="wp-block-paragraph">很多同学可能会说：机房中的服务器没那么好接触，问题不大。</p>
+
+
+
+<p class="wp-block-paragraph">但是！还有大量运行 Linux 系统、同时又提供 USB 接口的设备：</p>
+
+
+
+<ul class="wp-block-list">
+<li>NAS 网络存储设备</li>
+
+
+
+<li>汽车车载娱乐系统</li>
+
+
+
+<li>新能源汽车充电桩</li>
+
+
+
+<li>商场里的自助服务终端</li>
+
+
+
+<li>POS 收银设备</li>
+
+
+
+<li>飞机上的娱乐系统</li>
+
+
+
+<li>工业控制设备</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">也就是说，黑客完全可以拿着U盘，看到一个USB接口就插进去，结束&#8230;</p>
+
+
+
+<h2 class="wp-block-heading">Android 手机呢？</h2>
+
+
+
+<p class="wp-block-paragraph">Android 同样使用 Linux 内核，究人员也对 Android GKI 通用内核以及三星 Galaxy A16 进行了测试。</p>
+
+
+
+<p class="wp-block-paragraph">研究人员仅实现了内核内存信息泄露，并未成功获得 root 权限。</p>
+
+
+
+<h2 class="wp-block-heading">哪些 Linux 版本受到影响？</h2>
+
+
+
+<p class="wp-block-paragraph">这个漏洞从 Linux 6.5 开始引入，以下是各内核分支中已经包含修复补丁的版本：</p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>内核分支</th><th>首个修复版本</th></tr><tr><td>Linux 6.6</td><td>6.6.158</td></tr><tr><td>Linux 6.12</td><td>6.12.112</td></tr><tr><td>Linux 6.18</td><td>6.18.54</td></tr><tr><td>Linux 7.2</td><td>7.2.8</td></tr><tr><td>Linux 7.3</td><td>7.3-rc4</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">你可以在终端中运行以下命令，查看当前使用的 Linux 内核版本：</p>
+
+
+
+<p class="wp-block-paragraph"><code>uname -r</code></p>
+
+
+
+<p class="wp-block-paragraph">注意：Ubuntu、Debian、Red Hat 等 Linux 发行版可能会将安全补丁移植到旧版本内核中，不能仅凭版本号判断自己的系统是否存在漏洞。</p>
+
+
+
+<h2 class="wp-block-heading">好消息：漏洞早就修复了</h2>
+
+
+
+<p class="wp-block-paragraph">研究人员在今年 8 月发现了这个漏洞，并在两天之后成功实现了 root 权限下的命令执行。</p>
+
+
+
+<ul class="wp-block-list">
+<li>9 月 2 日，研究人员私下报告漏洞。</li>
+
+
+
+<li>9 月 9 日，修复代码提交。</li>
+
+
+
+<li>10 月 6 日，Linux 内核安全团队发布 CVE 公告。</li>
+
+
+
+<li>11 月 30 日，研究人员公开了详细的攻击演示。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">这给 Linux 发行版和设备厂商留下了近三个月的修复时间。</p>
+
+
+
+<p class="wp-block-paragraph">虽然、但是，这个世界上依旧有海量的不更新的电脑、服务器、设备&#8230;</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/linux-usb2shell/</p>
+
+
+
+<h2 class="wp-block-heading">相关链接</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://usb2shell.com/" rel="noopener" target="_blank">usb2shell 漏洞官网</a></li>
+
+
+
+<li><a href="https://lists.openwall.net/linux-cve-announce/2026/10/06/63" rel="noopener" target="_blank">Linux 内核官方安全公告</a></li>
+
+
+
+<li><a href="https://news.ycombinator.com/item?id=50706614" rel="noopener" target="_blank">Hacker News 讨论</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">另外，青小蛙有个疑问，现在一个漏洞一个名字，甚至还有一个域名：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="插上U盘就获得 root 权限，Linux 曝出只在电影里才能见到的安全漏洞 usb2shell（CVE-2026-98232） 2" class="wp-image-58770" height="495" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-01-at-5.20.26-PM@2x.avif" title="插上U盘就获得 root 权限，Linux 曝出只在电影里才能见到的安全漏洞 usb2shell（CVE-2026-98232） 2" width="862" /></figure>
+
+
+
+<p class="wp-block-paragraph">那么问题来了：这些网站谁在维护？</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/lima-vm/" rel="bookmark" title="Permanent Link: Lima &#8211; macOS 上的 Linux 虚拟机、Docker 容器，像 WSL2 一样">Lima &#8211; macOS 上的 Linux 虚拟机、Docker 容器，像 WSL2 一样</a></li><li><a href="https://www.appinn.com/linux-basics-for-hackers/" rel="bookmark" title="Permanent Link: 黑客的第一课：Linux 基础课程中文译本来了，都能看懂">黑客的第一课：Linux 基础课程中文译本来了，都能看懂</a></li><li><a href="https://www.appinn.com/cutefish/" rel="bookmark" title="Permanent Link: Cutefish &#8211; 30万行代码，让 Linux 运行 Mac 应用">Cutefish &#8211; 30万行代码，让 Linux 运行 Mac 应用</a></li><li><a href="https://www.appinn.com/1password-for-first-version-linux-beta/" rel="bookmark" title="Permanent Link: 密码管理器 1Password 发布第一个 Linux 测试版本">密码管理器 1Password 发布第一个 Linux 测试版本</a></li><li><a href="https://www.appinn.com/bin456789-reinstall/" rel="bookmark" title="Permanent Link: reinstall：操作系统自己重装自己？这个开源项目有点神奇">reinstall：操作系统自己重装自己？这个开源项目有点神奇</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/linux-usb2shell/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/linux-usb2shell/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 09:19:20 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 09:19:20 +0000</pubDate>
+</item>
+<item>
+<title>15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum</title>
+<link>https://www.appinn.com/file-browser-quantum/</link>
+<guid>https://www.appinn.com/file-browser-quantum/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：File Browser、归档停更、File Browser Quantum、安全风险、迁移
+<br><br>总结:1. 原项目获3.58万Star，2026年9月1日归档停更；2. 源自作者15岁项目，因安全欠账与失去热情放手；3. Quantum分支发布2.0，增多源、WebDAV、2FA、实时搜索、Office预览和API Token，移除命令执行但更耗资源；4. 迁移不能直接换镜像，需备份且非官方继任；5. 原版有命令执行、JWT不可撤销风险，建议勿公网暴露、反代鉴权、关命令执行、非特权最小挂载。 <div>
+<p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">拥有 3.58 万 GitHub Star 的经典开源文件管理器 File Browser，已于 2026 年 9 月 1 日正式归档，停止了所有功能更新、Bug 修复和安全更新。</p>
+
+
+
+<p class="wp-block-paragraph">有意思的是，这是原作者 15 岁时开发的一个个人项目。十多年后，他决定彻底放手。</p>
+
+
+
+<p class="wp-block-paragraph">不过，它的一个增强版分支 <strong>File Browser Quantum</strong> 仍在积极开发，并且已经发布了 2.0 稳定版。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum 3" class="wp-image-61237" src="https://www.appinn.com/wp-content/uploads/2026/12/E697A5E890BDE5B1B1E699AFE4B8ADE79A84-File-Browser-E5918AE588ABE4B88EE696B0E7949F.jpg" title="15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum 3" /></figure>
+
+
+
+<div class="wp-block-rank-math-toc-block" id="rank-math-toc"><h2>目录</h2><nav><ul><li class=""><a href="#file-browser">File Browser</a></li><li class=""><a href="#15-岁写下的代码，十多年后还在修补">15 岁写下的代码，十多年后还在修补</a></li><li class=""><a href="#仍在使用-file-browser-的用户请注意">仍在使用 File Browser 的用户请注意</a></li><li class=""><a href="#file-browser-quantum">File Browser Quantum</a></li><li class=""><a href="#file-browser-与-quantum-功能对比">File Browser 与 Quantum 功能对比</a></li><li class=""><a href="#获取">获取</a></li><li class=""><a href="#最后">最后</a></li></ul></nav></div>
+
+
+
+<h2 class="wp-block-heading">File Browser</h2>
+
+
+
+<p class="wp-block-paragraph"><strong><a href="https://www.appinn.com/file-browser-hacdias/">File Browser</a></strong> 是一款非常轻量级的开源网页文件管理器，支持 Windows、macOS、Linux，也可以通过 Docker 部署。</p>
+
+
+
+<p class="wp-block-paragraph">青小蛙在来年前介绍过：<a href="https://www.appinn.com/file-browser-hacdias/">File Browser – 不裹脚的文件分享工具：网页版文件浏览器</a>。</p>
+
+
+
+<p class="wp-block-paragraph">只需要在服务器、NAS，甚至自己的电脑上运行 File Browser，指定一个文件夹，就能通过浏览器上传、下载、预览、编辑和分享文件，相当于搭建了一个简单的私人网盘。</p>
+
+
+
+<figure class="wp-block-image size-large"><img alt="15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum 4" src="https://www.appinn.com/wp-content/uploads/2024/10/Appinn-5.jpg" title="15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum 4" /></figure>
+
+
+
+<p class="wp-block-paragraph">File Browser 最早是 Caddy Web 服务器的一个第三方插件，后来发展为独立应用，并逐渐成为广受欢迎的开源网页文件管理器。</p>
+
+
+
+<h2 class="wp-block-heading">15 岁写下的代码，十多年后还在修补</h2>
+
+
+
+<p class="wp-block-paragraph">2026 年 7 月 28 日，原作者 Henrique Dias 发表了一篇告别文章：<a href="https://hacdias.com/2026/07/28/filebrowser/" rel="noopener" target="_blank">Goodbye File Browser, for Real This Time</a>（再见了 File Browser，这次是真的）。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum 5" class="wp-image-61238" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-01-at-4.42.35-PM402x-1.avif" title="15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum 5" /></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>原来，十多年前，年仅 15 岁的 Henrique Dias 只是想要一个单可执行文件、能够通过浏览器管理文件的工具，于是就有了 File Browser。</strong></p>
+
+
+
+<p class="wp-block-paragraph">他从未想过，这个个人项目后来会获得超过 3.5 万 GitHub Star。</p>
+
+
+
+<p class="wp-block-paragraph">但正如他自己所说，无论这个项目变得多么受欢迎，它始终没有摆脱一个 15 岁少年写下的代码的局限。</p>
+
+
+
+<p class="wp-block-paragraph">早在 2020 年，他就曾经告别过一次，将项目交给社区维护。但维护者来了又走，项目一度有一年左右无人维护。2025 年底，他又重新接手了 File Browser。</p>
+
+
+
+<p class="wp-block-paragraph">然而，安全漏洞报告接踵而至。他几乎每个周末都要花几个小时处理 Issue 和安全漏洞，有时自己修，有时借助 Claude，但依然无法达到自己期望的代码质量。</p>
+
+
+
+<p class="wp-block-paragraph">当年开发 File Browser 时，他并没有充分考虑安全性和 API 设计。如今，很多问题已经无法通过打补丁解决，需要从头重写。</p>
+
+
+
+<p class="wp-block-paragraph">更重要的是，他已经失去了继续维护这个项目的热情。</p>
+
+
+
+<p class="wp-block-paragraph">用他自己的话来说：</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">这个项目已经实现了最初的目标，也碰巧变得很受欢迎。但维护一套连我自己都觉得不够好的代码，已经无法给我带来快乐。再花上一整年的周末，也不会改变这一点。</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">2026 年 7 月 27 日，他发布了最后一个计划中的版本。2026年8月31日，File Browser 正式归档。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum 6" class="wp-image-61239" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-01-at-4.51.51-PM402x.avif" title="15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum 6" /></figure>
+
+
+
+<h2 class="wp-block-heading">仍在使用 File Browser 的用户请注意</h2>
+
+
+
+<p class="wp-block-paragraph">在归档之前，开发者特意列出了两类不再修复的安全问题：</p>
+
+
+
+<ul class="wp-block-list">
+<li>命令执行功能存在多项安全隐患，需要彻底重写才能解决。</li>
+
+
+
+<li>JWT 登录令牌无法主动撤销，即使退出登录、修改密码，之前签发的令牌仍可能在到期前有效。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">开发者建议仍在使用 File Browser 的用户：</p>
+
+
+
+<ul class="wp-block-list">
+<li>不要将其直接暴露在公网上，应使用具备独立身份验证功能的反向代理。</li>
+
+
+
+<li>保持命令执行功能关闭。</li>
+
+
+
+<li>使用非特权用户在容器中运行，仅挂载需要访问的文件目录。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">原作者也明确表示，他更希望用户能够迁移到其他替代工具。</p>
+
+
+
+<h2 class="wp-block-heading">File Browser Quantum</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>感谢 @WιΛΛιam 的推荐。</strong></p>
+
+
+
+<p class="wp-block-paragraph"><strong>File Browser Quantum</strong> 是 File Browser 的一个开源分支（Fork），在原版的基础上进行了大量重构，依旧免费、开源，采用 Apache 2.0 许可证。</p>
+
+
+
+<p class="wp-block-paragraph">它保留了原版简单、易于部署的特点，同时增加了不少现代网盘才有的功能：</p>
+
+
+
+<ul class="wp-block-list">
+<li>多文件源：在同一个网页中管理多个磁盘、文件夹。</li>
+
+
+
+<li>WebDAV 支持。</li>
+
+
+
+<li>实时文件搜索、索引及高级筛选。</li>
+
+
+
+<li>Office 文档预览，以及视频、专辑封面、3D 模型缩略图。</li>
+
+
+
+<li>更细致的用户、用户组和目录权限管理。</li>
+
+
+
+<li>支持双因素认证、OIDC、LDAP 登录。</li>
+
+
+
+<li>支持设置分享链接的有效期、访问权限、上传及编辑权限。</li>
+
+
+
+<li>文件收藏、空间配额、活动日志。</li>
+
+
+
+<li>支持长期 API Token，提供 Swagger API 文档。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">另外，Quantum 彻底删除了原版存在安全隐患的 Shell 命令执行功能，开发者也明确表示不会重新引入这个功能。</p>
+
+
+
+<h2 class="wp-block-heading">File Browser 与 Quantum 功能对比</h2>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><th>功能</th><th>File Browser</th><th>Quantum</th></tr><tr><td>网页文件管理</td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr><tr><td>多用户</td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr><tr><td>文件分享</td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr><tr><td>多文件源</td><td><img alt="❌" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/274c.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr><tr><td>WebDAV</td><td><img alt="❌" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/274c.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr><tr><td>双因素认证</td><td><img alt="❌" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/274c.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr><tr><td>高级搜索</td><td><img alt="❌" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/274c.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr><tr><td>Office 文档预览</td><td><img alt="❌" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/274c.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr><tr><td>文件收藏</td><td><img alt="❌" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/274c.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr><tr><td>空间配额</td><td><img alt="❌" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/274c.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr><tr><td>活动日志</td><td><img alt="❌" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/274c.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr><tr><td>长期 API Token</td><td><img alt="❌" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/274c.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr><tr><td>命令执行</td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td><td><img alt="❌" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/274c.png" style="height: 1em;" /></td></tr><tr><td>最低内存需求</td><td>128MB</td><td>512MB</td></tr><tr><td>Docker 镜像大小</td><td>31MB</td><td>180MB（含 FFmpeg）</td></tr><tr><td>继续维护</td><td><img alt="❌" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/274c.png" style="height: 1em;" /></td><td><img alt="✅" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2705.png" style="height: 1em;" /></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">在增加大量功能之后，Quantum 对硬件的要求也有所提高。如果你喜欢的是原版 File Browser 极致轻量的特点，那么 Quantum 可能会显得稍微有些重。</p>
+
+
+
+<p class="wp-block-paragraph">不过，对于需要多用户、WebDAV、Office 文档预览，以及更丰富的文件分享功能的用户来说，Quantum 倒是一个值得尝试的替代品。</p>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<p class="wp-block-paragraph">File Browser Quantum 支持 Windows、macOS、Linux，提供独立的可执行文件，也支持 Docker 部署。</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://filebrowserquantum.com/" rel="noopener" target="_blank">官方网站</a></li>
+
+
+
+<li><a href="https://github.com/gtsteffaniak/filebrowser" rel="noopener" target="_blank">GitHub</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">原版用户需要注意，由于 Quantum 进行了大量重构，配置方式、数据库和权限体系都有所变化，不能简单地替换 Docker 镜像完成升级，建议备份原有数据后再进行迁移。</p>
+
+
+
+<p class="wp-block-paragraph">另外，Quantum 并非原作者指定的官方继任项目，而是一个独立维护的开源分支。</p>
+
+
+
+<h2 class="wp-block-heading">最后</h2>
+
+
+
+<p class="wp-block-paragraph">一个 15 岁少年为了满足自己的需求，写了一个小工具，没想到后来获得了超过 3.5 万 GitHub Star，还为此搭进去了不少周末。</p>
+
+
+
+<p class="wp-block-paragraph">十多年后，他终于决定放手。</p>
+
+
+
+<p class="wp-block-paragraph">这大概也是开源软件有意思的地方：开发者可以选择告别，而他曾经写下的代码，还可以在其他开发者手中继续生长。</p>
+
+
+
+<p class="wp-block-paragraph">就是不知道在 AI 编程几乎替代手搓古典开发者的现在，还会不会出现这样的故事了。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/file-browser-quantum/</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/?p=36719" rel="bookmark" title="Permanent Link: https://www.appinn.com/?p=36717">https://www.appinn.com/?p=36717</a></li><li><a href="https://www.appinn.com/firefox-quantum/" rel="bookmark" title="Permanent Link: Chrome 负责超越其他浏览器，Firefox 负责超越 Chrome">Chrome 负责超越其他浏览器，Firefox 负责超越 Chrome</a></li><li><a href="https://www.appinn.com/?p=36716" rel="bookmark" title="Permanent Link: https://www.appinn.com/shellbagsview-nirsoft/">https://www.appinn.com/shellbagsview-nirsoft/</a></li><li><a href="https://www.appinn.com/firefox-quantum-publish/" rel="bookmark" title="Permanent Link: Firefox Quantum 正式发布：快，只为更好">Firefox Quantum 正式发布：快，只为更好</a></li><li><a href="https://www.appinn.com/photography-how-to/" rel="bookmark" title="Permanent Link: Apple 教你 16 种 iPhone 7 拍照技巧，人人都是摄影师">Apple 教你 16 种 iPhone 7 拍照技巧，人人都是摄影师</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/file-browser-quantum/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/file-browser-quantum/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 08:58:05 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 08:58:05 +0000</pubDate>
+</item>
+<item>
+<title>下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元</title>
+<link>https://www.appinn.com/fluxdown/</link>
+<guid>https://www.appinn.com/fluxdown/</guid>
+<content:encoded><![CDATA[
+<div> FluxDown、Rust、跨平台、多协议、限时特惠<br><br>总结:
+1. FluxDown用Rust开发，无广告、界面简洁。
+2. 支持全平台及Docker/NAS，插件接管、远程任务、专业版多设备。
+3. 支持动态分段与HTTP/FTP/BT/eD2K/HLS/DASH，可嗅探、RSS、插件/Webhook。
+4. 开源，免费版含核心功能；专业版增同步、通知、实验功能、优先支持。
+5. 2026-12-11前125元特惠69元，新用户减5元，输APPINN再95折，链接有返利。 <div>
+<figure class="wp-block-image size-full"><img alt="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 7" class="wp-image-61233" src="https://www.appinn.com/wp-content/uploads/2026/12/FluxDownE585A8E5B9B3E58FB0E4B88BE8BDBDE5B7A5E585B7.banner.jpg" title="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 7" /></figure>
+
+
+
+<p class="wp-block-paragraph">今天介绍的，是一款让我惊叹了好几天的下载工具：<strong>FluxDown</strong>。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 8" class="wp-image-61223" src="https://www.appinn.com/wp-content/uploads/2026/12/E59BBE-1.avif" title="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 8" /></figure>
+
+
+
+<p class="wp-block-paragraph">动笔之前，我想过好几个宣传噱头：<strong>加强版 IDM</strong>、全协议下载神器、下载工具的究极进化……</p>
+
+
+
+<p class="wp-block-paragraph">但想来想去，还是觉得有一句话最能表达我的真实感受：</p>
+
+
+
+<p class="wp-block-paragraph">让你我再次爱上下载！</p>
+
+
+
+<h2 class="wp-block-heading">Rust 引擎，轻快又高效</h2>
+
+
+
+<p class="wp-block-paragraph">FluxDown 使用 Rust 开发，在保证运行效率的同时，也能借助语言本身的<strong>内存安全机制</strong>，减少常见的内存管理问题。</p>
+
+
+
+<p class="wp-block-paragraph">这也是近年来越来越多系统工具、下载器和跨平台应用选择 Rust 的原因。</p>
+
+
+
+<p class="wp-block-paragraph">更难得的是，FluxDown 没有为了堆砌功能而牺牲使用体验。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>没有内置广告</strong>，界面简洁清爽，日常使用轻快又省心。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 9" class="wp-image-61224" src="https://www.appinn.com/wp-content/uploads/2026/12/E59BBE-2.avif" title="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 9" /></figure>
+
+
+
+<p class="wp-block-paragraph">即日起至 <strong>2026 年 12 月 11 日</strong>，戳<a href="https://lizhi.shop/products/fluxdown?cid=jxlwguir" rel="noopener" target="_blank">小众软件专属链接</a>（有返利）下单，原价 125 元的 FluxDown 专业版，限时特惠仅需 <strong>69 元</strong>。</p>
+
+
+
+<ul class="wp-block-list">
+<li>购买地址：<a href="https://lizhi.shop/products/fluxdown?cid=jxlwguir" rel="noopener" target="_blank">https://lizhi.shop/products/fluxdown?cid=jxlwguir</a></li>
+
+
+
+<li>新用户免费加入会员，首单立减 5 元</li>
+
+
+
+<li>结算页面输入“<strong>APPINN</strong>”优惠码，额外再享 95 折优惠；</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">所有设备，统一管理</h2>
+
+
+
+<p class="wp-block-paragraph">这是 FluxDown 最让我惊喜的地方之一。</p>
+
+
+
+<p class="wp-block-paragraph">它支持 <strong>Windows</strong>、<strong>macOS</strong>、Android 和 Linux (iOS 版正在测试)，还能通过 <strong>Docker</strong> 部署到服务器或 NAS。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 10" class="wp-image-61225" src="https://www.appinn.com/wp-content/uploads/2026/12/E59BBE-3.avif" title="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 10" /></figure>
+
+
+
+<p class="wp-block-paragraph">甚至还针对 OpenWrt、威联通、<strong>飞牛</strong>、<strong>群晖</strong>等平台提供了专门的安装包。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 11" class="wp-image-61226" src="https://www.appinn.com/wp-content/uploads/2026/12/E59BBE-4.avif" title="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 11" /></figure>
+
+
+
+<p class="wp-block-paragraph">电脑端还可以搭配<strong>浏览器插件</strong>，让 FluxDown 接管浏览器下载任务。</p>
+
+
+
+<p class="wp-block-paragraph">更厉害的是，不同设备之间还能远程连接，<strong>互相创建下载任务</strong>！</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 12" class="wp-image-61227" src="https://www.appinn.com/wp-content/uploads/2026/12/E59BBE-5.avif" title="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 12" /></figure>
+
+
+
+<p class="wp-block-paragraph">例如，白天在电脑上<strong>远程</strong>给家里的闲置手机添加下载任务，晚上回家，大文件早已下载完毕。</p>
+
+
+
+<p class="wp-block-paragraph">闲置的电脑、手机、NAS，都能成为你的下载节点。</p>
+
+
+
+<p class="wp-block-paragraph">专业版授权绑定账号后，还能在多台设备间使用，<strong>不必为每台设备重复购买</strong>。</p>
+
+
+
+<h2 class="wp-block-heading">动态分段，下载更快</h2>
+
+
+
+<p class="wp-block-paragraph">熟悉 IDM 的朋友，一定知道<strong>动态分段下载</strong>有多实用。</p>
+
+
+
+<p class="wp-block-paragraph">FluxDown 同样支持这项功能，通过多个连接并行下载，将文件分段获取，充分利用可用带宽，<strong>提升下载效率</strong>。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 13" class="wp-image-61228" src="https://www.appinn.com/wp-content/uploads/2026/12/E59BBE-6.avif" title="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 13" /></figure>
+
+
+
+<p class="wp-block-paragraph">对于经常下载大文件的朋友，这项功能尤其值得一试。</p>
+
+
+
+<p class="wp-block-paragraph">即日起至 <strong>2026 年 12 月 11 日</strong>，戳<a href="https://lizhi.shop/products/fluxdown?cid=jxlwguir" rel="noopener" target="_blank">青小蛙的链接</a>下单，原价 125 元的 FluxDown，限时特惠仅需 <strong>69 元</strong>。</p>
+
+
+
+<h2 class="wp-block-heading">多种协议，一个工具搞定</h2>
+
+
+
+<p class="wp-block-paragraph">以前下载不同类型的资源，往往需要在<strong>不同软件</strong>之间来回切换。</p>
+
+
+
+<p class="wp-block-paragraph">现在，<strong>HTTP</strong>、<strong>FTP</strong>、<strong>BT</strong>、eD2K，以及 HLS、DASH 等流媒体协议，FluxDown 通通都支持。</p>
+
+
+
+<p class="wp-block-paragraph">配合浏览器插件，还能<strong>自动嗅探</strong>网页中的可下载资源，包括音视频、安装包等内容，一键创建下载任务。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 14" class="wp-image-61229" src="https://www.appinn.com/wp-content/uploads/2026/12/E59BBE-7.avif" title="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 14" /></figure>
+
+
+
+<p class="wp-block-paragraph">以前需要好几款软件才能完成的事情，现在一个 FluxDown 就能搞定。</p>
+
+
+
+<h2 class="wp-block-heading">RSS 订阅与插件扩展</h2>
+
+
+
+<p class="wp-block-paragraph">除了常规下载功能，FluxDown 还支持 <strong>RSS 订阅</strong>，可以根据订阅源自动添加下载任务。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 15" class="wp-image-61230" src="https://www.appinn.com/wp-content/uploads/2026/12/E59BBE-8.avif" title="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 15" /></figure>
+
+
+
+<p class="wp-block-paragraph">同时提供<strong>插件扩展</strong>机制，以及 Webhook、浏览器扩展等能力，方便有进阶需求的用户进一步折腾。</p>
+
+
+
+<h2 class="wp-block-heading">写在最后</h2>
+
+
+
+<p class="wp-block-paragraph">介绍到这里，大家应该能理解我们有多么欣赏这款软件了。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>跨平台</strong>、<strong>多协议</strong>、远程任务管理、动态分段、RSS 订阅、NAS 部署……这些原本分散在不同工具里的能力，如今被整合进了一款软件。</p>
+
+
+
+<p class="wp-block-paragraph">手机、电脑、NAS，一个账号；HTTP、BT、eD2K，多种下载方式。</p>
+
+
+
+<figure class="wp-block-video"><video controls="controls" src="https://static3cdn.appinn.com/images/2026/12/9-ezgif.com-resize-video-1.mp4"></video></figure>
+
+
+
+<p class="wp-block-paragraph">FluxDown 本身开源，免费版就能使用<strong>核心下载功能</strong>。</p>
+
+
+
+<p class="wp-block-paragraph">激活专业版，还能解锁<strong>无限制多设备同步</strong>、更多云端推送通知额度、抢先体验实验性功能，以及优先技术支持。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 16" class="wp-image-61231" src="https://www.appinn.com/wp-content/uploads/2026/12/E59BBE-10.avif" title="下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元 16" /></figure>
+
+
+
+<p class="wp-block-paragraph">新品上架，限时特惠！<strong>2026 年 12 月 11 日</strong>前立即戳<a href="https://lizhi.shop/products/fluxdown?cid=jxlwguir" rel="noopener" target="_blank">专属链接</a>下单，原价 125 元的 FluxDown 专业版，到手仅需 <strong>69 元</strong>。</p>
+
+
+
+<ul class="wp-block-list">
+<li>购买：<a href="https://lizhi.shop/products/fluxdown?cid=jxlwguir" rel="noopener" target="_blank">https://lizhi.shop/products/fluxdown?cid=jxlwguir</a></li>
+
+
+
+<li><img alt="👆" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f446.png" style="height: 1em;" /> 有返利，感谢支持</li>
+
+
+
+<li>新用户免费加入会员，首单立减 5 元</li>
+
+
+
+<li>结算页面输入“APPINN”优惠码，额外再享 95 折优惠；</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">如果你也经常下载文件，或者一直想找一款能在所有设备上统一使用的下载工具，这次真的值得试试！</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/fluxdown/</p>
+<hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/fluxdown/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/fluxdown/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 07:55:54 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 07:55:54 +0000</pubDate>
+</item>
+<item>
+<title>123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费</title>
+<link>https://www.appinn.com/123pan-free-upload-download-restrictions/</link>
+<guid>https://www.appinn.com/123pan-free-upload-download-restrictions/</guid>
+<content:encoded><![CDATA[
+<div> 123云盘、免费服务取消、上传限制、下载付费、停售公告
+<br><br>总结: 1. 截至2026年12月1日，123云盘彻底取消免费服务。2. 免费用户无法上传文件，也无法下载文件，包括自己的文件。3. 青小蛙免费账号提示无可用上传流量额度，需开通会员套餐后重试。4. 下载自己的文件时也提示需付费。5. 登录后公告页出现《123云盘商品中心升级及会员停售公告》，青小蛙据此改造下载页面。 <div>
+<p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">截止2026年12月1日，<strong>123云盘</strong>已经彻底取消免费服务：免费用户无法上传文件、无法下载文件，也无法下载自己的文件。@Appinn</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费 17" class="wp-image-61219" src="https://www.appinn.com/wp-content/uploads/2026/12/123E4BA91E79B98E58A9FE883BDE58F97E99990E8ADA6E7A4BA.jpg" title="123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费 17" /></figure>
+
+
+
+<p class="wp-block-paragraph">来自青小蛙的<strong>123云盘</strong>免费账号显示：<strong>您的账号当前无可用上传流量额度，请开通相关会员套䬸后重试。</strong></p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img alt="123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费 18" class="wp-image-61214" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-01-at-10.52.50-AM402x.avif" style="width: 549px; height: auto;" title="123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费 18" /></figure>
+
+
+
+<p class="wp-block-paragraph">而在下载自己的文件时，也提示需要付费才能下载：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费 19" class="wp-image-61215" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-01-at-10.52.21-AM402x-1.avif" title="123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费 19" /></figure>
+
+
+
+<h2 class="wp-block-heading">停售公告</h2>
+
+
+
+<p class="wp-block-paragraph">在登录后的公告页面，放着一份《123云盘商品中心升级及会员停售公告》</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img alt="123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费 20" class="wp-image-61216" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-01-at-11.02.09-AM402x.avif" style="width: 550px; height: auto;" title="123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费 20" /></figure>
+</div>
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full is-resized"><img alt="123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费 21" class="wp-image-61218" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-01-at-11.07.07-AM402x.avif" style="width: 512px; height: auto;" title="123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费 21" /></figure>
+</div>
+
+
+<p class="wp-block-paragraph">这意味着，青小蛙已经动手改造我们的下载页面了<img alt="😂" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png" style="height: 1em;" /></p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费 22" class="wp-image-61217" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-01-at-10.56.39-AM402x.avif" title="123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费 22" /></figure>
+
+
+
+<p class="wp-block-paragraph">嗯，就这样吧。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/123pan-free-upload-download-restrictions/</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/free-programming-books-chinese/" rel="bookmark" title="Permanent Link: 500+ 免费的中文编程电子书">500+ 免费的中文编程电子书</a></li><li><a href="https://www.appinn.com/ultimate-list-of-free-windows-software-from-microsoft/" rel="bookmark" title="Permanent Link: 微软的 150 款免费软件[部分，待更新]">微软的 150 款免费软件[部分，待更新]</a></li><li><a href="https://www.appinn.com/nova-launcher-wandoujia-award/" rel="bookmark" title="Permanent Link: Nova Launcher &#8211; 一键开启 Android 原生桌面">Nova Launcher &#8211; 一键开启 Android 原生桌面</a></li><li><a href="https://www.appinn.com/wodeabc-6-4-0/" rel="bookmark" title="Permanent Link: 这款文档批量处理工具真的太强了，赶紧收藏！">这款文档批量处理工具真的太强了，赶紧收藏！</a></li><li><a href="https://www.appinn.com/wodeabc-6-27/" rel="bookmark" title="Permanent Link: 要想下班早，工具得用好。自从有了这款文档批量处理工具，办公效率瞬间提升了几十倍">要想下班早，工具得用好。自从有了这款文档批量处理工具，办公效率瞬间提升了几十倍</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/123pan-free-upload-download-restrictions/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/123pan-free-upload-download-restrictions/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Tue, 01 Dec 2026 03:10:26 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 03:10:26 +0000</pubDate>
+</item>
+<item>
+<title>CloudCone 2026 黑五加场：洛杉矶 VPS 年付 11.99 美元起，续费同价</title>
+<link>https://www.appinn.com/cloudcone-cyber-monday-2026/</link>
+<guid>https://www.appinn.com/cloudcone-cyber-monday-2026/</guid>
+<content:encoded><![CDATA[
+<div> <ds_safety>[用户未成年]否
+[分类]其他
+[判定]用户请求总结 CloudCone VPS 促销文章，属于普通技术购物信息，不涉及政治敏感内容。
+[规则]无</ds_safety>Safe <div>
+<p class="wp-block-paragraph">CloudCone 又发来邮件，黑五之后的<strong>网络星期一（Cyber Monday）</strong>优惠上线了。这次有三款洛杉矶 VPS，最低 <strong>11.99 美元/年</strong>。邮件发出时，最低档只剩 <strong>204 台</strong>，先到先得。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="CloudCone 2026 黑五加场：洛杉矶 VPS 年付 11.99 美元起，续费同价 23" class="wp-image-61211" src="https://www.appinn.com/wp-content/uploads/2026/11/cover-1796039011555-1.jpg" title="CloudCone 2026 黑五加场：洛杉矶 VPS 年付 11.99 美元起，续费同价 23" /></figure>
+
+
+
+<h2 class="wp-block-heading">三款 VPS 套餐</h2>
+
+
+
+<p class="wp-block-paragraph">三款都在美国洛杉矶机房，采用 RAID-10 存储，提供 1 Gbps 端口、1 个 IPv4 和 3 个 IPv6 地址。三档均按活动价续费。</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>套餐（点击购买）</th><th>vCPU / 独享内存</th><th>硬盘</th><th>月流量</th><th>年付</th></tr></thead><tbody><tr><td><img alt="👉" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" style="height: 1em;" /> <a href="https://app.cloudcone.com/vps/554/create?ref=12029&amp;token=cm-26-stor-vps-1" rel="noopener" target="_blank">CM-26-STOR-VPS-1</a></td><td>1 核 / 1 GB</td><td>40 GB SSD 缓存盘</td><td>2 TB</td><td><strong>$11.99</strong></td></tr><tr><td><img alt="👉" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" style="height: 1em;" /> <a href="https://app.cloudcone.com/vps/555/create?ref=12029&amp;token=cm-26-ssd-vps-2" rel="noopener" target="_blank">CM-26-SSD-VPS-2</a></td><td>2 核 / 2 GB</td><td>30 GB 纯 SSD</td><td>5 TB</td><td><strong>$23.99</strong></td></tr><tr><td><img alt="👉" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" style="height: 1em;" /> <a href="https://app.cloudcone.com/vps/556/create?ref=12029&amp;token=cm-26-ssd-vps-3" rel="noopener" target="_blank">CM-26-SSD-VPS-3</a></td><td>4 核 / 4 GB</td><td>60 GB 纯 SSD</td><td>8 TB</td><td><strong>$42.99</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">这次有个容易看漏的地方：11.99 美元那款有 40 GB，容量比第二档还大，用的是带 SSD 缓存的磁盘。跑个小站、放个轻量服务，可以先看这档。要长期跑业务网站、生产应用或开发环境，CloudCone 建议选纯 SSD，磁盘性能更稳定。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>促销套餐无法升级或更换</strong>，下单前记得看一下内存和月流量够不够。</p>
+
+
+
+<h2 class="wp-block-heading">购买方法</h2>
+
+
+
+<h3 class="wp-block-heading">先注册、再充值：</h3>
+
+
+
+<p class="wp-block-paragraph">CloudCone 的购买需要先给账户充值：</p>
+
+
+
+<ol class="wp-block-list">
+<li><a href="https://app.cloudcone.com/signup?ref=12029" rel="noopener" target="_blank">注册</a></li>
+
+
+
+<li><a href="https://app.cloudcone.com/billing#cloud-credit" rel="noopener" target="_blank">充值</a></li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">支持支付宝，输入对应的美元金额，它会自动换算人民币：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="CloudCone 2026 黑五加场：洛杉矶 VPS 年付 11.99 美元起，续费同价 24" class="wp-image-56886" src="https://www.appinn.com/wp-content/uploads/2026/11/Screenshot-2026-04-03-11.39.05402x.avif" title="CloudCone 2026 黑五加场：洛杉矶 VPS 年付 11.99 美元起，续费同价 24" /></figure>
+
+
+
+<p class="wp-block-paragraph">有返利，感谢支持。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/cloudcone-cyber-monday-2026/</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/cloudcone-ssd-vps/" rel="bookmark" title="Permanent Link: 高性价比（廉价）SSD VPS 提供商 CloudCone，最低 96 元人民币/年｜再次补货">高性价比（廉价）SSD VPS 提供商 CloudCone，最低 96 元人民币/年｜再次补货</a></li><li><a href="https://www.appinn.com/2020-cyber-monday-mac-bundle/" rel="bookmark" title="Permanent Link: 年度 Mac 捆绑包，只需 42 刀（原价 1266 刀），包含 Parallels Desktop Pro 一年订阅等 12 款软件">年度 Mac 捆绑包，只需 42 刀（原价 1266 刀），包含 Parallels Desktop Pro 一年订阅等 12 款软件</a></li><li><a href="https://www.appinn.com/cloudcone-turns-9/" rel="bookmark" title="Permanent Link: CloudCone 九周年庆典 VPS 促销活动｜高性价比 SSD VPS 提供商，最低 124 元/年">CloudCone 九周年庆典 VPS 促销活动｜高性价比 SSD VPS 提供商，最低 124 元/年</a></li><li><a href="https://www.appinn.com/cloudcone-50p-26/" rel="bookmark" title="Permanent Link: CloudCone 再次开启50%赠送：充值 5.1 美元，送 2.55 美元">CloudCone 再次开启50%赠送：充值 5.1 美元，送 2.55 美元</a></li><li><a href="https://www.appinn.com/windows-apps-fake-websites-malware/" rel="bookmark" title="Permanent Link: PowerToys、Wintoys 等 70 多款 Windows 软件遭遇冒牌官网攻击">PowerToys、Wintoys 等 70 多款 Windows 软件遭遇冒牌官网攻击</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/cloudcone-cyber-monday-2026/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/cloudcone-cyber-monday-2026/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Mon, 30 Nov 2026 11:43:58 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 11:43:58 +0000</pubDate>
+</item>
+
+<item>
 <title>互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了</title>
 <link>https://www.appinn.com/archive95/</link>
 <guid>https://www.appinn.com/archive95/</guid>
 <content:encoded><![CDATA[
 <div> Archive95、互联网档案馆、旧光盘、GIF、孤儿文件
-<br><br>总结:1.互联网档案馆存超1万亿网页，小众软件有1.4万多快照。2.Archive95专收遗漏网页，来源含旧光盘、缓存、备份磁盘；37来源中20 CD-ROM、10备份磁盘，最早1994年。3.存268,205文件，GIF 142,513最多，PNG仅4；孤儿文件97,296占36.3%；207万超链接仅39.2%目标已存档，内嵌资源存档86.4%。4.纯HTML界面兼容古董浏览器；数据集8版共14.4GB，最新2026-11-24发布。 <div>
+<br /><br />总结:1.互联网档案馆存超1万亿网页，小众软件有1.4万多快照。2.Archive95专收遗漏网页，来源含旧光盘、缓存、备份磁盘；37来源中20 CD-ROM、10备份磁盘，最早1994年。3.存268,205文件，GIF 142,513最多，PNG仅4；孤儿文件97,296占36.3%；207万超链接仅39.2%目标已存档，内嵌资源存档86.4%。4.纯HTML界面兼容古董浏览器；数据集8版共14.4GB，最新2026-11-24发布。 <div>
 <figure class="wp-block-image size-full"><img alt="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 1" class="wp-image-61203" src="https://www.appinn.com/wp-content/uploads/2026/11/E4BA92E88194E7BD91E6A1A3E6A188E9A686E69CAAE694B6E5BD95E79A84E7BD91E9A1B5.jpg" title="互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了 1" /></figure>
 
 
@@ -271,7 +1193,6 @@
 <a href="https://www.appinn.com/archive95/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/archive95/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Mon, 30 Nov 2026 09:02:24 +0000</pubDate>
-<pubDate>Mon, 30 Nov 2026 09:02:24 +0000</pubDate>
 </item>
 <item>
 <title>SRTQuickLook – 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！</title>
@@ -279,7 +1200,7 @@
 <guid>https://www.appinn.com/srtquicklook/</guid>
 <content:encoded><![CDATA[
 <div> 关键词：SRTQuickLook、字幕预览、QuickLook插件、macOS、纯文本
-<br><br>总结:1.因macOS不能预览字幕，作者开发SRTQuickLook。2.支持SRT/ASS/SSA/VTT/LRC/SUB/SBV七种格式，状态栏显示格式、数量、时长及编码切换。3.支持双语合并、ASS过滤特效、Command+F搜索、跨行复制去时间轴、查询翻译、识别GBK等编码，LRC可预览。4.Swift零依赖，支持macOS14+和双架构，无Dock/常驻/联网，不改默认打开方式；未公证首次需终端命令。5.关闭扩展后系统已能纯文本预览字幕；建议装一次后关闭或删除，让软件失去意义。 <div>
+<br /><br />总结:1.因macOS不能预览字幕，作者开发SRTQuickLook。2.支持SRT/ASS/SSA/VTT/LRC/SUB/SBV七种格式，状态栏显示格式、数量、时长及编码切换。3.支持双语合并、ASS过滤特效、Command+F搜索、跨行复制去时间轴、查询翻译、识别GBK等编码，LRC可预览。4.Swift零依赖，支持macOS14+和双架构，无Dock/常驻/联网，不改默认打开方式；未公证首次需终端命令。5.关闭扩展后系统已能纯文本预览字幕；建议装一次后关闭或删除，让软件失去意义。 <div>
 <figure class="wp-block-image size-full"><img alt="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 11" class="wp-image-61188" src="https://www.appinn.com/wp-content/uploads/2026/11/macOSE5AD97E5B995E9A284E8A788E5AEA3E4BCA0E59BBE.jpg" title="SRTQuickLook &#8211; 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！ 11" /></figure>
 
 
@@ -483,14 +1404,13 @@ open /Applications/SRTQuickLook.app
 <a href="https://www.appinn.com/srtquicklook/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/srtquicklook/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Mon, 30 Nov 2026 05:59:28 +0000</pubDate>
-<pubDate>Mon, 30 Nov 2026 05:59:28 +0000</pubDate>
 </item>
 <item>
 <title>发现频道：10款大家发现的好评软件[2026年第48期]</title>
 <link>https://www.appinn.com/faxian-top10-2648/</link>
 <guid>https://www.appinn.com/faxian-top10-2648/</guid>
 <content:encoded><![CDATA[
-<div> 热门排行榜、桌面工具、在线服务、电子书阅读、微信归档<br><br>总结:10日热门榜（系统生成）：1.万能下载：本地优先桌面下载器，多平台；2.BooMO：Chrome书签管理器，每日整理；3.IPSEE：在线IP查询、纯净度与风险检测，中英双语；4.红军长征地图：在线可视化长征军事人文地理事件；5.Rede：开源轻量原生中文阅读器，macOS/iOS同步，多格式；6.语阅：本地读书听书，无账号，多端无Linux；7.ZPad：轻量原生文本编辑器，跨平台五无；8.残留清理者：Windows清360残留；9.Krss：Web/Docker自托管类Folo RSS阅读器；10.聊记：Windows/Mac归档搜索微信记录并导出网页。 <div>
+<div> 热门排行榜、桌面工具、在线服务、电子书阅读、微信归档<br /><br />总结:10日热门榜（系统生成）：1.万能下载：本地优先桌面下载器，多平台；2.BooMO：Chrome书签管理器，每日整理；3.IPSEE：在线IP查询、纯净度与风险检测，中英双语；4.红军长征地图：在线可视化长征军事人文地理事件；5.Rede：开源轻量原生中文阅读器，macOS/iOS同步，多格式；6.语阅：本地读书听书，无账号，多端无Linux；7.ZPad：轻量原生文本编辑器，跨平台五无；8.残留清理者：Windows清360残留；9.Krss：Web/Docker自托管类Folo RSS阅读器；10.聊记：Windows/Mac归档搜索微信记录并导出网页。 <div>
 <figure class="wp-block-image size-large"><img alt="发现频道：10款大家发现的好评软件[2026年第48期] 18" src="https://static3cdn.appinn.com/images/2026/01/Copy-of-appinn-homework-16.jpg" title="发现频道：10款大家发现的好评软件[2026年第48期] 18" /></figure>
 
 
@@ -672,7 +1592,6 @@ open /Applications/SRTQuickLook.app
 <a href="https://www.appinn.com/faxian-top10-2648/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/faxian-top10-2648/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Mon, 30 Nov 2026 01:00:40 +0000</pubDate>
-<pubDate>Mon, 30 Nov 2026 01:00:40 +0000</pubDate>
 </item>
 <item>
 <title>本周赛博领鸡蛋（11.27~12.3）：《面包和年糕》《小贴纸故事》《火之石 – 放置点击英雄RPG》</title>
@@ -680,7 +1599,7 @@ open /Applications/SRTQuickLook.app
 <guid>https://www.appinn.com/eggs-261127/</guid>
 <content:encoded><![CDATA[
 <div> Epic限免；面包和年糕；小贴纸故事；火之石礼包；三平台领取
-<br><br>总结:1.Epic本周送《面包和年糕》《小贴纸故事》及《火之石》礼包，后者三平台可领，三款均支持中文。2.面包：双人绳连企鹅平台跳跃，本地/在线/单人；PC版2023-5-23，多半好评78%、最近51%。3.小贴纸：解谜冒险，小驴揭贴纸改环境；手机版2024-2-28，特别好评97%。4.火之石：免费放置RPG，五人队离线战斗；100美元礼包含皮肤、宝箱、200宝石，需Epic安装登录，新玩家15关；PC2024-4-1、安卓2022-9-23、iOS2023-9-27，多半好评77%、最近80%。 <div>
+<br /><br />总结:1.Epic本周送《面包和年糕》《小贴纸故事》及《火之石》礼包，后者三平台可领，三款均支持中文。2.面包：双人绳连企鹅平台跳跃，本地/在线/单人；PC版2023-5-23，多半好评78%、最近51%。3.小贴纸：解谜冒险，小驴揭贴纸改环境；手机版2024-2-28，特别好评97%。4.火之石：免费放置RPG，五人队离线战斗；100美元礼包含皮肤、宝箱、200宝石，需Epic安装登录，新玩家15关；PC2024-4-1、安卓2022-9-23、iOS2023-9-27，多半好评77%、最近80%。 <div>
 <p class="wp-block-paragraph">本周<a href="https://www.appinn.com/tag/%e8%b5%9b%e5%8d%9a%e9%a2%86%e9%b8%a1%e8%9b%8b/">赛博领鸡蛋</a> Epic 送出 2 款游戏和 1 份礼包：电脑端可领《面包和年糕 / Bread &amp; Fred》，手机端可领《小贴纸故事 / A Tiny Sticker Tale》。《火之石 – 放置点击英雄RPG / Firestone – Idle Clicker Online RPG》的礼包，电脑、Android 和 iOS 都能领。</p>
 
 
@@ -857,7 +1776,6 @@ open /Applications/SRTQuickLook.app
 <a href="https://www.appinn.com/eggs-261127/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/eggs-261127/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Sun, 29 Nov 2026 09:45:13 +0000</pubDate>
-<pubDate>Sun, 29 Nov 2026 09:45:13 +0000</pubDate>
 </item>
 <item>
 <title>TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper</title>
@@ -865,7 +1783,7 @@ open /Applications/SRTQuickLook.app
 <guid>https://www.appinn.com/telemetrycleaner/</guid>
 <content:encoded><![CDATA[
 <div> TelemetryCleaner、运营商预装应用、隐私数据收集、卸载与恢复、Shizuku
-<br><br>总结:1. TelemetryCleaner免费开源、免Root，检测卸载国行安卓中无图标、难卸载的运营商预装应用，卸载后可恢复。2. 组件后台上传手机号、设备/SIM标识、基站定位、应用列表及各应用流量；研究称移动组件传应用列表，OPPO上联通SystemHelper传位置、标识、列表和流量。3. 支持权限查看、多空间、自动清理（默认关）；需Shizuku，Root可直接用，部分机型需Dhizuku/Root。4. 覆盖小米、OPPO、华为、荣耀、魅族、vivo等；免Root仅卸用户空间，原包保留可恢复；建议先扫描再决定。免费MIT，Android10+，GitHub近3800星。 <div>
+<br /><br />总结:1. TelemetryCleaner免费开源、免Root，检测卸载国行安卓中无图标、难卸载的运营商预装应用，卸载后可恢复。2. 组件后台上传手机号、设备/SIM标识、基站定位、应用列表及各应用流量；研究称移动组件传应用列表，OPPO上联通SystemHelper传位置、标识、列表和流量。3. 支持权限查看、多空间、自动清理（默认关）；需Shizuku，Root可直接用，部分机型需Dhizuku/Root。4. 覆盖小米、OPPO、华为、荣耀、魅族、vivo等；免Root仅卸用户空间，原包保留可恢复；建议先扫描再决定。免费MIT，Android10+，GitHub近3800星。 <div>
 <p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">你知道吗？部分国行安卓手机中，预装了一些没有桌面图标、无法通过常规方式卸载的运营商应用。</p>
 
 
@@ -1042,9 +1960,7 @@ open /Applications/SRTQuickLook.app
 <a href="https://www.appinn.com/telemetrycleaner/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/telemetrycleaner/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Sun, 29 Nov 2026 09:15:13 +0000</pubDate>
-<pubDate>Sun, 29 Nov 2026 09:15:13 +0000</pubDate>
 </item>
-
 <item>
 <title>Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存</title>
 <link>https://www.appinn.com/strata-0-2-23/</link>
