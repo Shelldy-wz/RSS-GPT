@@ -272,3 +272,49 @@ Append: [Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediap
 Append: [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)
 append_entries: 20
 Finish: 2026-12-01 17:18:53.204367
+------------------------------------------------------
+Started: 2026-12-02 22:36:09.515998
+Existing_entries: 118
+Fetching from https://hnrss.org/frontpage
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [After a year of tinkering, my factory is finally running smoothly](https://twitter.com/Steve_Yegge/status/2127977854944288923)
+Token length: 55
+Summarized using deepseek-v4.1-flash-1017
+Append: [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood](https://therightsmonster.org/)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Show HN: Open-source guitar practice studio with stem extraction and NAM rigs](https://guitarist.tools)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [The Uberization of Software](https://lsrx.net/blog/the-uberization-of-software)
+Token length: 56
+Summarized using deepseek-v4.1-flash-1017
+Append: [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [OpenSSH Post-Quantum Cryptography](https://www.openssh.org/pq.html)
+Token length: 56
+Summarized using deepseek-v4.1-flash-1017
+Append: [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [NPM crossed 1T monthly downloads in September](https://jonchurch.com/npm-global-trend/)
+Append: [Zig gets improved float parser/formatter](https://codeberg.org/ziglang/zig/pulls/37793)
+Append: [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
+Append: [AI adoption is an org design problem](https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem)
+Append: [Laravel Go](https://github.com/laravel/go)
+Append: [Meta Announces IRL App](https://irl.meta.com/)
+Append: [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me)
+Append: [Subminute CI](https://engineering.moab.com/posts/subminute-ci/)
+Append: [B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP](https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396)
+Append: [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
+Append: [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+append_entries: 20
+Finish: 2026-12-02 22:37:03.061816

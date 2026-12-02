@@ -70,3 +70,9 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [Deeper insights into your Search generative AI and property group performance in Search Console](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)
 append_entries: 2
 Finish: 2026-12-01 17:11:49.208787
+------------------------------------------------------
+Started: 2026-12-02 22:34:02.242272
+Existing_entries: 12
+Fetching from https://developers.google.com/search/blog/feed.xml
+append_entries: 0
+Finish: 2026-12-02 22:34:02.530798

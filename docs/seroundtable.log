@@ -143,3 +143,33 @@ Append: [Report: Google Search To Transform Into Personal Knowledge Agent In 202
 Append: [Reddit Continues To Decline In Google & Stock Price](https://www.seroundtable.com/reddit-continues-to-decline-42637.html)
 append_entries: 15
 Finish: 2026-12-01 17:15:39.606727
+------------------------------------------------------
+Started: 2026-12-02 22:34:58.508950
+Existing_entries: 43
+Fetching from https://www.seroundtable.com/index.rdf
+Token length: 201
+Summarized using deepseek-v4.1-flash-1017
+Append: [Gemini 4 Powers Google Search Live](https://www.seroundtable.com/google-search-live-gemini-4-42668.html)
+Token length: 276
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Search Consolidated Some Of Its AI Documentation](https://www.seroundtable.com/google-search-consolidated-ai-documentation-42667.html)
+Token length: 200
+Summarized using deepseek-v4.1-flash-1017
+Append: [Daily Search Forum Recap: December 2, 2026](https://www.seroundtable.com/recap-12-02-2026-42659.html)
+Token length: 295
+Summarized using deepseek-v4.1-flash-1017
+Append: [23 Years Covering The Search Industry](https://www.seroundtable.com/23-years-old-42529.html)
+Token length: 219
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google AI Overviews For Brands & Its Reputation Management Concerns](https://www.seroundtable.com/google-ai-overviews-reputation-management-42635.html)
+Token length: 174
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Ads AI Disclosure Label: Ad Created Or Edited With AI](https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html)
+Token length: 435
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google AI Mode & AI Overview Click Through Rates Aren't Bad For All](https://www.seroundtable.com/google-ai-mode-ai-overview-ctr-42658.html)
+Token length: 245
+Summarized using deepseek-v4.1-flash-1017
+Append: [December 2026 Google Webmaster Report](https://www.seroundtable.com/december-2026-google-webmaster-report-42657.html)
+append_entries: 8
+Finish: 2026-12-02 22:35:44.167897
