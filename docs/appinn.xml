@@ -5,11 +5,331 @@
 <link>https://www.appinn.com</link>
 
 <item>
+<title>AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明</title>
+<link>https://www.appinn.com/ai-post-quantum-cryptography/</link>
+<guid>https://www.appinn.com/ai-post-quantum-cryptography/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：后量子密码学；RSA/ECC；AI密码研究；八家公司联合声明；Cloudflare
+<br><br>总结:12月3日，Cloudflare CEO称RSA/ECC需警惕，未公开研究非同小可且异于Anthropic论文；AI已影响密码安全并向美政府披露。12月2日八公司联合支持加快PQC迁移，但未宣布算法被破解，也无新标准/期限。Anthropic称Claude新量子算法理论冲击格密码标准，实战尚不可行；美政府称无即时广泛威胁，呼吁加速。Cloudflare称PQC仍安全（需数十亿量子比特），用户勿慌。 <div>
+<figure class="wp-block-image size-full"><img alt="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 1" class="wp-image-61308" src="https://www.appinn.com/wp-content/uploads/2026/12/AI破解联合声明之谜.jpg" title="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 1" /></figure>
+
+
+
+<blockquote class="wp-block-quote is-style-appinn-info is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><strong>12 月 3 日更新：Cloudflare CEO 点名 RSA 和 ECC</strong></p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">Cloudflare CEO Matthew Prince 在 <a href="https://x.com/eastdakota/status/2128329678633287903">X 上表示</a>：</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">不要忽视这件事。不要低估它。是的，我们确实收到了有关某件事的简报。是的，这事非同小可。不，我们目前还不能向你透露全部细节。但将加密系统迁移到后量子（也许更恰当地应称为后AI）标准，是当务之急。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 2" class="wp-image-61309" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-03-at-5.06.29-PM@2x.avif" title="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 2" /></figure>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">当有网友询问哪些系统可能受到影响时，他<a href="https://x.com/eastdakota/status/2128333858798186982">进一步回复</a>：</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">Assume anything that uses RSA or Elliptic Curve cryptography.<br />先假定所有使用 RSA 或椭圆曲线密码学（ECC）的系统都可能受到影响。<a href="https://x.com/eastdakota/status/2128333858798186982"></a></p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 3" class="wp-image-61310" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-03-at-5.08.53-PM@2x.avif" title="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 3" /></figure>
+
+
+
+<p class="wp-block-paragraph">此外，据媒体报道，Matthew Prince 还明确表示，这项未公开的研究与 Anthropic 此前公布的四篇后量子密码学论文，是完全不同的两件事。</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph"><strong>也就是说，真正促使八家科技公司紧急发表联合声明的研究成果，还没有公开。</strong></p>
+
+
+
+<p class="wp-block-paragraph">目前可以确定的是，AI 已经取得了影响现有密码系统安全性的研究成果，并且相关科技公司已经向美国政府披露了这些发现。</p>
+
+
+
+<p class="wp-block-paragraph">但 AI 到底破解了什么？目前依然没有公开答案。</p>
+
+
+
+<p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph"><s>加密算法未被 AI 破解，莫慌。</s></p>
+
+
+
+<p class="wp-block-paragraph">2026 年 12 月 2 日，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 八家科技公司<a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography?utm_source=appinn.com" rel="noopener" target="_blank">发表联合声明</a>，支持美国政府关于加快向后量子密码学（Post-Quantum Cryptography，简称 PQC）迁移的<a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf?utm_source=appinn.com" rel="noopener" target="_blank">指导意见</a>（PDF）。</p>
+
+
+
+<p class="wp-block-paragraph">实际上，后量子密码学距离我们并不遥远，你每天访问的网站可能已经在使用这项技术了。</p>
+
+
+
+<p class="wp-block-paragraph">以<strong>小众软件</strong>为例，只需要用浏览器开发者工具就可以看到，目前<a href="https://meta.appinn.net" rel="noopener" target="_blank">小众软件论坛</a>的 HTTPS 连接已经使用了 <code>X25519MLKEM768</code> 混合密钥交换算法，它将传统的 X25519 与后量子算法 ML-KEM-768 结合起来。</p>
+
+
+
+<p class="wp-block-paragraph">而小众软件主站，仍然使用传统的 <code>X25519</code> 密钥交换算法。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 4" class="wp-image-61298" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-03-at-2.52.24-PM402x.avif" title="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 4" /></figure>
+
+
+
+<p class="wp-block-paragraph">两者都是 HTTPS 加密连接，但论坛在密钥交换阶段已经额外提供了抵御未来量子计算机攻击的能力。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>理论上，破解难度更大。</strong></p>
+
+
+
+<h2 class="wp-block-heading">什么是后量子密码学？</h2>
+
+
+
+<p class="wp-block-paragraph">目前互联网广泛使用的 RSA、椭圆曲线密码学（ECC）等技术，其安全性建立在一些难以计算出来的数学问题之上——也就是说：<strong>因为算不出来，所以安全。</strong></p>
+
+
+
+<p class="wp-block-paragraph">但未来如果有了足够强大的量子计算机，这些原本算不出来的数学题就有可能很快被算出来，从而破解现有的密码系统。于是，密码学家开始寻找连量子计算机也很难算出来的数学题，并以此设计新一代密码算法，这就是<strong>后量子密码学（PQC）</strong>。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 5" class="wp-image-61297" src="https://www.appinn.com/wp-content/uploads/2026/12/E4BB80E4B988E698AFE5908EE9878FE5AD90E5AF86E7A081E5ADA6-.avif" title="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 5" /></figure>
+
+
+
+<p class="wp-block-paragraph">需要说明的是，后量子密码学并不需要量子计算机才能使用，它可以运行在我们现有的普通计算机、手机、服务器以及网络设备上。</p>
+
+
+
+<p class="wp-block-paragraph">那么，为什么八家科技公司突然联合发声，呼吁加快这项已经进行了多年的迁移工作呢？</p>
+
+
+
+<p class="wp-block-paragraph">目前，我们知道 AI 在密码学领域至少取得了两项不同的研究成果，一项已经公开，另一项尚未公开。</p>
+
+
+
+<h2 class="wp-block-heading"><strong>1. Claude 发现了新的量子算法</strong></h2>
+
+
+
+<figure class="wp-block-image size-full"><img alt="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 6" class="wp-image-61296" src="https://www.appinn.com/wp-content/uploads/2026/12/E5858BE58AB3E5BEB7E58F91E78EB0E9878FE5AD90E7AE97E6B395-E58FAFE883BDE7A0B4E8A7A3E5908EE9878FE5AD90E5AF86E7A081-.avif" title="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 6" /></figure>
+
+
+
+<p class="wp-block-paragraph">11 月 30 日，Anthropic 公布了四篇关于格密码学（Lattice-based Cryptography）的<a href="https://github.com/anthropics/formal-math/tree/main/lattices?utm_source=appinn.com" rel="noopener" target="_blank">研究论文</a>：<strong>尚未公开发布的 Claude 研究模型发现了一种新的量子计算算法，在特定条件下，能够更快地解决两项后量子密码学标准所依赖的数学难题。</strong></p>
+
+
+
+<p class="wp-block-paragraph">其中<a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf?utm_source=appinn.com" rel="noopener" target="_blank">第一篇论文</a>（PDF）长达 283 页，主要介绍针对<strong>格密码学</strong>相关数学难题的新量子算法。</p>
+
+
+
+<p class="wp-block-paragraph">简单来说，<strong>格密码学</strong>就是利用计算机很难算出来的数学题来保护信息。2024 年，美国国家标准与技术研究院（NIST）发布的两项后量子密码学标准，就采用了这类技术：</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>ML-KEM</strong>：用于建立安全的通信密钥。</li>
+
+
+
+<li><strong>ML-DSA</strong>：用于数字签名和身份验证。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">这两项标准原本就是为了应对未来量子计算机带来的安全风险而设计的。<strong>而 Claude 发现的新算法意味着，过去认为很难计算出来的一些数学题，现在可能没那么难算了。</strong></p>
+
+
+
+<p class="wp-block-paragraph">不过，<a href="https://cirg.org/statements/1/?utm_source=appinn.com" rel="noopener" target="_blank">密码学事件审查小组（CIRG）</a>的独立评估指出，对于目前实际使用的 ML-KEM 和 ML-DSA 标准，新算法所需的计算量远远超过此前已知的攻击方法，属于<strong>理论有突破，但实战暂时无法用于破解</strong>。</p>
+
+
+
+<p class="wp-block-paragraph">并且，根据 Matthew Prince 的最新说法，这并非此次紧急联合声明所涉及的那项研究成果。</p>
+
+
+
+<h2 class="wp-block-heading">2. AI 尚未公开的研究成果</h2>
+
+
+
+<p class="wp-block-paragraph">这才可能是让八大科技巨头罕见发表联合声明的真正原因。</p>
+
+
+
+<p class="wp-block-paragraph">目前并没有详细的公开内容，但结合文章开头 Cloudflare CEO 特意点名 RSA 和 ECC，以及他提出的「后 AI 密码学」这个说法，青小蛙有几个猜测：</p>
+
+
+
+<ul class="wp-block-list">
+<li>AI 可能发现了更高效的量子算法，大幅降低了破解传统公钥密码学所需的量子计算资源。</li>
+
+
+
+<li>AI 可能发现了新的数学方法，使用传统计算机就能更快地解决这些数学难题。</li>
+
+
+
+<li>AI 可能发现了某些此前未被人类发现的数学弱点，降低了现有密码系统的安全性。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">如果是第二种情况，那么我们可能不需要等到足够强大的量子计算机出现，就要面对传统公钥密码学的安全危机。</p>
+
+
+
+<p class="wp-block-paragraph">这或许也是「后 AI 密码学」这个说法值得关注的地方。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>当然，以上纯属猜测，目前尚无公开证据表明 RSA 或 ECC 已经被实际破解。</strong></p>
+
+
+
+<h2 class="wp-block-heading"><strong>美国政府发表联合声明</strong></h2>
+
+
+
+<p class="wp-block-paragraph">12 月 2 日，美国国家网络总监办公室（ONCD）、国家安全局（NSA）以及网络安全和基础设施安全局（CISA）共同发布了一份关于密码学与网络安全能力最新进展的<a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities?utm_source=appinn.com" rel="noopener" target="_blank">联合声明</a>，提到了几个重要信息：</p>
+
+
+
+<ul class="wp-block-list">
+<li>最新一代前沿 AI 模型已经展现出解决部分此前未解决的复杂数学问题的能力。</li>
+
+
+
+<li>美国科技公司近期已向政府披露了一些影响现有密码系统安全性的研究发现。</li>
+
+
+
+<li>经过与相关科技公司的沟通，目前尚未发现这些进展会对现有密码系统造成即时、广泛的威胁。</li>
+
+
+
+<li>考虑到 AI 能力的发展速度，政府和企业需要加快数字基础设施及网络安全体系的升级。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">值得注意的是，美国政府并未公开这些研究发现的具体内容，也没有说明涉及哪些密码算法。</p>
+
+
+
+<h2 class="wp-block-heading"><strong>八家科技公司发表联合声明</strong></h2>
+
+
+
+<figure class="wp-block-image size-full"><img alt="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 7" class="wp-image-61294" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-03-at-2.26.21-PM402x.avif" title="AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明 7" /></figure>
+
+
+
+<p class="wp-block-paragraph">随后，八家科技公司发表了联合声明。全文非常简短，只有两句话，大意是：</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">我们支持美国政府的指导意见，敦促各组织采用 NIST 后量子密码学标准中的算法，并尽快加速迁移。我们也正在协助各组织和政府在互联网范围内实施这一变革。</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">这份声明没有宣布任何密码算法已经被破解，也没有公布新的技术标准或统一的迁移期限。</p>
+
+
+
+<h2 class="wp-block-heading">Cloudflare：后量子密码学仍然安全</h2>
+
+
+
+<p class="wp-block-paragraph">以赛博菩萨 <a href="https://www.appinn.com/what-is-cloudflare/">Cloudflare</a> 为例，它从 2019 年开始推进后量子密码学迁移，2022 年开始为网站和 API 提供后量子加密支持。截至 2026 年 12 月 1 日，其来自人类用户的网络流量中，已有 <strong>73%</strong> 使用了后量子加密。</p>
+
+
+
+<p class="wp-block-paragraph">面对 Anthropic 的研究成果，Cloudflare 在 12 月 1 日专门发表了一篇题为《<a href="https://blog.cloudflare.com/pq-is-still-safe?utm_source=appinn.com" rel="noopener" target="_blank">后量子密码学仍然安全</a>》（Post-quantum cryptography is still safe）的文章，从工程实操层面给出了回应：</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>新算法的直接实现至少需要数十亿个逻辑量子比特，远超目前量子计算机的能力。</strong></li>
+
+
+
+<li>目前没有必要停止或改变正在进行的后量子密码学迁移工作。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">因此，至少就 Anthropic 已经公开的研究成果而言，目前实际使用的 ML-KEM 和 ML-DSA 后量子密码学标准尚未受到实际威胁。</p>
+
+
+
+<h2 class="wp-block-heading">总结</h2>
+
+
+
+<p class="wp-block-paragraph">这次除了罕见的联合声明，最离谱的事情，是几大巨头都沉默不语，没有一家愿意公开解释 AI 到底发现了什么。</p>
+
+
+
+<p class="wp-block-paragraph">就连一向敢说的 Cloudflare CEO，也只能告诉大家：这是一件大事，不要低估它，但目前还不能透露全部细节。</p>
+
+
+
+<p class="wp-block-paragraph">八家科技公司难得如此一致，甚至连竞争激烈的 Anthropic 和 OpenAI 都站在了同一边。</p>
+
+
+
+<p class="wp-block-paragraph">一边告诉我们事情很严重，一边又告诉我们暂时不用恐慌，还不告诉我们究竟发生了什么。</p>
+
+
+
+<p class="wp-block-paragraph">这让我们路人很为难啊，到底 AI 破解了什么？</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">本文已于17:40修改。</p>
+
+
+
+<p class="wp-block-paragraph">对于普通用户，知道这件事就好了，<a href="https://www.appinn.com/tag/%e7%9c%8b%e7%9c%8b%e5%b0%b1%e5%a5%bd/">看看就好</a>。<img alt="😂" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png" style="height: 1em;" /></p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/file-browser-quantum/" rel="bookmark" title="Permanent Link: 15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum">15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum</a></li><li><a href="https://www.appinn.com/firefox-quantum/" rel="bookmark" title="Permanent Link: Chrome 负责超越其他浏览器，Firefox 负责超越 Chrome">Chrome 负责超越其他浏览器，Firefox 负责超越 Chrome</a></li><li><a href="https://www.appinn.com/firefox-quantum-publish/" rel="bookmark" title="Permanent Link: Firefox Quantum 正式发布：快，只为更好">Firefox Quantum 正式发布：快，只为更好</a></li><li><a href="https://www.appinn.com/chatgpt-guides/" rel="bookmark" title="Permanent Link: ChatGPT 指南">ChatGPT 指南</a></li><li><a href="https://www.appinn.com/post-it-for-android/" rel="bookmark" title="Permanent Link: 时隔5年，3M 发布实体便签扫描应用 Post-it® Android 版本">时隔5年，3M 发布实体便签扫描应用 Post-it® Android 版本</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/ai-post-quantum-cryptography/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/ai-post-quantum-cryptography/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Thu, 03 Dec 2026 07:53:36 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 07:53:36 +0000</pubDate>
+</item>
+
+<item>
 <title>椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张</title>
 <link>https://www.appinn.com/jiaotuai-61258/</link>
 <guid>https://www.appinn.com/jiaotuai-61258/</guid>
 <content:encoded><![CDATA[
-<div> 关键词：椒图AI、AI生图、MiniMax H3 Image、免费积分、智能画布<br><br>总结:<br>1.椒图AI是国内AI生图平台，主打设计Agent与智能画布。<br>2.新用户注册送积分，每日签到送15分，1积分可生图，轻度使用可白嫖，套餐积分永不过期。<br>3.上线MiniMax H3 Image，速度快、画质高、指令遵循强。<br>4.画布支持扩图、放大、反推、局部修改、抠图、调色等；提供电商套图和Agent批量方案。<br>5.还可做视频，将上线无限画布/工作流；国内访问流畅，性价比高，推荐体验。 <div>
+<div> 关键词：椒图AI、AI生图、MiniMax H3 Image、免费积分、智能画布<br /><br />总结:<br />1.椒图AI是国内AI生图平台，主打设计Agent与智能画布。<br />2.新用户注册送积分，每日签到送15分，1积分可生图，轻度使用可白嫖，套餐积分永不过期。<br />3.上线MiniMax H3 Image，速度快、画质高、指令遵循强。<br />4.画布支持扩图、放大、反推、局部修改、抠图、调色等；提供电商套图和Agent批量方案。<br />5.还可做视频，将上线无限画布/工作流；国内访问流畅，性价比高，推荐体验。 <div>
 <p class="wp-block-paragraph">兄弟们，最近我发现了个能白嫖顶级生图模型的渠道，不仅效果逆天，而且功能贼多，轻度使用几乎不需要花钱图片。</p>
 
 
@@ -150,15 +470,14 @@
 <a href="https://www.appinn.com/jiaotuai-61258/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/jiaotuai-61258/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Wed, 02 Dec 2026 10:03:56 +0000</pubDate>
-<pubDate>Wed, 02 Dec 2026 10:03:56 +0000</pubDate>
 </item>
 <item>
 <title>赛博领鸡蛋：POK – 支持 PS2、3DS、Wii 等 22 种游戏系统的 iPhone 模拟器</title>
 <link>https://www.appinn.com/pok-emulator/</link>
 <guid>https://www.appinn.com/pok-emulator/</guid>
 <content:encoded><![CDATA[
-<div> <think>[思考结束]
-用户要求：用中文总结文章，先提取5个关键词同一行输出，然后换行（<br><br>），用中文200字内写包含所有要点的总结，按顺序分要点输出，格式为关键词行 + <br><br>总结: + 要点。
+<div> [思考结束]
+用户要求：用中文总结文章，先提取5个关键词同一行输出，然后换行（<br /><br />），用中文200字内写包含所有要点的总结，按顺序分要点输出，格式为关键词行 + <br /><br />总结: + 要点。
 
 需要理解文章内容：
 POK 是 iPhone/iPad 游戏模拟器，支持 PS2、PSP、3DS、NDS、GBA、Wii、GameCube 等平台，2.0.5 又加了初代 Xbox 和 Java 手机游戏（J2ME）。支持即时存档、金手指、外接手柄、Delta 和悟饭游戏厅皮肤。游戏文件需自己导入。
@@ -177,13 +496,13 @@ POK 是 iPhone/iPad 游戏模拟器，支持 PS2、PSP、3DS、NDS、GBA、Wii�
 4. 价格：Lifetime和Lifetime Offer国区¥0.00、美区US$0.00；月付国区¥15.00、美区US$1.99。
 5. 活动截止时间未确认，以购买确认弹窗为准。
 
-输出格式要求：关键词同一行，然后<br><br>总结:，按顺序分要点输出。可能用数字编号或分号。200字内。需要确保“总结:”之前正好2个<br>，即输出关键词后是<br><br>总结:。不要多余换行？用户说“在同一行内输出，然后换行，用中文在200字内写...输出'<br><br>总结:'”。所以最终：关键词1 关键词2 ...<br><br>总结: 1. ... 2. ... 3. ... 4. ... 5. ...。字数控制在200字内。要包含所有要点。可以精简。
+输出格式要求：关键词同一行，然后<br /><br />总结:，按顺序分要点输出。可能用数字编号或分号。200字内。需要确保“总结:”之前正好2个<br />，即输出关键词后是<br /><br />总结:。不要多余换行？用户说“在同一行内输出，然后换行，用中文在200字内写...输出'<br /><br />总结:'”。所以最终：关键词1 关键词2 ...<br /><br />总结: 1. ... 2. ... 3. ... 4. ... 5. ...。字数控制在200字内。要包含所有要点。可以精简。
 
 注意：关键词行不要加“关键词：”可能可以。5个关键词：POK、游戏模拟器、终身内购、0元、领取。同一行。
 
 总结要点字数计算：约180字。要“按顺序分要点输出”，用1-5编号。确保包含“25项”“2.0.5新增Xbox和J2ME”“自行导入”“设置路径”“月付价格”“截止未确认”等。
 
-最终答案。</think>POK 游戏模拟器 终身内购 0元 领取<br><br>总结:1. POK是iPhone/iPad游戏模拟器，支持PS2、PSP、3DS、NDS、GBA、Wii、GameCube等，2.0.5新增初代Xbox和J2ME，支持即时存档、金手指、外接手柄及皮肤，游戏需自行导入。2. 12月2日国区、美区App Store的PRO终身内购均显示0，商品页清单已列25项。3. 领取方法：下载POK，进入设置→解锁Pok PRO→买断，在苹果购买确认弹窗确认金额为0再确认。4. 价格：Lifetime和Lifetime Offer国区¥0.00、美区US$0.00；月付国区¥15.00、美区US$1.99。5. 截图有倒计时，统一截止时间未确认，实际价格以购买确认弹窗为准。 <div>
+最终答案。POK 游戏模拟器 终身内购 0元 领取<br /><br />总结:1. POK是iPhone/iPad游戏模拟器，支持PS2、PSP、3DS、NDS、GBA、Wii、GameCube等，2.0.5新增初代Xbox和J2ME，支持即时存档、金手指、外接手柄及皮肤，游戏需自行导入。2. 12月2日国区、美区App Store的PRO终身内购均显示0，商品页清单已列25项。3. 领取方法：下载POK，进入设置→解锁Pok PRO→买断，在苹果购买确认弹窗确认金额为0再确认。4. 价格：Lifetime和Lifetime Offer国区¥0.00、美区US$0.00；月付国区¥15.00、美区US$1.99。5. 截图有倒计时，统一截止时间未确认，实际价格以购买确认弹窗为准。 <div>
 <p class="wp-block-paragraph">又到了赛博领鸡蛋的时间。POK 是一款 iPhone、iPad 游戏模拟器，能玩 PS2、PSP、3DS、NDS、GBA、Wii、GameCube 等平台的游戏。12 月 2 日查看时，国区和美区 App Store 的 PRO 终身内购都显示为 0。@Appinn</p>
 
 
@@ -218,7 +537,6 @@ POK 是 iPhone/iPad 游戏模拟器，支持 PS2、PSP、3DS、NDS、GBA、Wii�
 <a href="https://www.appinn.com/pok-emulator/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/pok-emulator/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Wed, 02 Dec 2026 09:55:18 +0000</pubDate>
-<pubDate>Wed, 02 Dec 2026 09:55:18 +0000</pubDate>
 </item>
 <item>
 <title>小雅 2.0 AI 版？巡影让这一切又回来了：想看什么告诉 AI，自动搜片、转存网盘、追剧</title>
@@ -226,7 +544,7 @@ POK 是 iPhone/iPad 游戏模拟器，支持 PS2、PSP、3DS、NDS、GBA、Wii�
 <guid>https://www.appinn.com/mediaryscout/</guid>
 <content:encoded><![CDATA[
 <div> AList 小雅 巡影 AI语义搜片 虚拟Emby
-<br><br>总结: 1.AList聚合18网盘，可预览、上传下载、直放，被收购后社区分叉维护；2.小雅基于AList自带资源库，转存实现自动获取、刮削、免下载即看，整合Emby走红，后因折腾和政策降温；3.巡影支持六网盘及三端，AI语义搜片、转存、追剧，虚拟Emby免下载建库，称小雅2.0 AI版；4.配大模型API，Agent验片剔假、规范命名字幕、换源拉黑旧源，内置Agent API；5.可服务器/NAS部署，播放前开虚拟Emby，仅本机，可端口转发供局域网，第三方播放器接入。 <div>
+<br /><br />总结: 1.AList聚合18网盘，可预览、上传下载、直放，被收购后社区分叉维护；2.小雅基于AList自带资源库，转存实现自动获取、刮削、免下载即看，整合Emby走红，后因折腾和政策降温；3.巡影支持六网盘及三端，AI语义搜片、转存、追剧，虚拟Emby免下载建库，称小雅2.0 AI版；4.配大模型API，Agent验片剔假、规范命名字幕、换源拉黑旧源，内置Agent API；5.可服务器/NAS部署，播放前开虚拟Emby，仅本机，可端口转发供局域网，第三方播放器接入。 <div>
 <figure class="wp-block-image size-full"><img alt="小雅 2.0 AI 版？巡影让这一切又回来了：想看什么告诉 AI，自动搜片、转存网盘、追剧 7" class="wp-image-61277" src="https://www.appinn.com/wp-content/uploads/2026/12/E5B7A1E5BDB1-AIE4BA91E7ABAFE8BFBDE589A7E4BD93E9AA8C.jpg" title="小雅 2.0 AI 版？巡影让这一切又回来了：想看什么告诉 AI，自动搜片、转存网盘、追剧 9" /></figure>
 
 
@@ -441,7 +759,6 @@ New-NetFirewallRule -DisplayName &quot;Mediary Scout LAN&quot; -Direction Inboun
 <a href="https://www.appinn.com/mediaryscout/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/mediaryscout/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Wed, 02 Dec 2026 09:22:18 +0000</pubDate>
-<pubDate>Wed, 02 Dec 2026 09:22:18 +0000</pubDate>
 </item>
 <item>
 <title>satmux – 为飞机上的 Wi-Fi 加速，最高提速5.2倍</title>
@@ -449,7 +766,7 @@ New-NetFirewallRule -DisplayName &quot;Mediary Scout LAN&quot; -Direction Inboun
 <guid>https://www.appinn.com/satmux/</guid>
 <content:encoded><![CDATA[
 <div> satmux、机上Wi-Fi、卫星网络、BBR、Python
-<br><br>总结:①机上Wi-Fi经约3.6万公里静止轨道卫星，往返约600ms，多轮DNS/TCP/TLS/HTTP交互致慢；②satmux开源，地面中转，靠BBR连接复用、1-RTT Ground-TLS、zlib压缩减少往返与传输；③纯Python3、无依赖、MIT；④实测6网站总耗时19.13秒降至5.35秒，约3.6倍，MDN最高5.2倍；⑤需Linux VPS、机上电脑和Wi-Fi，登机前配置，低轨Starlink效果或较弱。 <div>
+<br /><br />总结:①机上Wi-Fi经约3.6万公里静止轨道卫星，往返约600ms，多轮DNS/TCP/TLS/HTTP交互致慢；②satmux开源，地面中转，靠BBR连接复用、1-RTT Ground-TLS、zlib压缩减少往返与传输；③纯Python3、无依赖、MIT；④实测6网站总耗时19.13秒降至5.35秒，约3.6倍，MDN最高5.2倍；⑤需Linux VPS、机上电脑和Wi-Fi，登机前配置，低轨Starlink效果或较弱。 <div>
 <p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">首先声明，青小蛙还没用过机上 Wi-Fi <img alt="😭" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f62d.png" style="height: 1em;" /></p>
 
 
@@ -610,7 +927,6 @@ New-NetFirewallRule -DisplayName &quot;Mediary Scout LAN&quot; -Direction Inboun
 <a href="https://www.appinn.com/satmux/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/satmux/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Wed, 02 Dec 2026 06:11:33 +0000</pubDate>
-<pubDate>Wed, 02 Dec 2026 06:11:33 +0000</pubDate>
 </item>
 <item>
 <title>又降价了！Mac 经典系统监控工具 iStat Menus 7，终身授权仅需 35 元</title>
@@ -618,7 +934,7 @@ New-NetFirewallRule -DisplayName &quot;Mediary Scout LAN&quot; -Direction Inboun
 <guid>https://www.appinn.com/bundlehunt-26bf-istat-menus-7/</guid>
 <content:encoded><![CDATA[
 <div> 关键词：iStat Menus 7、黑五特价、macOS监控、菜单栏自定义、BundleHunt
-<br><br>总结:
+<br /><br />总结:
 1. iStat Menus 7黑五终身授权4.99美元（约33元），支持支付宝、微信，满30美元减6美元。
 2. 它是老牌macOS监控工具，可在菜单栏显示CPU/GPU、内存、网速、磁盘、温度、电池、天气等信息。
 3. 支持历史数据统计、自定义及合并菜单栏项目，作者常将其当时钟使用。
@@ -830,9 +1146,7 @@ New-NetFirewallRule -DisplayName &quot;Mediary Scout LAN&quot; -Direction Inboun
 <a href="https://www.appinn.com/bundlehunt-26bf-istat-menus-7/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/bundlehunt-26bf-istat-menus-7/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Wed, 02 Dec 2026 03:46:11 +0000</pubDate>
-<pubDate>Wed, 02 Dec 2026 03:46:11 +0000</pubDate>
 </item>
-
 <item>
 <title>插上U盘就获得 root 权限，Linux 曝出只在电影里才能见到的安全漏洞 usb2shell（CVE-2026-98232）</title>
 <link>https://www.appinn.com/linux-usb2shell/</link>

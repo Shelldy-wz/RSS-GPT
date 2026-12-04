@@ -130,3 +130,12 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [又降价了！Mac 经典系统监控工具 iStat Menus 7，终身授权仅需 35 元](https://www.appinn.com/bundlehunt-26bf-istat-menus-7/)
 append_entries: 5
 Finish: 2026-12-02 22:38:22.278581
+------------------------------------------------------
+Started: 2026-12-04 01:59:32.426847
+Existing_entries: 30
+Fetching from https://www.appinn.com/feed/
+Token length: 3308
+Summarized using deepseek-v4.1-flash-1017
+Append: [AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明](https://www.appinn.com/ai-post-quantum-cryptography/)
+append_entries: 1
+Finish: 2026-12-04 02:00:35.388426
