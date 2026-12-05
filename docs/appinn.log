@@ -139,3 +139,24 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明](https://www.appinn.com/ai-post-quantum-cryptography/)
 append_entries: 1
 Finish: 2026-12-04 02:00:35.388426
+------------------------------------------------------
+Started: 2026-12-05 08:58:34.177313
+Existing_entries: 31
+Fetching from https://www.appinn.com/feed/
+Token length: 1077
+Summarized using deepseek-v4.1-flash-1017
+Append: [Chrome 开始淘汰旧时代的 HTTPS 加密证书](https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates/)
+Token length: 1778
+Summarized using deepseek-v4.1-flash-1017
+Append: [WSM：让 Windows 直接运行 macOS 应用](https://www.appinn.com/wsm-macos-apps-on-windows/)
+Token length: 655
+Summarized using deepseek-v4.1-flash-1017
+Append: [本周赛博领鸡蛋（12.4~12.10）：《奇异古物》《藏身世界各地》](https://www.appinn.com/eggs-261204/)
+Token length: 2271
+Summarized using deepseek-v4.1-flash-1017
+Append: [向 PQC 迁移：一行配置，为 Windows 的 SSH 连接启用后量子加密](https://www.appinn.com/windows-ssh-post-quantum-cryptography/)
+Token length: 2663
+Summarized using deepseek-v4.1-flash-1017
+Append: [向 PQC 迁移：一行配置，为 macOS 的 SSH 连接启用后量子加密](https://www.appinn.com/macos-ssh-post-quantum-cryptography/)
+append_entries: 5
+Finish: 2026-12-05 09:01:50.527831

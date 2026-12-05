@@ -5,16 +5,134 @@
 <link>https://www.searchenginejournal.com/</link>
 
 <item>
+<title>Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc</title>
+<link>https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/</link>
+<guid>https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/</guid>
+<content:encoded><![CDATA[
+<div> <cl> <div>
+<p>Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage.</p>
+<p>The post <a href="https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/">Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Fri, 04 Dec 2026 20:00:06 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 20:00:06 +0000</pubDate>
+</item>
+<item>
+<title>Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes</title>
+<link>https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/</link>
+<guid>https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/</guid>
+<content:encoded><![CDATA[
+<div> AI Overviews；AI Mode；Search Console；点击数据；Marie Haynes<br><br>总结: 1. Haynes用Search Console的AI Overviews与AI Mode筛选，分析自己网站获点击页面。2. AI点击占比小，集中在信息、教程、对比、定义类内容。3. AI Overviews多来自排名靠前、结构清晰、含列表/步骤/原创数据的页面；AI Mode多来自长尾对话查询和比较推荐页。4. 两类页面不完全重合，不应只看总自然流量。5. 建议拆分搜索类型，增强答案清晰度与可引用性，持续监测。 <div>
+<p>Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out.</p>
+<p>The post <a href="https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/">Google&#8217;s Generative AI Click Reports In GSC: What You Can Do With This Information</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern</title>
+<link>https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/</link>
+<guid>https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：AI Mode；JSON-LD；Search Central Live；索引实体；结构化数据<br><br>总结: Google在Search Central Live的幻灯片指出，AI Mode在查询时不会直接读取原始JSON-LD；结构化标记会先进入索引实体，再由索引实体供AI Mode使用。文章首发站点未显示。 <div>
+<p>A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first.</p>
+<p>The post <a href="https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/">Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Fri, 04 Dec 2026 17:08:08 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 17:08:08 +0000</pubDate>
+</item>
+<item>
+<title>Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern</title>
+<link>https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/</link>
+<guid>https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/</guid>
+<content:encoded><![CDATA[
+<div> <think>The user gave me a text snippet about Google's slides showing Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content. They want me to summarize in Chinese with 5 keywords on one line, then a summary under 200 Chinese characters with ordered bullet points, formatted with '<br><br>总结:' before the summary. Need to produce keywords, then two <br>, then "总结:" and bullet points. Need keep within 200 chars. Content is sparse: Google slides indicate Discover uses Search signals to target AI slop; eligibility check filters policy violations and low-quality content. Keywords: Google Discover, Search signals, AI slop, eligibility check, low-quality content. Summary in Chinese, ordered points: 1) Google slides reveal Discover leverages Search signals to combat AI slop. 2) An eligibility check screens out policy violations and low-quality content. Need output format exactly. Keywords same line. Then <br><br>总结: then summary. Use Chinese. Keep concise. Ensure "总结:" immediately after two <br>. Maybe include numbered points. Character count under 200 Chinese chars. Let's craft.
+
+Keywords line: Google Discover、Search信号、AI垃圾内容、资格审核、低质量内容
+
+Then <br><br>总结: 1. Google幻灯片显示，Discover借助Search信号来应对AI垃圾内容。2. 同时设有资格审核机制，过滤违反政策及低质量的内容。
+
+Count Chinese chars ~60. Good. But requirement "按顺序分要点输出" means ordered bullet points. Use "1." "2." Fine. Need "在同一行内输出" for keywords. Good.
+
+Check formatting: "总结:" must have two <br> before it. The output should be keywords then <br><br>总结: ... Ensure exactly 2 <br>. No extra spaces. Fine.
+
+Need possibly mention "The post appeared first on ." irrelevant. Don't include.
+
+Final.</think>Google Discover、Search信号、AI垃圾内容、资格审核、低质量内容<br><br>总结:1. Google幻灯片显示，Discover借助Search信号来应对AI垃圾内容。2. 同时设有资格审核机制，过滤违反政策及低质量的内容。 <div>
+<p>Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content.</p>
+<p>The post <a href="https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/">Google Brings Search&#8217;s AI Slop Signals To Discover</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Fri, 04 Dec 2026 15:20:38 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 15:20:38 +0000</pubDate>
+</item>
+<item>
+<title>Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe</title>
+<link>https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/</link>
+<guid>https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/</guid>
+<content:encoded><![CDATA[
+<div> PPC团队、审核阶段、销售转化、Samsung Ads调查、假日购物者<br><br>总结:1. PPC团队可在购物审核环节赢得销售。2. Samsung Ads调查了1000名假日购物者。3. 调查显示多数购物者希望在最终决定中拥有发言权。 <div>
+<p>PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say.</p>
+<p>The post <a href="https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/">Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Fri, 04 Dec 2026 15:00:45 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 15:00:45 +0000</pubDate>
+</item>
+<item>
+<title>Adding ‘Black Friday’ To Prompts Lifted Store Mentions From 9% To 64% via @sejournal, @MattGSouthern</title>
+<link>https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/</link>
+<guid>https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/</guid>
+<content:encoded><![CDATA[
+<div> <think>We need answer Chinese. Need summarize given snippet. But snippet only two sentences, missing actual post title/author? Text: "Adding "Black Friday" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software.
+The post  appeared first on ." Need summarize article but only info. Need 5 keywords same line, then newline, Chinese summary <=200 chars with all points ordered, format '<br><br>总结:' must retain 2 <br> before 总结:. Need output keywords same line. Maybe keywords: Black Friday, AI回答, 商店命名, 品牌变化, 软件. Need summary include: LLMtel tests found adding Black Friday to shopping questions caused AI answers to name stores more often; brand changes most consistent in software. Also post appears first on blank? Not meaningful. Need mention? "文章于某网站首发，来源缺失" maybe not a key point. But "包含所有要点" includes that? Could include source info missing. 200 chars. Need exact format. First line 5 keywords. Then <br><br>总结:... No extra. Need ensure two <br>. Let's craft concise.
+
+Keywords: Black Friday、购物提问、AI回答、商店提及、软件品牌变化
+
+Summary: LLMtel测试发现，在购物问题中加入“Black Friday”后，AI回答更常提及商店名称；品牌相关变化在软件领域最为一致。文章首发站点信息缺失。 (~68 chars). Good. Ensure output starts keywords then <br><br>总结:. No extra line? The instruction says "先提取出5个关键词，在同一行内输出，然后换行，用中文...并按照格式输出'<br><br>总结:'" So need after keywords newline then <br><br>总结:? "换行" then format. If we output keywords\n<br><br>总结:... This has actual newline plus two br. But they said must retain 2 <br> and before 总结. Fine. Could do keywords<br><br>总结:... no actual newline? They specifically "然后换行" and format includes br. Better output keywords line, newline, then <br><br>总结:. That gives line break plus two br. Accept.
+
+Need maybe no Markdown. Final only.</think>Black Friday、购物提问、AI回答、商店提及、软件品牌变化
+<br><br>总结:LLMtel测试发现，在购物问题中加入“Black Friday”后，AI回答更常提及商店名称；品牌相关变化在软件领域最为一致。文章首发站点信息缺失。 <div>
+<p>Adding "Black Friday" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software.</p>
+<p>The post <a href="https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/">Adding &#8216;Black Friday&#8217; To Prompts Lifted Store Mentions From 9% To 64%</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Google’s UK AI Click Tag Travels With Shared Links via @sejournal, @MattGSouthern</title>
+<link>https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/</link>
+<guid>https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：URL参数；英国点击；AI Overviews；AI Mode；referrer检查
+
+<br><br>总结: 1.URL参数可标记来自AI Overviews和AI Mode的英国点击；2.分享链接也会携带该参数，造成误判；3.因此分析分段不能只依赖参数；4.还需检查referrer以甄别真实来源；5.原文首发来源信息为空。 <div>
+<p>A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check.</p>
+<p>The post <a href="https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/">Google&#8217;s UK AI Click Tag Travels With Shared Links</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Fri, 04 Dec 2026 02:57:41 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 02:57:41 +0000</pubDate>
+</item>
+<item>
+<title>Google’s Core Update: Blog Rankings Slipped At One Agency’s Clients via @sejournal, @MattGSouthern</title>
+<link>https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/</link>
+<guid>https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：核心更新；博客文章；排名下降；产品页；分类页<br><br>总结:1.某机构客户站点在核心更新前两周，博客文章排名下降；2.产品页和分类页点击量上升。 <div>
+<p>Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks.</p>
+<p>The post <a href="https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/">Google&#8217;s Core Update: Blog Rankings Slipped At One Agency&#8217;s Clients</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Fri, 04 Dec 2026 02:24:36 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 02:24:36 +0000</pubDate>
+</item>
+
+<item>
 <title>Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic</title>
 <link>https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/</link>
 <guid>https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/</guid>
 <content:encoded><![CDATA[
 <div> 广告商、沃尔玛、销售、顾客展示、Meta Muse  
-<br><br>总结:1. 广告商向沃尔玛付费以推动销售。2. 沃尔玛帮助决定顾客能看到什么内容。3. 沃尔玛尚未表示 Meta 的 Muse 会改变这一安排。4. 文章标注为某处首发，但来源信息未显示。 <div>
+<br /><br />总结:1. 广告商向沃尔玛付费以推动销售。2. 沃尔玛帮助决定顾客能看到什么内容。3. 沃尔玛尚未表示 Meta 的 Muse 会改变这一安排。4. 文章标注为某处首发，但来源信息未显示。 <div>
 <p>Advertisers pay Walmart for sales, and Walmart helps choose what customers see. It has not said that changes for Meta's Muse.</p>
 <p>The post <a href="https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/">Your AI Shopping Assistant Chooses From What The Store Hands It</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Thu, 03 Dec 2026 20:00:57 +0000</pubDate>
 <pubDate>Thu, 03 Dec 2026 20:00:57 +0000</pubDate>
 </item>
 <item>
@@ -26,11 +144,10 @@
 
 规范化、canonical标签、抓取与索引、站点地图、信号冲突
 
-<br><br>总结:<br>1. canonical 只是提示而非指令，Google 会综合重定向、站点地图、内链、hreflang 与内容相似度自行判定。<br>2. 常见改写场景：信号相互矛盾、参数或大小写/斜杠变体、HTTP 与 HTTPS 并存、移动版与桌面版重复。<br>3. 当 Google 选中的 URL 可正常访问、流量与排名无损时，就该停止对抗。<br>4. 正解是统一所有信号（重定向、内链、站点地图一致），而非反复改标签。<br>5. 用 Search Console 网址检查与日志持续验证效果。 <div>
+<br /><br />总结:<br />1. canonical 只是提示而非指令，Google 会综合重定向、站点地图、内链、hreflang 与内容相似度自行判定。<br />2. 常见改写场景：信号相互矛盾、参数或大小写/斜杠变体、HTTP 与 HTTPS 并存、移动版与桌面版重复。<br />3. 当 Google 选中的 URL 可正常访问、流量与排名无损时，就该停止对抗。<br />4. 正解是统一所有信号（重定向、内链、站点地图一致），而非反复改标签。<br />5. 用 Search Console 网址检查与日志持续验证效果。 <div>
 <p>Learn why Google keeps choosing a different canonical from the one you’ve specified and when you should stop trying to force it</p>
 <p>The post <a href="https://www.searchenginejournal.com/why-google-keeps-choosing-a-different-canonical-when-to-let-it-ask-an-seo/599275/">Why Google Keeps Choosing A Different Canonical &#038; When To Let It – Ask An SEO</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Thu, 03 Dec 2026 18:00:09 +0000</pubDate>
 <pubDate>Thu, 03 Dec 2026 18:00:09 +0000</pubDate>
 </item>
 <item>
@@ -38,13 +155,12 @@
 <link>https://www.searchenginejournal.com/google-openai-and-microsoft-now-report-ai-visibility-and-each-one-counts-something-different/599330/</link>
 <guid>https://www.searchenginejournal.com/google-openai-and-microsoft-now-report-ai-visibility-and-each-one-counts-something-different/599330/</guid>
 <content:encoded><![CDATA[
-<div> Search Console、ChatGPT 商业中心、Bing Webmaster Tools、AI 可见性、第一方统计<br><br>总结:<br>1. Google Search Console、ChatGPT 商业中心和 Bing Webmaster Tools 都在统计 AI 可见性或曝光数据，但它们各自采用的第一方计数。<br>2. 三者的数据来源、统计标准、采样范围和归因方式不同，因此数字天然不会一致。<br>3. 不应指望三者的数字相互吻合，应关注趋势和相对变化，而不是绝对值。<br>4. 建议以自有日志等第一方数据为基准，交叉验证并解读差异。
+<div> Search Console、ChatGPT 商业中心、Bing Webmaster Tools、AI 可见性、第一方统计<br /><br />总结:<br />1. Google Search Console、ChatGPT 商业中心和 Bing Webmaster Tools 都在统计 AI 可见性或曝光数据，但它们各自采用的第一方计数。<br />2. 三者的数据来源、统计标准、采样范围和归因方式不同，因此数字天然不会一致。<br />3. 不应指望三者的数字相互吻合，应关注趋势和相对变化，而不是绝对值。<br />4. 建议以自有日志等第一方数据为基准，交叉验证并解读差异。
 
 注：消息中未附原文正文，以上为根据标题所表达的核心论点所做的概括；如需精确总结，请提供全文。 <div>
 <p>Search Console, ChatGPT’s Business Hub, and Bing Webmaster Tools Ai visibility first-party count – why the three will never agree.</p>
 <p>The post <a href="https://www.searchenginejournal.com/google-openai-and-microsoft-now-report-ai-visibility-and-each-one-counts-something-different/599330/">Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Thu, 03 Dec 2026 15:00:20 +0000</pubDate>
 <pubDate>Thu, 03 Dec 2026 15:00:20 +0000</pubDate>
 </item>
 <item>
@@ -52,11 +168,10 @@
 <link>https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/</link>
 <guid>https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/</guid>
 <content:encoded><![CDATA[
-<div> 关键词：模板化板块；Google十一月核心更新；可见性下降；网站所有者；十二月前审查<br><br>总结:1. Google十一月核心更新导致模板化板块失去可见性。2. 这为网站所有者提供了审查起点。3. 建议在十二月前开始审查。 <div>
+<div> 关键词：模板化板块；Google十一月核心更新；可见性下降；网站所有者；十二月前审查<br /><br />总结:1. Google十一月核心更新导致模板化板块失去可见性。2. 这为网站所有者提供了审查起点。3. 建议在十二月前开始审查。 <div>
 <p>Templated sections lost visibility in Google's November core update, giving site owners a place to start their review before December.</p>
 <p>The post <a href="https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/">The Panda-Style Update Happened – Google Called It The November Core Update</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Thu, 03 Dec 2026 13:00:26 +0000</pubDate>
 <pubDate>Thu, 03 Dec 2026 13:00:26 +0000</pubDate>
 </item>
 <item>
@@ -65,14 +180,12 @@
 <guid>https://www.searchenginejournal.com/google-updates-guidance-on-ai-seo-with-more-actionable-advice/600030/</guid>
 <content:encoded><![CDATA[
 <div> Google、AI搜索、SEO指南、可操作建议、搜索可见性
-<br><br>总结:说明：您只提供了文章标题，正文未给出，以下仅据标题概括。1) 谷歌扩展了其AI SEO（AI搜索优化）官方指南；2) 新增了一批可操作的具体建议；3) 目的是帮助网站提升在AI搜索中的曝光与可见性。如需精确要点，请补充原文内容。 <div>
+<br /><br />总结:说明：您只提供了文章标题，正文未给出，以下仅据标题概括。1) 谷歌扩展了其AI SEO（AI搜索优化）官方指南；2) 新增了一批可操作的具体建议；3) 目的是帮助网站提升在AI搜索中的曝光与可见性。如需精确要点，请补充原文内容。 <div>
 <p>Google expands its AI SEO guidance with actionable tips for improving AI search visibility.</p>
 <p>The post <a href="https://www.searchenginejournal.com/google-updates-guidance-on-ai-seo-with-more-actionable-advice/600030/">Google Updates Guidance On AI SEO With More Actionable Advice</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
 <pubDate>Thu, 03 Dec 2026 10:18:34 +0000</pubDate>
-<pubDate>Thu, 03 Dec 2026 10:18:34 +0000</pubDate>
 </item>
-
 <item>
 <title>Cyber Monday AI Visits Converted 72% Better Than Other Traffic via @sejournal, @MattGSouthern</title>
 <link>https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better-than-other-traffic/599983/</link>

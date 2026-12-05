@@ -364,3 +364,49 @@ Append: [MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts mode
 Append: [Fingerprinting Chess Players by Their Move Timings](https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings)
 append_entries: 20
 Finish: 2026-12-04 01:59:32.275677
+------------------------------------------------------
+Started: 2026-12-05 08:57:11.741802
+Existing_entries: 158
+Fetching from https://hnrss.org/frontpage
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [NSA, NIST, and post-quantum cryptography](https://blog.cr.yp.to/20220805-nsa.html)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Pipedream Cybersecurity Incident](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [FreeHand](https://microsoft.github.io/FreeHand/)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
+Token length: 44
+Summarized using deepseek-v4.1-flash-1017
+Append: [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
+Token length: 55
+Summarized using deepseek-v4.1-flash-1017
+Append: [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench)
+Token length: 56
+Summarized using deepseek-v4.1-flash-1017
+Append: [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)
+Append: [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
+Append: [OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)
+Append: [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
+Append: [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+Append: [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)
+Append: [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security)
+Append: [Open Source Volumetric Capture](https://ritmps.github.io/chumps/)
+Append: [Rare books destroyed in truck crash, upending Oakland man's future](https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/)
+Append: [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com)
+Append: [The spectrum between coding and vibe coding](https://dmitryfrank.com/articles/ai_for_coding_in_2026)
+append_entries: 20
+Finish: 2026-12-05 08:58:34.097313
