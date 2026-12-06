@@ -160,3 +160,15 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [向 PQC 迁移：一行配置，为 macOS 的 SSH 连接启用后量子加密](https://www.appinn.com/macos-ssh-post-quantum-cryptography/)
 append_entries: 5
 Finish: 2026-12-05 09:01:50.527831
+------------------------------------------------------
+Started: 2026-12-06 08:43:08.725365
+Existing_entries: 36
+Fetching from https://www.appinn.com/feed/
+Token length: 1997
+Summarized using deepseek-v4.1-flash-1017
+Append: [抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能](https://www.appinn.com/douyin-cli-47-to-9/)
+Token length: 2228
+Summarized using deepseek-v4.1-flash-1017
+Append: [AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节](https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/)
+append_entries: 2
+Finish: 2026-12-06 08:43:47.781013

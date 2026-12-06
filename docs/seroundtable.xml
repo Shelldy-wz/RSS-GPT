@@ -4,6 +4,7 @@
 <title>Search Engine Roundtable</title>
 <link>https://www.seroundtable.com</link>
 
+
 <item>
 <title>New Google AI Mode Navigational Site Feature</title>
 <link>https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html</link>
@@ -11,7 +12,7 @@
 <content:encoded><![CDATA[
 <div> <｜end▁of▁thinking｜>关键词：Google、AI Mode、导航站点、网站导航卡片、站点链接
 
-<br><br>总结:  
+<br /><br />总结:  
 1. Google在AI Mode中推出新的导航站点功能，展示类似网页搜索首条结果的网站导航卡片并附带站点链接。  
 2. 该卡片外观模仿搜索结果列表，用于帮助用户快速跳转至目标网站。  
 3. 部分情况下仅显示导航站点卡片，不附带AI回答。  
@@ -19,7 +20,6 @@
 5. 整体上，该功能将导航意图与AI摘要结合，但展示形式因查询场景而异。 <div>
 Google Search rolled out a new AI Mode navigational site feature that shows a website navigation card that looks like the first search result listing in web search, with site links. In some cases, this only shows the navigational site card and in other cases, it shows an AI response below the card.
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 10:15:00 -0500</pubDate>
 <pubDate>Fri, 04 Dec 2026 10:15:00 -0500</pubDate>
 </item>
 <item>
@@ -33,7 +33,6 @@ Here is a recap of what happened in the search forums today, through the eyes of
 Google Search Central Live was today in Zurich...
 ]]></content:encoded>
 <pubDate>Fri, 04 Dec 2026 10:00:00 -0500</pubDate>
-<pubDate>Fri, 04 Dec 2026 10:00:00 -0500</pubDate>
 </item>
 <item>
 <title>Google Updates Favorites Button Docs With More Customizations &amp; Info</title>
@@ -41,10 +40,9 @@ Google Search Central Live was today in Zurich...
 <guid>https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html</guid>
 <content:encoded><![CDATA[
 <div> 关键词：Google Favorites、文档更新、自定义、JavaScript代码、功能合并
-<br><br>总结: 1. Google更新新版Favorites文档；2. 新增更多自定义选项；3. 提供更新后的JavaScript代码，旧代码仍可使用；4. 提醒Preferred Sources与Follow已合并为Google Favorites。 <div>
+<br /><br />总结: 1. Google更新新版Favorites文档；2. 新增更多自定义选项；3. 提供更新后的JavaScript代码，旧代码仍可使用；4. 提醒Preferred Sources与Follow已合并为Google Favorites。 <div>
 Google just posted an update to the new Favorites documentation, offering more customization and updated JavaScript code (though you can still use the old code if you want). A reminder: Google combined Preferred Sources and the Follow feature into a single Google Favorites feature.
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 08:17:00 -0500</pubDate>
 <pubDate>Fri, 04 Dec 2026 08:17:00 -0500</pubDate>
 </item>
 <item>
@@ -53,10 +51,9 @@ Google just posted an update to the new Favorites documentation, offering more c
 <guid>https://www.seroundtable.com/video-12-04-2026-42677.html</guid>
 <content:encoded><![CDATA[
 <div> AI搜索；点击数据；Google Search Console；查询分组；展示份额
-<br><br>总结: 1. 本周讲解如何实际从Google Search Console获取AI搜索点击数据。2. 方法包括查询分组和展示份额分析。3. 点击率不一定表现差。4. Google Search Console还新增了跨属性仪表板。 <div>
+<br /><br />总结: 1. 本周讲解如何实际从Google Search Console获取AI搜索点击数据。2. 方法包括查询分组和展示份额分析。3. 点击率不一定表现差。4. Google Search Console还新增了跨属性仪表板。 <div>
 This week we covered how we actually got AI Search click data from Google Search Console, including query grouping and impression share, and the click-through rate isn't necessarily bad.  Google Search Console also added cross-property dashboards...
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 08:01:00 -0500</pubDate>
 <pubDate>Fri, 04 Dec 2026 08:01:00 -0500</pubDate>
 </item>
 <item>
@@ -64,10 +61,9 @@ This week we covered how we actually got AI Search click data from Google Search
 <link>https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html</link>
 <guid>https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html</guid>
 <content:encoded><![CDATA[
-<div> 关键词：Google、AI模式、广告扩展、帮助文档、商业意图<br><br>总结:①2026年10月28日，谷歌将AI模式中的广告扩展至更多国家；②同日更新Google搜索AI体验广告帮助文档；③文档说明，当用户查询表达直接商业意图时，搜索中的精确匹配和词组匹配关键词符合投放条件。 <div>
+<div> 关键词：Google、AI模式、广告扩展、帮助文档、商业意图<br /><br />总结:①2026年10月28日，谷歌将AI模式中的广告扩展至更多国家；②同日更新Google搜索AI体验广告帮助文档；③文档说明，当用户查询表达直接商业意图时，搜索中的精确匹配和词组匹配关键词符合投放条件。 <div>
 When Google expanded ads within AI Mode to more countries on October 28, 2026, Google also updated its help document on ads in AI-powered experiences in Google Search to say "Exact and phrase match keywords on Search are eligible when a user's query expresses direct commercial intent."
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 07:51:00 -0500</pubDate>
 <pubDate>Fri, 04 Dec 2026 07:51:00 -0500</pubDate>
 </item>
 <item>
@@ -80,27 +76,25 @@ When Google expanded ads within AI Mode to more countries on October 28, 2026, G
 Google added a new feature to Google Merchant Center that lets you generate your shipping policy. This seems to use AI to generate your shipping policy by asking you a few questions, and it already understands your website and your products.
 ]]></content:encoded>
 <pubDate>Fri, 04 Dec 2026 07:41:00 -0500</pubDate>
-<pubDate>Fri, 04 Dec 2026 07:41:00 -0500</pubDate>
 </item>
 <item>
 <title>Microsoft To Fix Bing AI Mode Ad Targeting Issues</title>
 <link>https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html</link>
 <guid>https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html</guid>
 <content:encoded><![CDATA[
-<div> <think>
-We need answer in Chinese. Need summarize article provided? User provided snippet only? They ask “请用中文总结这篇文章” but article not pasted beyond snippet about Aishwarya Nagarajan Hayenga PM Director at Microsoft AI confirmed Microsoft Advertising working improve ad targeting Bing AI Mode. Example SEO tips follow-up tools showed construction tools not SEO tools. Need extract 5 keywords same line, then newline, then Chinese summary <200 chars containing all points in order, format with <br><br>总结: and must retain 2 br before 总结:. Need output likely:
+<div> 
+We need answer in Chinese. Need summarize article provided? User provided snippet only? They ask “请用中文总结这篇文章” but article not pasted beyond snippet about Aishwarya Nagarajan Hayenga PM Director at Microsoft AI confirmed Microsoft Advertising working improve ad targeting Bing AI Mode. Example SEO tips follow-up tools showed construction tools not SEO tools. Need extract 5 keywords same line, then newline, then Chinese summary <200 chars containing all points in order, format with <br /><br />总结: and must retain 2 br before 总结:. Need output likely:
 关键词：Bing AI Mode；微软广告；广告定向；SEO工具；错误推荐
-<br><br>总结:微软AI的PM总监Aishwarya Nagarajan Hayenga确认，微软广告正改进Bing AI Mode中的广告定向。作者举例：询问SEO建议后追问推荐工具，结果微软展示了建筑工具而非SEO工具。
+<br /><br />总结:微软AI的PM总监Aishwarya Nagarajan Hayenga确认，微软广告正改进Bing AI Mode中的广告定向。作者举例：询问SEO建议后追问推荐工具，结果微软展示了建筑工具而非SEO工具。
 
-Need ensure within 200 Chinese chars. Keywords maybe separated by "；" or spaces. "同一行内输出" means 5 keywords in one line. Then <br><br>总结: ... Ensure exactly two br. "总结:" line. No extra? Let's craft. Need mention confirmation and example. Let's count under 200. Keywords line not count? Summary maybe 89 chars. Good.
+Need ensure within 200 Chinese chars. Keywords maybe separated by "；" or spaces. "同一行内输出" means 5 keywords in one line. Then <br /><br />总结: ... Ensure exactly two br. "总结:" line. No extra? Let's craft. Need mention confirmation and example. Let's count under 200. Keywords line not count? Summary maybe 89 chars. Good.
 
 Need maybe "文章" is not full, only news snippet. Summarize based on given. Use 5 keywords: Bing AI Mode、微软广告、广告定向、SEO工具、推荐错误. Good.
 
-Final answer only.</think>关键词：Bing AI Mode；微软广告；广告定向；SEO工具；推荐错误
-<br><br>总结:微软AI的PM总监Aishwarya Nagarajan Hayenga确认，微软广告正改进Bing AI Mode中的广告定向。作者举例：先问SEO建议，再追问推荐工具，结果微软展示了建筑工具而非SEO工具。 <div>
+Final answer only.关键词：Bing AI Mode；微软广告；广告定向；SEO工具；推荐错误
+<br /><br />总结:微软AI的PM总监Aishwarya Nagarajan Hayenga确认，微软广告正改进Bing AI Mode中的广告定向。作者举例：先问SEO建议，再追问推荐工具，结果微软展示了建筑工具而非SEO工具。 <div>
 Aishwarya Nagarajan Hayenga, the PM Director at Microsoft AI, confirmed Microsoft Advertising is working to improve the ad targeting it shows in Bing AI Mode.  The other day, I showed an example of me asking AI Mode in Bing about SEO tips, and then I asked a follow-up question to show me some tools that can help me. Microsoft showed me construction tools and not SEO tools.
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 07:31:00 -0500</pubDate>
 <pubDate>Fri, 04 Dec 2026 07:31:00 -0500</pubDate>
 </item>
 <item>
@@ -109,10 +103,9 @@ Aishwarya Nagarajan Hayenga, the PM Director at Microsoft AI, confirmed Microsof
 <guid>https://www.seroundtable.com/bing-local-pack-maps-expanding-42435.html</guid>
 <content:encoded><![CDATA[
 <div> 微软、Bing搜索、本地包地图、动态展开、Bing Maps
-<br><br>总结:1. 微软正在测试Bing搜索中本地包地图的展开箭头功能。2. 通常点击该图标会进入Bing Maps界面。3. 此次测试改为在Bing搜索内直接动态展开地图界面。 <div>
+<br /><br />总结:1. 微软正在测试Bing搜索中本地包地图的展开箭头功能。2. 通常点击该图标会进入Bing Maps界面。3. 此次测试改为在Bing搜索内直接动态展开地图界面。 <div>
 Microsoft is testing expanding the local pack map in Bing search when you click on the expanding arrows. Bing normally takes you into the Bing Maps interface when you click on that icon, but here, Bing is testing dynamically expanding the map interface directly within Bing Search.
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 07:21:00 -0500</pubDate>
 <pubDate>Fri, 04 Dec 2026 07:21:00 -0500</pubDate>
 </item>
 <item>
@@ -122,10 +115,9 @@ Microsoft is testing expanding the local pack map in Bing search when you click 
 <content:encoded><![CDATA[
 <div> Google、AI Mode、点赞反应、Muse、部分查询
 
-<br><br>总结:谷歌正在测试在AI Mode中为用户问题添加点赞反应；用户认为其他AI聊天机器人（如Meta/Facebook的Muse）也有类似功能；该反应并非出现在所有AI Mode查询中，仅在部分查询可见。 <div>
+<br /><br />总结:谷歌正在测试在AI Mode中为用户问题添加点赞反应；用户认为其他AI聊天机器人（如Meta/Facebook的Muse）也有类似功能；该反应并非出现在所有AI Mode查询中，仅在部分查询可见。 <div>
 Google is testing adding a thumbs-up reaction to your questions on queries within AI Mode. I believe other AI chatbots do this, like Muse from Meta/Facebook.  I don't see this from Google on all queries on AI Mode but some are.
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 07:11:00 -0500</pubDate>
 <pubDate>Fri, 04 Dec 2026 07:11:00 -0500</pubDate>
 </item>
 <item>
@@ -133,10 +125,9 @@ Google is testing adding a thumbs-up reaction to your questions on queries withi
 <link>https://www.seroundtable.com/google-search-central-live-2026-42683.html</link>
 <guid>https://www.seroundtable.com/google-search-central-live-2026-42683.html</guid>
 <content:encoded><![CDATA[
-<div> Google Search Central Live 2026、SEO、营销人员、活动分享、12月4日<br><br>总结:<br>1. 作者未能亲临Google Search Central Live 2026现场。<br>2. 该活动为一天制，于今天12月4日正在举行。<br>3. 现场许多SEO和营销人员正在分享活动内容。<br>4. 作者已收集部分相关帖子，并表示会继续补充。 <div>
+<div> Google Search Central Live 2026、SEO、营销人员、活动分享、12月4日<br /><br />总结:<br />1. 作者未能亲临Google Search Central Live 2026现场。<br />2. 该活动为一天制，于今天12月4日正在举行。<br />3. 现场许多SEO和营销人员正在分享活动内容。<br />4. 作者已收集部分相关帖子，并表示会继续补充。 <div>
 I was not able to make the Google Search Central Live 2026 event in person but there are plenty of SEOs and marketers there who are sharing content from the event. The event is currently underway, it is one day event, today, December 4th, and here are some of the posts I found from the event. I will continue to add posts that I find to this story.
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 06:12:00 -0500</pubDate>
 <pubDate>Fri, 04 Dec 2026 06:12:00 -0500</pubDate>
 </item>
 <item>
@@ -144,10 +135,8 @@ I was not able to make the Google Search Central Live 2026 event in person but t
 <link>https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html</link>
 <guid>https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html</guid>
 <content:encoded><![CDATA[
-
 Google updated the aggregator feature and supplier feature help documentation to state that these features can also in the AI Mode and AI Overviews results within Google Search. This follows Google's update to the ecosystem carousel documentation earlier today, which added AI Mode support.
 ]]></content:encoded>
-<pubDate>Thu, 03 Dec 2026 21:13:00 -0500</pubDate>
 <pubDate>Thu, 03 Dec 2026 21:13:00 -0500</pubDate>
 </item>
 <item>
@@ -155,13 +144,10 @@ Google updated the aggregator feature and supplier feature help documentation to
 <link>https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html</link>
 <guid>https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html</guid>
 <content:encoded><![CDATA[
-
 Google AI Mode in Google Search now offers the latest Gemini model, Gemini 4 Neon, for Google AI Pro & Ultra subscribers. Google announced Gemini 4 Neon a couple of weeks ago and it is now finally in Google AI Mode.
 ]]></content:encoded>
 <pubDate>Thu, 03 Dec 2026 21:02:00 -0500</pubDate>
-<pubDate>Thu, 03 Dec 2026 21:02:00 -0500</pubDate>
 </item>
-
 <item>
 <title>Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel</title>
 <link>https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html</link>

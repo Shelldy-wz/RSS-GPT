@@ -5,15 +5,35 @@
 <link>https://www.searchenginejournal.com/</link>
 
 <item>
+<title>Google Reveals AI Click Data &amp; How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern</title>
+<link>https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/</link>
+<guid>https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/</guid>
+<content:encoded><![CDATA[
+<div> # 关键词
+Search Console, AI clicks, AI search picks pages, 410 note, Discover roadmap
+
+<br><br>总结:
+1. Search Console 新增了对 AI 点击来源的展示，可以观察来自 AI 搜索的流量表现。
+2. 官方文档说明 AI 搜索如何挑选页面，帮助理解 AI 摘要与引用时页面被选中的机制。
+3. 一条关于返回 410 状态的注意事项，涉及站点内容下线和爬虫处理策略。
+4. Favorites（收藏）功能在本周受到关注，可能影响内容分发与用户回访。
+5. 本周还公布了 Discover 的产品路线图，涉及未来推荐流量的方向与优化重点。 <div>
+<p>Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week.</p>
+<p>The post <a href="https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/">Google Reveals AI Click Data &#038; How It Picks Sources – SEO Pulse</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
+<pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
+</item>
+
+<item>
 <title>Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc</title>
 <link>https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/</link>
 <guid>https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/</guid>
 <content:encoded><![CDATA[
-<div> <cl> <div>
+<div>  <div>
 <p>Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage.</p>
 <p>The post <a href="https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/">Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 20:00:06 +0000</pubDate>
 <pubDate>Fri, 04 Dec 2026 20:00:06 +0000</pubDate>
 </item>
 <item>
@@ -21,11 +41,10 @@
 <link>https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/</link>
 <guid>https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/</guid>
 <content:encoded><![CDATA[
-<div> AI Overviews；AI Mode；Search Console；点击数据；Marie Haynes<br><br>总结: 1. Haynes用Search Console的AI Overviews与AI Mode筛选，分析自己网站获点击页面。2. AI点击占比小，集中在信息、教程、对比、定义类内容。3. AI Overviews多来自排名靠前、结构清晰、含列表/步骤/原创数据的页面；AI Mode多来自长尾对话查询和比较推荐页。4. 两类页面不完全重合，不应只看总自然流量。5. 建议拆分搜索类型，增强答案清晰度与可引用性，持续监测。 <div>
+<div> AI Overviews；AI Mode；Search Console；点击数据；Marie Haynes<br /><br />总结: 1. Haynes用Search Console的AI Overviews与AI Mode筛选，分析自己网站获点击页面。2. AI点击占比小，集中在信息、教程、对比、定义类内容。3. AI Overviews多来自排名靠前、结构清晰、含列表/步骤/原创数据的页面；AI Mode多来自长尾对话查询和比较推荐页。4. 两类页面不完全重合，不应只看总自然流量。5. 建议拆分搜索类型，增强答案清晰度与可引用性，持续监测。 <div>
 <p>Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out.</p>
 <p>The post <a href="https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/">Google&#8217;s Generative AI Click Reports In GSC: What You Can Do With This Information</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
 <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
@@ -33,11 +52,10 @@
 <link>https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/</link>
 <guid>https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/</guid>
 <content:encoded><![CDATA[
-<div> 关键词：AI Mode；JSON-LD；Search Central Live；索引实体；结构化数据<br><br>总结: Google在Search Central Live的幻灯片指出，AI Mode在查询时不会直接读取原始JSON-LD；结构化标记会先进入索引实体，再由索引实体供AI Mode使用。文章首发站点未显示。 <div>
+<div> 关键词：AI Mode；JSON-LD；Search Central Live；索引实体；结构化数据<br /><br />总结: Google在Search Central Live的幻灯片指出，AI Mode在查询时不会直接读取原始JSON-LD；结构化标记会先进入索引实体，再由索引实体供AI Mode使用。文章首发站点未显示。 <div>
 <p>A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first.</p>
 <p>The post <a href="https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/">Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 17:08:08 +0000</pubDate>
 <pubDate>Fri, 04 Dec 2026 17:08:08 +0000</pubDate>
 </item>
 <item>
@@ -45,23 +63,22 @@
 <link>https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/</link>
 <guid>https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/</guid>
 <content:encoded><![CDATA[
-<div> <think>The user gave me a text snippet about Google's slides showing Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content. They want me to summarize in Chinese with 5 keywords on one line, then a summary under 200 Chinese characters with ordered bullet points, formatted with '<br><br>总结:' before the summary. Need to produce keywords, then two <br>, then "总结:" and bullet points. Need keep within 200 chars. Content is sparse: Google slides indicate Discover uses Search signals to target AI slop; eligibility check filters policy violations and low-quality content. Keywords: Google Discover, Search signals, AI slop, eligibility check, low-quality content. Summary in Chinese, ordered points: 1) Google slides reveal Discover leverages Search signals to combat AI slop. 2) An eligibility check screens out policy violations and low-quality content. Need output format exactly. Keywords same line. Then <br><br>总结: then summary. Use Chinese. Keep concise. Ensure "总结:" immediately after two <br>. Maybe include numbered points. Character count under 200 Chinese chars. Let's craft.
+<div> The user gave me a text snippet about Google's slides showing Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content. They want me to summarize in Chinese with 5 keywords on one line, then a summary under 200 Chinese characters with ordered bullet points, formatted with '<br /><br />总结:' before the summary. Need to produce keywords, then two <br />, then "总结:" and bullet points. Need keep within 200 chars. Content is sparse: Google slides indicate Discover uses Search signals to target AI slop; eligibility check filters policy violations and low-quality content. Keywords: Google Discover, Search signals, AI slop, eligibility check, low-quality content. Summary in Chinese, ordered points: 1) Google slides reveal Discover leverages Search signals to combat AI slop. 2) An eligibility check screens out policy violations and low-quality content. Need output format exactly. Keywords same line. Then <br /><br />总结: then summary. Use Chinese. Keep concise. Ensure "总结:" immediately after two <br />. Maybe include numbered points. Character count under 200 Chinese chars. Let's craft.
 
 Keywords line: Google Discover、Search信号、AI垃圾内容、资格审核、低质量内容
 
-Then <br><br>总结: 1. Google幻灯片显示，Discover借助Search信号来应对AI垃圾内容。2. 同时设有资格审核机制，过滤违反政策及低质量的内容。
+Then <br /><br />总结: 1. Google幻灯片显示，Discover借助Search信号来应对AI垃圾内容。2. 同时设有资格审核机制，过滤违反政策及低质量的内容。
 
 Count Chinese chars ~60. Good. But requirement "按顺序分要点输出" means ordered bullet points. Use "1." "2." Fine. Need "在同一行内输出" for keywords. Good.
 
-Check formatting: "总结:" must have two <br> before it. The output should be keywords then <br><br>总结: ... Ensure exactly 2 <br>. No extra spaces. Fine.
+Check formatting: "总结:" must have two <br /> before it. The output should be keywords then <br /><br />总结: ... Ensure exactly 2 <br />. No extra spaces. Fine.
 
 Need possibly mention "The post appeared first on ." irrelevant. Don't include.
 
-Final.</think>Google Discover、Search信号、AI垃圾内容、资格审核、低质量内容<br><br>总结:1. Google幻灯片显示，Discover借助Search信号来应对AI垃圾内容。2. 同时设有资格审核机制，过滤违反政策及低质量的内容。 <div>
+Final.Google Discover、Search信号、AI垃圾内容、资格审核、低质量内容<br /><br />总结:1. Google幻灯片显示，Discover借助Search信号来应对AI垃圾内容。2. 同时设有资格审核机制，过滤违反政策及低质量的内容。 <div>
 <p>Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content.</p>
 <p>The post <a href="https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/">Google Brings Search&#8217;s AI Slop Signals To Discover</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 15:20:38 +0000</pubDate>
 <pubDate>Fri, 04 Dec 2026 15:20:38 +0000</pubDate>
 </item>
 <item>
@@ -69,11 +86,10 @@ Final.</think>Google Discover、Search信号、AI垃圾内容、资格审核、�
 <link>https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/</link>
 <guid>https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/</guid>
 <content:encoded><![CDATA[
-<div> PPC团队、审核阶段、销售转化、Samsung Ads调查、假日购物者<br><br>总结:1. PPC团队可在购物审核环节赢得销售。2. Samsung Ads调查了1000名假日购物者。3. 调查显示多数购物者希望在最终决定中拥有发言权。 <div>
+<div> PPC团队、审核阶段、销售转化、Samsung Ads调查、假日购物者<br /><br />总结:1. PPC团队可在购物审核环节赢得销售。2. Samsung Ads调查了1000名假日购物者。3. 调查显示多数购物者希望在最终决定中拥有发言权。 <div>
 <p>PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say.</p>
 <p>The post <a href="https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/">Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 15:00:45 +0000</pubDate>
 <pubDate>Fri, 04 Dec 2026 15:00:45 +0000</pubDate>
 </item>
 <item>
@@ -81,19 +97,18 @@ Final.</think>Google Discover、Search信号、AI垃圾内容、资格审核、�
 <link>https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/</link>
 <guid>https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/</guid>
 <content:encoded><![CDATA[
-<div> <think>We need answer Chinese. Need summarize given snippet. But snippet only two sentences, missing actual post title/author? Text: "Adding "Black Friday" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software.
-The post  appeared first on ." Need summarize article but only info. Need 5 keywords same line, then newline, Chinese summary <=200 chars with all points ordered, format '<br><br>总结:' must retain 2 <br> before 总结:. Need output keywords same line. Maybe keywords: Black Friday, AI回答, 商店命名, 品牌变化, 软件. Need summary include: LLMtel tests found adding Black Friday to shopping questions caused AI answers to name stores more often; brand changes most consistent in software. Also post appears first on blank? Not meaningful. Need mention? "文章于某网站首发，来源缺失" maybe not a key point. But "包含所有要点" includes that? Could include source info missing. 200 chars. Need exact format. First line 5 keywords. Then <br><br>总结:... No extra. Need ensure two <br>. Let's craft concise.
+<div> We need answer Chinese. Need summarize given snippet. But snippet only two sentences, missing actual post title/author? Text: "Adding "Black Friday" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software.
+The post  appeared first on ." Need summarize article but only info. Need 5 keywords same line, then newline, Chinese summary <=200 chars with all points ordered, format '<br /><br />总结:' must retain 2 <br /> before 总结:. Need output keywords same line. Maybe keywords: Black Friday, AI回答, 商店命名, 品牌变化, 软件. Need summary include: LLMtel tests found adding Black Friday to shopping questions caused AI answers to name stores more often; brand changes most consistent in software. Also post appears first on blank? Not meaningful. Need mention? "文章于某网站首发，来源缺失" maybe not a key point. But "包含所有要点" includes that? Could include source info missing. 200 chars. Need exact format. First line 5 keywords. Then <br /><br />总结:... No extra. Need ensure two <br />. Let's craft concise.
 
 Keywords: Black Friday、购物提问、AI回答、商店提及、软件品牌变化
 
-Summary: LLMtel测试发现，在购物问题中加入“Black Friday”后，AI回答更常提及商店名称；品牌相关变化在软件领域最为一致。文章首发站点信息缺失。 (~68 chars). Good. Ensure output starts keywords then <br><br>总结:. No extra line? The instruction says "先提取出5个关键词，在同一行内输出，然后换行，用中文...并按照格式输出'<br><br>总结:'" So need after keywords newline then <br><br>总结:? "换行" then format. If we output keywords\n<br><br>总结:... This has actual newline plus two br. But they said must retain 2 <br> and before 总结. Fine. Could do keywords<br><br>总结:... no actual newline? They specifically "然后换行" and format includes br. Better output keywords line, newline, then <br><br>总结:. That gives line break plus two br. Accept.
+Summary: LLMtel测试发现，在购物问题中加入“Black Friday”后，AI回答更常提及商店名称；品牌相关变化在软件领域最为一致。文章首发站点信息缺失。 (~68 chars). Good. Ensure output starts keywords then <br /><br />总结:. No extra line? The instruction says "先提取出5个关键词，在同一行内输出，然后换行，用中文...并按照格式输出'<br /><br />总结:'" So need after keywords newline then <br /><br />总结:? "换行" then format. If we output keywords\n<br /><br />总结:... This has actual newline plus two br. But they said must retain 2 <br /> and before 总结. Fine. Could do keywords<br /><br />总结:... no actual newline? They specifically "然后换行" and format includes br. Better output keywords line, newline, then <br /><br />总结:. That gives line break plus two br. Accept.
 
-Need maybe no Markdown. Final only.</think>Black Friday、购物提问、AI回答、商店提及、软件品牌变化
-<br><br>总结:LLMtel测试发现，在购物问题中加入“Black Friday”后，AI回答更常提及商店名称；品牌相关变化在软件领域最为一致。文章首发站点信息缺失。 <div>
+Need maybe no Markdown. Final only.Black Friday、购物提问、AI回答、商店提及、软件品牌变化
+<br /><br />总结:LLMtel测试发现，在购物问题中加入“Black Friday”后，AI回答更常提及商店名称；品牌相关变化在软件领域最为一致。文章首发站点信息缺失。 <div>
 <p>Adding "Black Friday" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software.</p>
 <p>The post <a href="https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/">Adding &#8216;Black Friday&#8217; To Prompts Lifted Store Mentions From 9% To 64%</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
 <pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
 </item>
 <item>
@@ -103,11 +118,10 @@ Need maybe no Markdown. Final only.</think>Black Friday、购物提问、AI回�
 <content:encoded><![CDATA[
 <div> 关键词：URL参数；英国点击；AI Overviews；AI Mode；referrer检查
 
-<br><br>总结: 1.URL参数可标记来自AI Overviews和AI Mode的英国点击；2.分享链接也会携带该参数，造成误判；3.因此分析分段不能只依赖参数；4.还需检查referrer以甄别真实来源；5.原文首发来源信息为空。 <div>
+<br /><br />总结: 1.URL参数可标记来自AI Overviews和AI Mode的英国点击；2.分享链接也会携带该参数，造成误判；3.因此分析分段不能只依赖参数；4.还需检查referrer以甄别真实来源；5.原文首发来源信息为空。 <div>
 <p>A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check.</p>
 <p>The post <a href="https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/">Google&#8217;s UK AI Click Tag Travels With Shared Links</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Fri, 04 Dec 2026 02:57:41 +0000</pubDate>
 <pubDate>Fri, 04 Dec 2026 02:57:41 +0000</pubDate>
 </item>
 <item>
@@ -115,14 +129,12 @@ Need maybe no Markdown. Final only.</think>Black Friday、购物提问、AI回�
 <link>https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/</link>
 <guid>https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/</guid>
 <content:encoded><![CDATA[
-<div> 关键词：核心更新；博客文章；排名下降；产品页；分类页<br><br>总结:1.某机构客户站点在核心更新前两周，博客文章排名下降；2.产品页和分类页点击量上升。 <div>
+<div> 关键词：核心更新；博客文章；排名下降；产品页；分类页<br /><br />总结:1.某机构客户站点在核心更新前两周，博客文章排名下降；2.产品页和分类页点击量上升。 <div>
 <p>Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks.</p>
 <p>The post <a href="https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/">Google&#8217;s Core Update: Blog Rankings Slipped At One Agency&#8217;s Clients</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
 <pubDate>Fri, 04 Dec 2026 02:24:36 +0000</pubDate>
-<pubDate>Fri, 04 Dec 2026 02:24:36 +0000</pubDate>
 </item>
-
 <item>
 <title>Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic</title>
 <link>https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/</link>

@@ -410,3 +410,49 @@ Append: [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com)
 Append: [The spectrum between coding and vibe coding](https://dmitryfrank.com/articles/ai_for_coding_in_2026)
 append_entries: 20
 Finish: 2026-12-05 08:58:34.097313
+------------------------------------------------------
+Started: 2026-12-06 08:40:04.564482
+Existing_entries: 178
+Fetching from https://hnrss.org/frontpage
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Minisign 2 Is Here](https://00f.net/2026/12/04/minisign2/)
+Token length: 52
+Summarized using deepseek-v4.1-flash-1017
+Append: [WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto](https://polyproto.org/blog/2026/12/04/pqc-situation/)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Pioneer Head Unit Animations](https://github.com/youxufkhan/carozerra)
+Token length: 55
+Summarized using deepseek-v4.1-flash-1017
+Append: [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Time to Replace the Managers with AI?](https://openexecutive.ai)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Practical Quantum Safe Bitcoin](https://github.com/EspressoSystems/PQSB)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
+Token length: 55
+Summarized using deepseek-v4.1-flash-1017
+Append: [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)
+Append: [Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)
+Append: [Linux 7.3 on a stock 4 MB Macintosh Plus](https://github.com/ActionRetro/nugget-linux)
+Append: [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+Append: [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/)
+Append: [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone)
+Append: [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no)
+Append: [Science fiction for people who hate science fiction](https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/)
+Append: [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)
+Append: [The need for at least a third mobile OS option](https://blog.ovalerio.net/archives/3359)
+Append: [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
+append_entries: 20
+Finish: 2026-12-06 08:43:08.533616

@@ -5,12 +5,694 @@
 <link>https://www.appinn.com</link>
 
 <item>
+<title>抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能</title>
+<link>https://www.appinn.com/douyin-cli-47-to-9/</link>
+<guid>https://www.appinn.com/douyin-cli-47-to-9/</guid>
+<content:encoded><![CDATA[
+<div> BR标签。</think>关键词：抖音CLI、47条命令、9条命令、功能删减、AI Agent<br><br>总结:<br>1. 12月3日抖音开放平台推出官方CLI，让AI Agent能操作抖音账号，早期版本有47条命令。<br>2. 第二天1.0.12版本只剩9条公开命令，净少38条，搜索、上传投稿、评论和AI分身入口都没了。<br>3. 作者从官方CDN找到1.0.0到1.0.12共13个Mac安装包，核对SHA-256后在隔离环境逐版安装测试，全程未扫码登录。<br>4. 保留的9条命令包括查看自己作品、收藏、作品文本、扫码登录、登录状态、退出登录、检查更新和帮助。<br>5. 被删命令涵盖搜索、作品与投稿、评论、账号与历史记录、AI分身及自建Agent分身等大量功能。<br>6. 现在实际只能扫码登录后获取自己的作品，功能十分有限。 <div>
+<p class="wp-block-paragraph">12 月 3 日，抖音开放平台宣布推出官方 CLI，让 AI Agent 能过操作你的抖音账号。</p>
+
+
+
+<p class="wp-block-paragraph">早期版本一口气列出了 <strong>47 条命令</strong>，包括搜索全站视频和用户、上传和发布作品、读取和回复评论、查看观看历史和点赞记录，还能管理 AI 分身。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>第二天，更新后的</strong> <code><strong>1.0.12</strong></code> <strong>只剩 9 条公开命令，净少了 38 条。</strong> 搜索、上传投稿、评论和 AI 分身的入口都没了。</p>
+
+
+
+<p class="wp-block-paragraph">现在只剩下<strong>查看自己发布的作品、查看自己的收藏，以及获取作品文本</strong>。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能 1" class="wp-image-61368" src="https://www.appinn.com/wp-content/uploads/2026/12/ChatGPT-E59BBEE5838F-2026E5B9B412E69C886E697A5-15_59_58.jpg" title="抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能 1" /></figure>
+
+
+
+<h2 class="wp-block-heading">装了 13 个版本，数了一遍</h2>
+
+
+
+<p class="wp-block-paragraph">前两天听说了这个 CLI，放到待办列表中还没体验，就听说看砍了不少功能。</p>
+
+
+
+<p class="wp-block-paragraph">于是，青小蛙让 AI 帮我测试一下，从官方 CDN 找到了 <code>1.0.0</code> 到 <code>1.0.12</code> 的 13 个 Mac 安装包，核对 SHA-256 后，在隔离环境里逐版安装，把每条命令的帮助都跑了一遍。全程没有扫码登录。</p>
+
+
+
+<h2 class="wp-block-heading">保留的 9 条命令</h2>
+
+
+
+<ol class="wp-block-list" start="1">
+<li>查看自己发布的作品（<code>video list</code>）</li>
+
+
+
+<li>查看自己收藏的作品（<code>user favorites</code>）</li>
+
+
+
+<li>获取自己发布的作品文本（<code>video text</code>）</li>
+
+
+
+<li>解析自己发布的作品文本（<code>video parse</code>，与上一条调用同一个接口）</li>
+
+
+
+<li>扫码登录（<code>auth login</code>）</li>
+
+
+
+<li>查看登录状态（<code>auth status</code>）</li>
+
+
+
+<li>退出登录（<code>auth logout</code>）</li>
+
+
+
+<li>检查更新或升级 CLI（<code>self update</code>）</li>
+
+
+
+<li>查看命令帮助（<code>help</code>）</li>
+</ol>
+
+
+
+<h2 class="wp-block-heading">被删除的命令</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>搜索</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li><s>综合搜索</s>（<code>search all</code>）</li>
+
+
+
+<li><s>搜索视频</s>（<code>search video</code>）</li>
+
+
+
+<li><s>搜索图文</s>（<code>search image-text</code>）</li>
+
+
+
+<li><s>搜索用户</s>（<code>search users</code>）</li>
+
+
+
+<li><s>以图搜内容</s>（<code>search vision</code>）</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>作品与投稿</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li><s>查看单条作品详情</s>（<code>video get</code>）</li>
+
+
+
+<li><s>上传视频</s>（<code>video upload</code>）</li>
+
+
+
+<li><s>上传视频封面</s>（<code>video upload-image</code>）</li>
+
+
+
+<li><s>发布作品</s>（<code>video publish</code>）</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>评论</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li><s>读取评论列表</s>（<code>comment list</code>）</li>
+
+
+
+<li><s>读取评论下的回复</s>（<code>comment reply-list</code>）</li>
+
+
+
+<li><s>发表评论</s>（<code>comment create</code>）</li>
+
+
+
+<li><s>回复评论</s>（<code>comment reply</code>）</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>账号与历史记录</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li><s>查看个人资料</s>（<code>user profile</code>）</li>
+
+
+
+<li><s>查看粉丝数</s>（<code>user follower-count</code>）</li>
+
+
+
+<li><s>查看关注列表</s>（<code>user following</code>）</li>
+
+
+
+<li><s>查看互关列表</s>（<code>user mutuals</code>）</li>
+
+
+
+<li><s>查看点赞过的作品</s>（<code>user likes</code>）</li>
+
+
+
+<li><s>查看视频观看历史</s>（<code>history video</code>）</li>
+
+
+
+<li><s>查看直播观看历史</s>（<code>history live</code>）</li>
+
+
+
+<li><s>查看评论历史</s>（<code>history comment</code>）</li>
+
+
+
+<li><s>查看搜索历史</s>（<code>history search</code>）</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>AI 分身</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li><s>确认创建分身的协议</s>（<code>avatar agreement confirm</code>）</li>
+
+
+
+<li><s>创建 AI 分身</s>（<code>avatar create</code>）</li>
+
+
+
+<li><s>查看分身已开通的功能</s>（<code>avatar biz list</code>）</li>
+
+
+
+<li><s>开通分身功能</s>（<code>avatar biz activate</code>）</li>
+
+
+
+<li><s>关闭分身功能</s>（<code>avatar biz close</code>）</li>
+
+
+
+<li><s>切换分身场景的运行环境</s>（<code>avatar biz runtime update</code>）</li>
+
+
+
+<li><s>查看分身人设</s>（<code>avatar profile get</code>）</li>
+
+
+
+<li><s>修改分身人设</s>（<code>avatar profile update</code>）</li>
+
+
+
+<li><s>获取录音和默认试听文案</s>（<code>avatar voice config</code>）</li>
+
+
+
+<li><s>上传录音并创建分身音色</s>（<code>avatar voice create</code>）</li>
+
+
+
+<li><s>查询已保存的音色及生成状态</s>（<code>avatar voice query</code>）</li>
+
+
+
+<li><s>用已保存的音色生成试听音频</s>（<code>avatar voice preview</code>）</li>
+
+
+
+<li><s>让分身发表评论</s>（<code>avatar comment create</code>）</li>
+
+
+
+<li><s>让分身发送消息</s>（<code>avatar message send</code>）</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph"><strong>自建 Agent 分身</strong></p>
+
+
+
+<ul class="wp-block-list">
+<li><s>查询自建分身、模板或已发布代码包</s>（<code>high-code-avatar get</code>）</li>
+
+
+
+<li><s>上传代码包</s>（<code>high-code-avatar code upload</code>）</li>
+
+
+
+<li><s>发起发布</s>（<code>high-code-avatar publish start</code>）</li>
+
+
+
+<li><s>查询发布进度</s>（<code>high-code-avatar publish status</code>）</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">现在还能拿它做什么？</h2>
+
+
+
+<p class="wp-block-paragraph">现在能用的，实际上就是扫码登录后获取自己的作品。</p>
+
+
+
+<p class="wp-block-paragraph">就，没有了，了。！</p>
+
+
+
+<h2 class="wp-block-heading">怎么装？</h2>
+
+
+
+<p class="wp-block-paragraph">直接把这个链接给你的 Agent 即可：</p>
+
+
+<div class="wp-block-syntaxhighlighter-code "><pre class="brush: plain; notranslate">
+https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md
+</pre></div>
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/douyin-cli-47-to-9/</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/squoosh-cli/" rel="bookmark" title="Permanent Link: Squoosh-CLI &#8211; 批量图片压缩、批量图片格式转换、批量图片剪裁">Squoosh-CLI &#8211; 批量图片压缩、批量图片格式转换、批量图片剪裁</a></li><li><a href="https://www.appinn.com/kaf-cli/" rel="bookmark" title="Permanent Link: kaf-cli &#8211; 将 txt 小说转换为电子书（EPub、Mobi、azw3），带封面、目录[Win/macOS/Linux/Android]">kaf-cli &#8211; 将 txt 小说转换为电子书（EPub、Mobi、azw3），带封面、目录[Win/macOS/Linux/Android]</a></li><li><a href="https://www.appinn.com/gphotos-uploader-cli/" rel="bookmark" title="Permanent Link: 简易教程：用命令行从 macOS、Linux 上传照片至 Google 相册">简易教程：用命令行从 macOS、Linux 上传照片至 Google 相册</a></li><li><a href="https://www.appinn.com/douyin-caiji-windows/" rel="bookmark" title="Permanent Link: 抖音采集工具 &#8211; 在电脑里刷抖音[Windows]">抖音采集工具 &#8211; 在电脑里刷抖音[Windows]</a></li><li><a href="https://www.appinn.com/10-open-source-tools-update/" rel="bookmark" title="Permanent Link: 9 款开源工具更新[2602]">9 款开源工具更新[2602]</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/douyin-cli-47-to-9/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/douyin-cli-47-to-9/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Sun, 06 Dec 2026 08:01:07 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 08:01:07 +0000</pubDate>
+</item>
+<item>
+<title>AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节</title>
+<link>https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/</link>
+<guid>https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/</guid>
+<content:encoded><![CDATA[
+<div> /analysis<analysis>
+我们需要回答中文总结。需要先提取5个关键词，同一行输出，然后换行，用中文200字内总结包含所有要点，按顺序分要点输出，格式必须：关键词一行，然后 "<br><br>总结:"，然后要点。必须保留两个 <br> 在总结前。需要控制200字内。要总结文章内容：OpenAI/Anthropic联合声明测试未发布AI模型发现密码学弱点，底层数学一直存在；报告美国政府，促互联网升级加密；未公开具体算法/方法/时间，有传ECC P-256；影响银行支付通信软件汽车医疗加密货币；迁移截止提前2027上半年；普通用户无需多做什么，由企业升级；新后量子标准不受影响；比特币暴跌，转移未公开公钥新地址；AI开始产生新知识。关键词5个：AI、密码学弱点、加密升级、比特币、2027迁移。总结精简按要点顺序。注意200字内（中文字数）。要包含所有要点。可能用分号分要点。不要额外内容。必须"<br><br>总结:"保留两个br。关键词同一行。输出：
+AI、密码学弱点、加密升级、比特币、2027迁移
+<br><br>总结:
+1. OpenAI与Anthropic称测试未发布模型时发现底层密码学弱点，已报告美政府。
+2. 具体算法、方法和时间未公开，传涉及ECC P-256；新后量子标准不受影响。
+3. 银行、支付、通信、软件、汽车、医疗、加密货币等或受影响，迁移截止提前至2027上半年。
+4. 普通用户无需多操作，由银行和科技公司升级；比特币暴跌，交易所转向未公开公钥的新地址。
+需要数一下字数。关键词不计？总结部分要求200字内。上面大约140字？算：1条约43，2约34，3约50，4约45，总172。可以。但"包含所有要点，按顺序分要点输出" 已分4点。好。注意原文有"什么时候被影响"未知。可加"影响程度未知"在第2或3。字数需控制。可以更紧凑。最终只输出要求格式。要保留两个br。关键词同一行用顿号。完成。</think>AI、密码学弱点、加密升级、比特币、2027迁移
+<br><br>总结:
+1. OpenAI与Anthropic称测试未发布模型时发现底层数学密码学弱点，已报告美国政府。
+2. 具体算法、方法和时间未公开，传涉及ECC P-256；新后量子标准不受影响。
+3. 银行、支付、通信、软件、汽车、医疗、加密货币等或受影响，迁移截止提前至2027上半年。
+4. 普通用户无需多操作，由银行和科技公司升级；比特币暴跌，交易所转向未公开公钥的新地址。 <div>
+<figure class="wp-block-image size-full"><img alt="AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节 2" class="wp-image-61364" src="https://www.appinn.com/wp-content/uploads/2026/12/AIE7A0B4E8A7A3E58AA0E5AF86E99481E4B98BE8B09C.jpg" title="AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节 2" /></figure>
+
+
+
+<p class="wp-block-paragraph">12 月 5 日，OpenAI、Anthropic 再次罕见地发布了一份联合声明：</p>
+
+
+
+<p class="wp-block-paragraph">这两家 AI 公司正式承认：在测试尚未发布的 AI 模型时，分别发现了保护互联网安全的密码学弱点。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>这些弱点存在于底层数学中，而且一直存在，只是以前没有被发现。</strong></p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节 3" class="wp-image-61360" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-06-at-11.20.06-AM402x.avif" title="AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节 3" /></figure>
+
+
+
+<p class="wp-block-paragraph">我们每天使用的网上银行、手机支付、加密聊天、HTTPS 网页、汽车与物联网、云计算、比特币等，都离不开密码学。</p>
+
+
+
+<p class="wp-block-paragraph">这也是为什么几天前，美国政府以及八大科技巨头突然集体发声，催促整个互联网升级加密算法。</p>
+
+
+
+<p class="wp-block-paragraph">前情回顾：<a href="https://www.appinn.com/ai-post-quantum-cryptography/">AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明</a></p>
+
+
+
+<h2 class="wp-block-heading">AI 到底破解了什么？</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>打个比方，假设</strong><strong>加密</strong>互联网的是一把锁（算法），开锁需要 <strong>1000 亿亿年</strong>。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节 4" class="wp-image-61361" src="https://www.appinn.com/wp-content/uploads/2026/12/AIE58F91E78EB0E58AA0E5AF86E696B0E992A5E58C99E79A84E6BD9CE59CA8E5BDB1E5938D.avif" title="AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节 4" /></figure>
+
+
+
+<p class="wp-block-paragraph">如果没有钥匙，按照目前已知的方法（开锁小能手），即使使用超级计算机（开锁老工匠），也需要极其漫长的时间才能打开（<strong>1000 亿亿年</strong>）。</p>
+
+
+
+<p class="wp-block-paragraph">所以，我们一直认为这把锁足够安全，并且放心地使用了几十年。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>但现在，AI 发现了一种此前人类没有想到的开锁方法，可以大幅缩短这个时间。</strong></p>
+
+
+
+<p class="wp-block-paragraph">而互联网中有大量的系统使用了这把锁。</p>
+
+
+
+<p class="wp-block-paragraph">与普通软件不同，普通软件出现漏洞，开发者修复一下代码就好了，如果密码本身出现问题，所有依赖相关原理的系统，都需要升级。</p>
+
+
+
+<h2 class="wp-block-heading">两家公司分别发现了问题</h2>
+
+
+
+<p class="wp-block-paragraph">OpenAI 和 Anthropic 在联合声明中透露了几个重要信息：</p>
+
+
+
+<ul class="wp-block-list">
+<li>两家公司分别在测试尚未发布的 AI 模型时发现了密码学弱点。</li>
+
+
+
+<li>这些发现已经报告给美国政府。</li>
+
+
+
+<li>这正是美国政府 12 月 2 日<a href="https://www.appinn.com/ai-post-quantum-cryptography/">发布安全警告</a>的原因。</li>
+
+
+
+<li>这些发现与此前 Anthropic 公开发表的密码学论文无关。</li>
+
+
+
+<li>新一代后量子密码学标准不受此次发现影响。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">之前大家都在猜测的，那件一直没说清楚的事情，这次终于得到了当事人的正式确认。</p>
+
+
+
+<h2 class="wp-block-heading">究竟破解了什么？还是没说</h2>
+
+
+
+<p class="wp-block-paragraph">两家公司决定限制相关研究成果的访问权限，不公开研究方法，也不公开具体的发现时间。</p>
+
+
+
+<p class="wp-block-paragraph">甚至连究竟是哪一种加密算法出现了问题，都没有公布。</p>
+
+
+
+<p class="wp-block-paragraph">但是有<a href="https://www.appinn.com/ai-post-quantum-cryptography/">密码学家点名</a> ECC P-256 已被破解，<strong>Google Chrome</strong> 已经<a href="https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates/">宣布淘汰</a>部分使用 ECDSA P-256 密钥的证书。</p>
+
+
+
+<h2 class="wp-block-heading">目前最重要的 2 个问题</h2>
+
+
+
+<p class="wp-block-paragraph">青小蛙认为，目前最重要的 2 个问题：</p>
+
+
+
+<ol class="wp-block-list">
+<li>什么时候会被影响？</li>
+
+
+
+<li>哪些行业受影响，我会受到影响么？</li>
+</ol>
+
+
+
+<h3 class="wp-block-heading">1. 什么时候会被影响？</h3>
+
+
+
+<p class="wp-block-paragraph">第一个问题，这取决于 AI 究竟将破解加密算法的时间缩短了多少，如果从 1000 亿亿年减少到 100 万年，问题不大，但如果是 100 年，就比较麻烦了。</p>
+
+
+
+<p class="wp-block-paragraph">麻烦的不是100年 这个数值，而是 AI 的进化，万一哪天缩短到几分钟呢。</p>
+
+
+
+<p class="wp-block-paragraph">但是，OpenAI 和 Anthropic 都没有公布这个最关键的信息。</p>
+
+
+
+<p class="wp-block-paragraph">不过，大家都不约而同的将迁移的截止时间提前至 2027 年上半年。</p>
+
+
+
+<h3 class="wp-block-heading">2. 哪些行业会受到影响？我会受到影响吗？</h3>
+
+
+
+<p class="wp-block-paragraph">几乎所有依赖互联网安全的行业，都有可能受到影响。</p>
+
+
+
+<p class="wp-block-paragraph">比如：</p>
+
+
+
+<ul class="wp-block-list">
+<li>银行：你的存款、网上银行、跨行转账。</li>
+
+
+
+<li>移动支付：你每天使用的扫码支付、手机支付。</li>
+
+
+
+<li>即时通信：你与朋友之间的加密聊天。</li>
+
+
+
+<li>软件行业：你的手机、电脑收到的系统更新。</li>
+
+
+
+<li>汽车：远程解锁、手机控制汽车、在线升级。</li>
+
+
+
+<li>医疗：你的电子病历、个人医疗数据。</li>
+
+
+
+<li>加密货币：比特币等数字资产的安全性（目前已跌惨）</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">这些系统都需要依靠密码学来保护数据、验证身份、防止信息被篡改。</p>
+
+
+
+<p class="wp-block-paragraph">但是我们现在，还不知道 AI 究竟走到了哪一步 <img alt="🤷" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f937.png" style="height: 1em;" /></p>
+
+
+
+<h3 class="wp-block-heading">两个好消息</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>第一个好消息，对于绝大多数普通用户来说，需要做的不多。</strong></p>
+
+
+
+<p class="wp-block-paragraph">这个过程就像是当年从 HTTP 迁移到 HTTPS 一样，大多数人甚至没有察觉到这个过程。</p>
+
+
+
+<p class="wp-block-paragraph">密码学升级主要由银行、互联网公司、操作系统和软件开发商负责。</p>
+
+
+
+<p class="wp-block-paragraph">（数字货币除外，目前有说法：只要地址有过一次转出记录，就有可能被破解私钥）</p>
+
+
+
+<p class="wp-block-paragraph"><strong>第二个好消息，新算法已经有了正式标准，部分浏览器、操作系统和网络服务也已经开始使用。</strong></p>
+
+
+
+<p class="wp-block-paragraph">比如前两天青小蛙已经把 Windows、macOS 上的 SSH 隧道修改为新算法了：</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://www.appinn.com/windows-ssh-post-quantum-cryptography/">向 PQC 迁移：一行配置，为 Windows 的 SSH 连接启用后量子加密</a></li>
+
+
+
+<li><a href="https://www.appinn.com/macos-ssh-post-quantum-cryptography/">向 PQC 迁移：一行配置，为 macOS 的 SSH 连接启用后量子加密</a></li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">比特币暴跌 &amp;&amp; 私钥被破解危险</h2>
+
+
+
+<p class="wp-block-paragraph">由于担心私钥被破解，比特币这两天经历了非常惨烈的暴跌，过去5天已经跌去了1/3:</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节 5" class="wp-image-61363" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-06-at-12.00.59-PM402x.avif" title="AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节 5" /></figure>
+
+
+
+<p class="wp-block-paragraph">各大交易所、机构已经开始转移部分比特币资产，将它们存入尚未在区块链上公开过公钥的新地址。</p>
+
+
+
+<h3 class="wp-block-heading">为什么要这样做？</h3>
+
+
+
+<p class="wp-block-paragraph">比特币有一样非常重要的东西：私钥和公钥。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>私钥</strong>用于转出比特币。<strong>公钥</strong>用来验证你是否拥有这把钥匙。</p>
+
+
+
+<p class="wp-block-paragraph">在转出比特币时，公钥通过交易记录公开在区块链上，任何人都可以通过区块链浏览器查看。</p>
+
+
+
+<p class="wp-block-paragraph">当前情况下，只能通过私钥计算出公钥，但无法通过公钥计算出私钥。</p>
+
+
+
+<p class="wp-block-paragraph">但如果 AI 找到了公钥计算出私钥的方法，那就相当于泄漏了私钥，游戏结束。</p>
+
+
+
+<p class="wp-block-paragraph">所以将比特币转入一个没有公开过公钥的新地址上（该地址没有转出记录），会暂时安全。</p>
+
+
+
+<p class="wp-block-paragraph">虽然，当前没有证据证明 AI 已经能够破解比特币的私钥，但市场很无情的。</p>
+
+
+
+<h2 class="wp-block-heading">最后</h2>
+
+
+
+<p class="wp-block-paragraph">AI 将人类几千年的知识学尽之后，开始创建人类未掌握的的新知识了。</p>
+
+
+
+<p class="wp-block-paragraph">密码学（数学）只是一个开始。</p>
+
+
+
+<p class="wp-block-paragraph">生物、物理、化学……</p>
+
+
+
+<p class="wp-block-paragraph">那些困扰人类几十年、甚至几百年的科学难题，都在一个接一个地被 AI 突破。</p>
+
+
+
+<p class="wp-block-paragraph">这些突破有的会带来惊喜，比如发现新的药物、新的材料、证明黎曼猜想；有的则可能带来挑战，比如动摇我们已经信任了几十年的互联网安全体系。</p>
+
+
+
+<p class="wp-block-paragraph">过去，人类教 AI 认识这个世界。</p>
+
+
+
+<p class="wp-block-paragraph">现在，AI 开始当老师了。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：</p>
+
+
+
+<p class="wp-block-paragraph">官方原文：</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" rel="noopener" target="_blank">OpenAI 联合声明</a></li>
+
+
+
+<li><a href="https://www.anthropic.com/news/joint-statement-cryptography" rel="noopener" target="_blank">Anthropic 联合声明</a></li>
+</ul>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/ai-post-quantum-cryptography/" rel="bookmark" title="Permanent Link: AI 到底破解了什么？八大科技巨头罕见发表联合声明，P-256 疑似被破解（12 月 5 日更新）">AI 到底破解了什么？八大科技巨头罕见发表联合声明，P-256 疑似被破解（12 月 5 日更新）</a></li><li><a href="https://www.appinn.com/windows-ssh-post-quantum-cryptography/" rel="bookmark" title="Permanent Link: 向 PQC 迁移：一行配置，为 Windows 的 SSH 连接启用后量子加密">向 PQC 迁移：一行配置，为 Windows 的 SSH 连接启用后量子加密</a></li><li><a href="https://www.appinn.com/macos-ssh-post-quantum-cryptography/" rel="bookmark" title="Permanent Link: 向 PQC 迁移：一行配置，为 macOS 的 SSH 连接启用后量子加密">向 PQC 迁移：一行配置，为 macOS 的 SSH 连接启用后量子加密</a></li><li><a href="https://www.appinn.com/openai-adopts-anthropic-mcp-standard/" rel="bookmark" title="Permanent Link: OpenAI 就这么选择了 Anthropic 的 MCP 开放标准，MCP 要一统未来了么？">OpenAI 就这么选择了 Anthropic 的 MCP 开放标准，MCP 要一统未来了么？</a></li><li><a href="https://www.appinn.com/anthropic-ban-china-owned/" rel="bookmark" title="Permanent Link: Anthropic 宣布全面禁止中资控股企业使用其 AI 服务">Anthropic 宣布全面禁止中资控股企业使用其 AI 服务</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Sun, 06 Dec 2026 04:30:12 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 04:30:12 +0000</pubDate>
+</item>
+
+<item>
 <title>Chrome 开始淘汰旧时代的 HTTPS 加密证书</title>
 <link>https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates/</link>
 <guid>https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates/</guid>
 <content:encoded><![CDATA[
 <div> Chrome、ECDSA P-256、HTTPS证书、后量子密码、Merkle树证书
-<br><br>总结: 1. Google称Chrome自2027-03-15停止信任ECDSA P-256密钥CA，受影响网站现全屏警告。2. P-256用于HTTPS认证；已通知CA并建议换，仅三个多月，RSA证书不受影响。3. 原因未明，或与AI密码学突破有关但无证据；RSA、P-384不抗量子却未淘汰。4. 过渡建议RSA-3072、ECDSA P-384；2027年初推Merkle树证书以降后量子签名开销。5. 用户无需行动，网站主应查证书。 <div>
+<br /><br />总结: 1. Google称Chrome自2027-03-15停止信任ECDSA P-256密钥CA，受影响网站现全屏警告。2. P-256用于HTTPS认证；已通知CA并建议换，仅三个多月，RSA证书不受影响。3. 原因未明，或与AI密码学突破有关但无证据；RSA、P-384不抗量子却未淘汰。4. 过渡建议RSA-3072、ECDSA P-384；2027年初推Merkle树证书以降后量子签名开销。5. 用户无需行动，网站主应查证书。 <div>
 <figure class="wp-block-image size-full"><img alt="Chrome 开始淘汰旧时代的 HTTPS 加密证书 8" class="wp-image-61349" src="https://www.appinn.com/wp-content/uploads/2026/12/ChromeE6B798E6B1B0E697A7E78988HTTPSE8AF81E4B9A6.jpg" title="Chrome 开始淘汰旧时代的 HTTPS 加密证书 9" /></figure>
 
 
@@ -133,22 +815,21 @@
 <a href="https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Fri, 04 Dec 2026 09:46:49 +0000</pubDate>
-<pubDate>Fri, 04 Dec 2026 09:46:49 +0000</pubDate>
 </item>
 <item>
 <title>WSM：让 Windows 直接运行 macOS 应用</title>
 <link>https://www.appinn.com/wsm-macos-apps-on-windows/</link>
 <guid>https://www.appinn.com/wsm-macos-apps-on-windows/</guid>
 <content:encoded><![CDATA[
-<div> <think>
+<div> 
 用户要求我总结这篇文章。让我仔细分析一下要求：
 
 1. 用中文总结
 2. 先提取5个关键词，在同一行内输出
 3. 换行后，用中文在200字内写一个包含所有要点的总结
 4. 按顺序分要点输出
-5. 按照以下格式输出：'<br><br>总结:'
-6. <br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前
+5. 按照以下格式输出：'<br /><br />总结:'
+6. <br />是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前
 
 让我先提取关键词：
 WSM、Windows、macOS、虚拟化、应用
@@ -251,20 +932,20 @@ WSM是实验性项目，可在Windows后台运行完整macOS Tahoe系统。（�
 实际上，我觉得用户想要的是：
 1. 第一行：5个关键词
 2. 然后换行
-3. 然后“<br><br>总结:”后跟总结内容
+3. 然后“<br /><br />总结:”后跟总结内容
 
 让我再仔细看看格式要求：
-“先提取出5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br><br>总结:'，<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前”
+“先提取出5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br /><br />总结:'，<br />是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前”
 
 所以输出格式应该是：
 关键词1、关键词2、关键词3、关键词4、关键词5
-<br><br>总结: [总结内容]
+<br /><br />总结: [总结内容]
 
 或者关键词之间用什么分隔？用户没有明确说明，通常用空格或逗号。让我用中文顿号“、”或空格。
 
 让我尝试：
 WSM、Windows、macOS、虚拟化、应用
-<br><br>总结: WSM是实验性项目，可在Windows后台运行完整macOS Tahoe系统，将Mac应用以独立窗口显示在Windows桌面。支持开始菜单启动应用、共享剪贴板、访问Windows磁盘、安装.dmg/.pkg/.app，通过虚拟GPU提供Metal加速。底层使用QEMU、OpenCore、EDK2和reims-vgpu。硬件要求：Windows 10 21H2/11 x64、支持硬件虚拟化、6GB内存、Vulkan显卡、SSD。安装包64MB，需下载近20GB macOS文件。目前处早期阶段（0.2.3版），存在安装失败等问题。
+<br /><br />总结: WSM是实验性项目，可在Windows后台运行完整macOS Tahoe系统，将Mac应用以独立窗口显示在Windows桌面。支持开始菜单启动应用、共享剪贴板、访问Windows磁盘、安装.dmg/.pkg/.app，通过虚拟GPU提供Metal加速。底层使用QEMU、OpenCore、EDK2和reims-vgpu。硬件要求：Windows 10 21H2/11 x64、支持硬件虚拟化、6GB内存、Vulkan显卡、SSD。安装包64MB，需下载近20GB macOS文件。目前处早期阶段（0.2.3版），存在安装失败等问题。
 
 让我数一下中文字符：大约160-170个中文字。好的，在200字以内。
 
@@ -297,7 +978,7 @@ WSM是实验性项目，可在Windows后台运行完整macOS Tahoe系统。要�
 现在让我确定最终输出：
 
 WSM、Windows、macOS、虚拟化、应用
-<br><br>总结: WSM是实验性项目，可在Windows后台运行完整macOS Tahoe系统，将Mac应用以独立窗口显示在Windows桌面。它支持开始菜单启动应用、共享剪贴板、访问Windows磁盘、安装.dmg/.pkg/.app格式应用，并通过虚拟GPU提供Metal图形加速。底层使用QEMU、OpenCore、EDK2和reims-vgpu。硬件要求为Windows 10 21H2/11 x64、支持硬件虚拟化、至少6GB内存、Vulkan显卡和SSD。安装包64MB，需下载近20GB macOS文件。目前处早期阶段（0.2.3版），有安装失败等问题。
+<br /><br />总结: WSM是实验性项目，可在Windows后台运行完整macOS Tahoe系统，将Mac应用以独立窗口显示在Windows桌面。它支持开始菜单启动应用、共享剪贴板、访问Windows磁盘、安装.dmg/.pkg/.app格式应用，并通过虚拟GPU提供Metal图形加速。底层使用QEMU、OpenCore、EDK2和reims-vgpu。硬件要求为Windows 10 21H2/11 x64、支持硬件虚拟化、至少6GB内存、Vulkan显卡和SSD。安装包64MB，需下载近20GB macOS文件。目前处早期阶段（0.2.3版），有安装失败等问题。
 
 让我再仔细检查一下是否包含了所有要点：
 1. ✅ WSM可运行完整macOS Tahoe
@@ -317,24 +998,24 @@ WSM、Windows、macOS、虚拟化、应用
 让我最后微调一下：
 
 WSM、Windows、macOS、虚拟化、应用
-<br><br>总结: WSM是实验性项目，可在Windows后台运行完整macOS Tahoe系统，将Mac应用以独立窗口显示在Windows桌面。支持开始菜单启动应用、共享剪贴板、访问Windows磁盘、安装.dmg/.pkg/.app，并通过虚拟GPU提供Metal加速。底层使用QEMU、OpenCore、EDK2和reims-vgpu。硬件要求：Windows 10 21H2/11 x64、支持硬件虚拟化、6GB内存、Vulkan显卡、SSD。安装包64MB，需下载近20GB macOS文件。目前处早期阶段（0.2.3版），存在安装失败等问题。
+<br /><br />总结: WSM是实验性项目，可在Windows后台运行完整macOS Tahoe系统，将Mac应用以独立窗口显示在Windows桌面。支持开始菜单启动应用、共享剪贴板、访问Windows磁盘、安装.dmg/.pkg/.app，并通过虚拟GPU提供Metal加速。底层使用QEMU、OpenCore、EDK2和reims-vgpu。硬件要求：Windows 10 21H2/11 x64、支持硬件虚拟化、6GB内存、Vulkan显卡、SSD。安装包64MB，需下载近20GB macOS文件。目前处早期阶段（0.2.3版），存在安装失败等问题。
 
 这样看起来不错。让我再读一遍用户的要求：“用中文在200字内写一个包含所有要点的总结，按顺序分要点输出”
 
 “按顺序分要点输出”可能意味着应该用序号列出。让我改成：
 
 WSM、Windows、macOS、虚拟化、应用
-<br><br>总结: WSM是实验性项目，可在Windows后台运行完整macOS Tahoe系统。①Mac应用以独立窗口显示在Windows桌面；②支持开始菜单启动、共享剪贴板、访问Windows磁盘、安装.dmg/.pkg/.app；③通过虚拟GPU提供Metal加速；④底层用QEMU、OpenCore、EDK2、reims-vgpu；⑤要求Windows 10 21H2/11 x64、硬件虚拟化、6GB内存、Vulkan显卡、SSD；⑥安装包64MB，需下载近20GB macOS文件；⑦目前0.2.3版，存在安装失败问题。
+<br /><br />总结: WSM是实验性项目，可在Windows后台运行完整macOS Tahoe系统。①Mac应用以独立窗口显示在Windows桌面；②支持开始菜单启动、共享剪贴板、访问Windows磁盘、安装.dmg/.pkg/.app；③通过虚拟GPU提供Metal加速；④底层用QEMU、OpenCore、EDK2、reims-vgpu；⑤要求Windows 10 21H2/11 x64、硬件虚拟化、6GB内存、Vulkan显卡、SSD；⑥安装包64MB，需下载近20GB macOS文件；⑦目前0.2.3版，存在安装失败问题。
 
 这个版本更清晰，而且“分要点输出”的要求得到满足。让我数一下字数：大约150个中文字。很好。
 
 让我最终确认输出格式：
 - 第一行：5个关键词（用顿号分隔）
-- 第二行：<br><br>总结: 后跟总结内容
+- 第二行：<br /><br />总结: 后跟总结内容
 
-这样应该满足所有要求。让我最终确定。</think>WSM、Windows、macOS、虚拟化、应用
+这样应该满足所有要求。让我最终确定。WSM、Windows、macOS、虚拟化、应用
 
-<br><br>总结: WSM是实验性项目，可在Windows后台运行完整macOS Tahoe系统。①Mac应用以独立窗口显示在Windows桌面；②支持开始菜单启动、共享剪贴板、访问Windows磁盘、安装.dmg/.pkg/.app；③通过虚拟GPU提供Metal加速；④底层用QEMU、OpenCore、EDK2、reims-vgpu；⑤要求Windows 10 21H2/11 x64、硬件虚拟化、6GB内存、Vulkan显卡、SSD；⑥安装包64MB，需下载近20GB macOS文件；⑦目前0.2.3版，存在安装失败问题。 <div>
+<br /><br />总结: WSM是实验性项目，可在Windows后台运行完整macOS Tahoe系统。①Mac应用以独立窗口显示在Windows桌面；②支持开始菜单启动、共享剪贴板、访问Windows磁盘、安装.dmg/.pkg/.app；③通过虚拟GPU提供Metal加速；④底层用QEMU、OpenCore、EDK2、reims-vgpu；⑤要求Windows 10 21H2/11 x64、硬件虚拟化、6GB内存、Vulkan显卡、SSD；⑥安装包64MB，需下载近20GB macOS文件；⑦目前0.2.3版，存在安装失败问题。 <div>
 <figure class="wp-block-image size-full"><img alt="WSM：让 Windows 直接运行 macOS 应用 11" class="wp-image-61345" src="https://www.appinn.com/wp-content/uploads/2026/12/Windows-E4B88AE8BF90E8A18C-Mac-E5BA94E794A8-E799BDE5B08FE5A790.jpg" title="WSM：让 Windows 直接运行 macOS 应用 12" /></figure>
 
 
@@ -565,7 +1246,6 @@ WSM、Windows、macOS、虚拟化、应用
 <a href="https://www.appinn.com/wsm-macos-apps-on-windows/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/wsm-macos-apps-on-windows/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Fri, 04 Dec 2026 09:05:48 +0000</pubDate>
-<pubDate>Fri, 04 Dec 2026 09:05:48 +0000</pubDate>
 </item>
 <item>
 <title>本周赛博领鸡蛋（12.4~12.10）：《奇异古物》《藏身世界各地》</title>
@@ -573,7 +1253,7 @@ WSM、Windows、macOS、虚拟化、应用
 <guid>https://www.appinn.com/eggs-261204/</guid>
 <content:encoded><![CDATA[
 <div> 关键词：Epic、免费游戏、奇异古物、藏身世界各地、Steam评价
-<br><br>总结:
+<br /><br />总结:
 1. 本周Epic送2款：电脑端《奇异古物》，手机端《藏身世界各地》。
 2. 《奇异古物》湖边经营古物店，观察、查图鉴、推理鉴定编目，按居民需求交物，循手绘地图调查寻物解谜；适合爱图鉴推理；Steam总体/近期特别好评（211篇91%/55篇96%），电脑版2025-9-17发行，支持中文。
 3. 《藏身世界各地》在东京、巴黎、里约、威尼斯等手绘场景找物、做任务、集纪念品解锁地点，可布置、自制分享关卡或玩他人关卡，适合放松；Steam电脑版好评（29篇86%），Android/iOS版2026-4-6发行，中文未知。 <div>
@@ -675,7 +1355,6 @@ WSM、Windows、macOS、虚拟化、应用
 <a href="https://www.appinn.com/eggs-261204/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/eggs-261204/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Fri, 04 Dec 2026 07:53:18 +0000</pubDate>
-<pubDate>Fri, 04 Dec 2026 07:53:18 +0000</pubDate>
 </item>
 <item>
 <title>向 PQC 迁移：一行配置，为 Windows 的 SSH 连接启用后量子加密</title>
@@ -683,7 +1362,7 @@ WSM、Windows、macOS、虚拟化、应用
 <guid>https://www.appinn.com/windows-ssh-post-quantum-cryptography/</guid>
 <content:encoded><![CDATA[
 <div> 关键词：后量子加密、Windows、OpenSSH、winget、Git for Windows
-<br><br>总结:1.启用后量子加密可防“现在收集、未来解密”等量子威胁；2.Windows自带SSH通常较旧，不支持后量子算法，可用ssh -V、ssh -Q kex及连接GitHub测试；3.管理员PowerShell运行winget install "openssh preview" --override "ADDLOCAL=Client"升级并重测；4.Win32-OpenSSH 10.0起支持SNTRUP761和ML-KEM-768，旧版不支持；5.Git for Windows自带OpenSSH可能已支持四种混合后量子算法；6.升级无需重新生成密钥或重配服务器。 <div>
+<br /><br />总结:1.启用后量子加密可防“现在收集、未来解密”等量子威胁；2.Windows自带SSH通常较旧，不支持后量子算法，可用ssh -V、ssh -Q kex及连接GitHub测试；3.管理员PowerShell运行winget install "openssh preview" --override "ADDLOCAL=Client"升级并重测；4.Win32-OpenSSH 10.0起支持SNTRUP761和ML-KEM-768，旧版不支持；5.Git for Windows自带OpenSSH可能已支持四种混合后量子算法；6.升级无需重新生成密钥或重配服务器。 <div>
 <figure class="wp-block-image size-full"><img alt="向 PQC 迁移：一行配置，为 Windows 的 SSH 连接启用后量子加密 21" class="wp-image-61328" src="https://www.appinn.com/wp-content/uploads/2026/12/Windows-SSH-E5908EE9878FE5AD90E58AA0E5AF86E5AE89E8A385E68C87E58D97.jpg" title="向 PQC 迁移：一行配置，为 Windows 的 SSH 连接启用后量子加密 22" /></figure>
 
 
@@ -954,7 +1633,6 @@ ssh -vT git@github.com 2&gt;&amp;1 | Select-String &quot;kex: algorithm:&quot;
 <a href="https://www.appinn.com/windows-ssh-post-quantum-cryptography/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/windows-ssh-post-quantum-cryptography/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Fri, 04 Dec 2026 06:20:15 +0000</pubDate>
-<pubDate>Fri, 04 Dec 2026 06:20:15 +0000</pubDate>
 </item>
 <item>
 <title>向 PQC 迁移：一行配置，为 macOS 的 SSH 连接启用后量子加密</title>
@@ -962,7 +1640,7 @@ ssh -vT git@github.com 2&gt;&amp;1 | Select-String &quot;kex: algorithm:&quot;
 <guid>https://www.appinn.com/macos-ssh-post-quantum-cryptography/</guid>
 <content:encoded><![CDATA[
 <div> 后量子密码学, PQC, SSH密钥交换, macOS配置, OpenSSH
-<br><br>总结:1.八大科技巨头呼吁加速PQC迁移。2.macOS SSH支持PQC却默认传统算法，可用ssh -v...grep查看。3.在~/.ssh/config顶部加KexAlgorithms优先mlkem768/sntrup761，无需安装权限重启，不支持则回退。4.再次验证；仅改密钥交换，登录密钥、认证和协议不变。5.服务器需OpenSSH 9.0+默认sntrup761、9.9+支持ML-KEM，并列Linux版本。6.警惕“现在收集未来解密”，尽早升级。7.Windows迁移待解；文末解释PQC及与传统、量子密码学区别。 <div>
+<br /><br />总结:1.八大科技巨头呼吁加速PQC迁移。2.macOS SSH支持PQC却默认传统算法，可用ssh -v...grep查看。3.在~/.ssh/config顶部加KexAlgorithms优先mlkem768/sntrup761，无需安装权限重启，不支持则回退。4.再次验证；仅改密钥交换，登录密钥、认证和协议不变。5.服务器需OpenSSH 9.0+默认sntrup761、9.9+支持ML-KEM，并列Linux版本。6.警惕“现在收集未来解密”，尽早升级。7.Windows迁移待解；文末解释PQC及与传统、量子密码学区别。 <div>
 <p class="wp-block-paragraph">昨天，Anthropic、OpenAI、苹果、谷歌、微软等八大科技巨头罕见发表联合声明，呼吁加速<a href="https://www.appinn.com/ai-post-quantum-cryptography/">向后量子密码学</a>（PQC）迁移。</p>
 
 
@@ -1221,9 +1899,7 @@ debug1: kex: algorithm: mlkem768x25519-sha256
 <a href="https://www.appinn.com/macos-ssh-post-quantum-cryptography/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/macos-ssh-post-quantum-cryptography/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Fri, 04 Dec 2026 03:11:11 +0000</pubDate>
-<pubDate>Fri, 04 Dec 2026 03:11:11 +0000</pubDate>
 </item>
-
 <item>
 <title>AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明</title>
 <link>https://www.appinn.com/ai-post-quantum-cryptography/</link>
