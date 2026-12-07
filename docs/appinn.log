@@ -172,3 +172,27 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节](https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/)
 append_entries: 2
 Finish: 2026-12-06 08:43:47.781013
+------------------------------------------------------
+Started: 2026-12-07 09:40:28.798969
+Existing_entries: 38
+Fetching from https://www.appinn.com/feed/
+Token length: 1731
+Summarized using deepseek-v4.1-flash-1017
+Append: [又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器](https://www.appinn.com/dew-browser/)
+Token length: 1117
+Summarized using deepseek-v4.1-flash-1017
+Append: [B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停](https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/)
+Token length: 4731
+Summarized using deepseek-v4.1-flash-1017
+Append: [Peanuts Native – 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏](https://www.appinn.com/peanuts-native/)
+Token length: 2645
+Summarized using deepseek-v4.1-flash-1017
+Append: [OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了](https://www.appinn.com/openssh-post-quantum-mldsa87/)
+Token length: 1455
+Summarized using deepseek-v4.1-flash-1017
+Append: [发现频道：10款大家发现的好评软件[2026年第49期]](https://www.appinn.com/faxian-top10-2649/)
+Token length: 856
+Summarized using deepseek-v4.1-flash-1017
+Append: [S2Arm – 在安卓手机上，原生运行 Switch 游戏](https://www.appinn.com/s2arm/)
+append_entries: 6
+Finish: 2026-12-07 09:42:10.050402

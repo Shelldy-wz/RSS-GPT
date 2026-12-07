@@ -5,11 +5,1367 @@
 <link>https://www.appinn.com</link>
 
 <item>
+<title>又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器</title>
+<link>https://www.appinn.com/dew-browser/</link>
+<guid>https://www.appinn.com/dew-browser/</guid>
+<content:encoded><![CDATA[
+<div> Arc关闭、Dew浏览器、垂直标签、双引擎、AI操作
+<br><br>总结:
+1. Arc将于2026年12月22日关闭，其设计受部分用户喜爱，但争议不断。
+2. 前SigmaOS联合创始人赶在关闭前推出Dew，保留垂直标签、工作空间、文件夹、分屏、预览，支持自动整理、自然语言搜索及主流浏览器数据导入。
+3. Dew内置WebKit/Chromium双引擎，支持Chrome扩展；内置AI，并可用dew connect让Claude Code、Codex等操作浏览器，Agent Hub后台执行，AI可关闭。
+4. 浏览器免费、按AI用量收费，暂仅macOS M芯片，Windows/Linux开发中。 <div>
+<p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph"><strong>2026 年 12 月 22 日，Arc 浏览器将正式关闭</strong>。</p>
+
+
+
+<p class="wp-block-paragraph">这款被用户冠以营销浏览器，但又有许多用户舍不得其功能的争议产品，又迎来了新替代品。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 1" class="wp-image-61409" src="https://www.appinn.com/wp-content/uploads/2026/12/ArcE585B3E997AD-DewE799BBE59CBA.jpg" title="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 1" /></figure>
+
+
+
+<p class="wp-block-paragraph">感谢 @yfzhe 的推荐。</p>
+
+
+
+<h2 class="wp-block-heading">Dew 浏览器</h2>
+
+
+
+<p class="wp-block-paragraph">由前 SigmaOS 联合创始人开发的全新浏览器 <strong>Dew</strong>，赶在 Arc 关闭之前发布了。它拥有类似 Arc 的界面和网页管理方式，同时内置 WebKit 和 Chromium 双浏览器引擎，还能让 Claude Code、Codex 等 AI 工具直接操作浏览器。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 2" class="wp-image-61401" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-07-at-4.40.02-PM402x.avif" title="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 2" /></figure>
+
+
+
+<h2 class="wp-block-heading">为什么那么多人喜欢 Arc？</h2>
+
+
+
+<p class="wp-block-paragraph">Arc 可能是过去十多年里，最有想法，但也是争议最大的浏览器之一。</p>
+
+
+
+<p class="wp-block-paragraph">在大家都忙着给浏览器增加新功能的时候，Arc 重新设计了浏览器的使用方式：</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>垂直标签页</strong>：将标签页放在侧边栏，打开几十个网页也能看清标题。</li>
+
+
+
+<li><strong>工作空间（Spaces）</strong>：将工作、学习、娱乐分开，随时切换。</li>
+
+
+
+<li><strong>固定标签页</strong>：将常用网页当作应用一样使用，弱化传统书签的概念。</li>
+
+
+
+<li><strong>自动归档</strong>：自动清理长时间不使用的临时标签页。</li>
+
+
+
+<li><strong>分屏浏览</strong>：在同一个窗口内同时打开多个网页。</li>
+
+
+
+<li><strong>极简界面</strong>：隐藏不必要的工具栏，将更多屏幕空间留给网页本身。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">对于每天需要与大量网页打交道的用户来说，Arc 甚至改变了他们使用电脑的习惯。一旦习惯了这套操作逻辑，就很难再回到传统浏览器。</p>
+
+
+
+<p class="wp-block-paragraph">而争议之处在于，其最早采用了邀请制，故意制造稀缺性，引起了不少用户反感。另外，其宣传视频过度夸大产品价值，但又有许多浏览器的基础体验问题未解决，比如内存占用高、耗电、卡顿等问题。</p>
+
+
+
+<p class="wp-block-paragraph">还有&#8230;开发团队跳来跳去，不断推出新概念，新功能，然后又关闭老产品，折腾用户。最终在 2025 年<a href="https://www.appinn.com/atlassian-acquires-arc-dia/">被 Atlassian 以 6.1 亿美元收购</a>告终。</p>
+
+
+
+<h2 class="wp-block-heading">Dew 浏览器</h2>
+
+
+
+<p class="wp-block-paragraph">Dew 保留了不少 Arc 用户喜欢的设计，包括垂直标签页、工作空间、文件夹、分屏浏览、网页预览等。</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img alt="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 3" class="wp-image-61402" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-07-at-4.49.25-PM402x.avif" style="width: 243px; height: auto;" title="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 3" /></figure>
+
+
+
+<p class="wp-block-paragraph">它还支持自动整理标签页，以及通过自然语言搜索曾经浏览过的网页。对于准备从 Arc 迁移的用户，Dew 支持导入标签页、浏览历史、密码、Cookie 以及浏览器扩展。</p>
+
+
+
+<h2 class="wp-block-heading">青小蛙试了试</h2>
+
+
+
+<p class="wp-block-paragraph">它可以完整的导入 Chrome、Edge、Safari、Firefox 的浏览器数据，让你无缝切换。</p>
+
+
+
+<p class="wp-block-paragraph">第一个感觉是挺漂亮的：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 4" class="wp-image-61405" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-07-at-5.12.15-PM402x.avif" title="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 4" /></figure>
+
+
+
+<p class="wp-block-paragraph">针对超级多标签页爱好者来说，Dew 把标签页当作 Todo 来用，还挺好的，不知道能不能救一下青小蛙，每天都有积攒的标签页：</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img alt="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 5" class="wp-image-61404" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-07-at-5.09.32-PM402x.avif" style="width: 601px; height: auto;" title="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 5" /></figure>
+
+
+
+<p class="wp-block-paragraph">而对于传统的浏览器窗口，Dew 改成了看板试工作区。</p>
+
+
+
+<p class="wp-block-paragraph">它甚至为 GitHub 专门自动划分了一个区：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 6" class="wp-image-61406" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-07-at-5.14.15-PM402x.avif" title="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 6" /></figure>
+
+
+
+<p class="wp-block-paragraph">有一个类似快速启动的东西：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 7" class="wp-image-61407" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-07-at-5.15.58-PM402x.avif" title="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 7" /></figure>
+
+
+
+<p class="wp-block-paragraph">自带的模型可以直接用：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 8" class="wp-image-61408" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-07-at-5.17.37-PM402x.avif" title="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 8" /></figure>
+
+
+
+<p class="wp-block-paragraph">虽然额度不多嘛，但毕竟能用。</p>
+
+
+
+<p class="wp-block-paragraph">浏览速度大差不差，内存占用感觉比 Edge 好一些，因为我是从 Edge 导入的，当前情况下 Edge 已经占用了 22G 内存，而 Dew 在导入未打开的情况下，还没上内存排行榜 <img alt="😂" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png" style="height: 1em;" /> </p>
+
+
+
+<p class="wp-block-paragraph">不过这个要过一段时间才能明确。</p>
+
+
+
+<p class="wp-block-paragraph">先试试吧。</p>
+
+
+
+<h2 class="wp-block-heading">双浏览器引擎</h2>
+
+
+
+<p class="wp-block-paragraph">Dew 同时使用了两款主流浏览器引擎：</p>
+
+
+
+<ul class="wp-block-list">
+<li>WebKit：Safari 使用的浏览器引擎。</li>
+
+
+
+<li>Chromium：Chrome、Edge 等浏览器使用的引擎。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">它支持安装 Chrome 扩展。</p>
+
+
+
+<h2 class="wp-block-heading">让你的 AI 接管浏览器</h2>
+
+
+
+<p class="wp-block-paragraph">Dew 除了内置的 AI 功能，还可以让 AI Agent 直接操作浏览器：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 9" class="wp-image-61403" src="https://www.appinn.com/wp-content/uploads/2026/12/hub-point-dark.avif" title="又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器 9" /></figure>
+
+
+
+<p class="wp-block-paragraph">另外，通过命令行 <code>dew connect</code>，可以让 Claude Code、Codex 等 AI Agent 连接浏览器，直接操作浏览器。</p>
+
+
+
+<p class="wp-block-paragraph">Dew 还提供了一个独立的 Agent Hub，让 AI 在后台执行任务，同时你可以继续正常浏览网页。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>最后，可以彻底关闭 AI 功能。</strong></p>
+
+
+
+<h2 class="wp-block-heading">免费使用</h2>
+
+
+
+<p class="wp-block-paragraph">Dew 浏览器本身免费，主要针对 AI 使用量收费。目前仅发布了 macOS 版本（需要M芯片），喜欢尝鲜的同学可以试试。</p>
+
+
+
+<p class="wp-block-paragraph">Windows 和 Linux 版本也在开发计划中。</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://www.dewbrowser.com/?utm_source=appinn.com" rel="noopener" target="_blank">官网</a></li>
+</ul>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/dew-browser/</p>
+
+
+
+<p class="wp-block-paragraph">青小蛙表示，最近半年，装的最多品类的工具，就是浏览器了。目前桌面上还放着 ego lite、BrowserOS，</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/file-browser-quantum/" rel="bookmark" title="Permanent Link: 15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum">15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum</a></li><li><a href="https://www.appinn.com/photography-how-to/" rel="bookmark" title="Permanent Link: Apple 教你 16 种 iPhone 7 拍照技巧，人人都是摄影师">Apple 教你 16 种 iPhone 7 拍照技巧，人人都是摄影师</a></li><li><a href="https://www.appinn.com/default-browser-qq/" rel="bookmark" title="Permanent Link: Default Browser QQ &#8211; 自动切换默认浏览器 for QQ 2009">Default Browser QQ &#8211; 自动切换默认浏览器 for QQ 2009</a></li><li><a href="https://www.appinn.com/space-browser-for-ipad/" rel="bookmark" title="Permanent Link: Space Browser &#8211; 标签页分组、时间轴历史记录，专为 iPad Pro 设计的浏览器">Space Browser &#8211; 标签页分组、时间轴历史记录，专为 iPad Pro 设计的浏览器</a></li><li><a href="https://www.appinn.com/file-browser-hacdias/" rel="bookmark" title="Permanent Link: File Browser &#8211; 不裹脚的文件分享工具：网页版文件浏览器">File Browser &#8211; 不裹脚的文件分享工具：网页版文件浏览器</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/dew-browser/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/dew-browser/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 09:23:29 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 09:23:29 +0000</pubDate>
+</item>
+<item>
+<title>B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停</title>
+<link>https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/</link>
+<guid>https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/</guid>
+<content:encoded><![CDATA[
+<div> B站空降助手、bilijump-ai、恰饭广告、合规下架、广告生态
+<br><br>总结:1. B站两款可自动跳过UP主恰饭广告的开源扩展因合规问题删库、下架。2. 12月4日B站空降助手（6700+Star）停止维护、关服，967天后删源码并下架，仅留公告，请求勿二次分发。3. 截至7日bilijump-ai（424Star）清空仓库、下架应用，仅留关停说明与合规通知图。4. 二者分别靠用户众包和AI识别广告。5. 广告维系UP主、赞助商、B站、观众，自动化跳过影响创作商业模式；国内分成远低YouTube，接广告重要，需平衡创作者收益与观看体验。 <div>
+<figure class="wp-block-image size-full"><img alt="B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停 10" class="wp-image-61398" src="https://www.appinn.com/wp-content/uploads/2026/12/BE7AB99E68F92E4BBB6E585B3E5819CE696B0E997BBE68F92E794BB.jpg" title="B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停 10" /></figure>
+
+
+
+<p class="wp-block-paragraph">近日，B 站两款可以自动跳过 UP 主恰饭广告的开源浏览器扩展，相继因合规问题删库、下架：</p>
+
+
+
+<ul class="wp-block-list">
+<li>12 月 4 日，<a href="https://www.appinn.com/bilibilisponsorblock/">B 站空降助手</a>（<a href="https://github.com/hanydd/BilibiliSponsorBlock?utm_source=appinn.com" rel="noopener" target="_blank">BilibiliSponsorBlock</a>），GitHub 6700+ Star，宣布停止维护、关停服务器。</li>
+
+
+
+<li>截至 12 月 7 日，<a href="https://github.com/qingmeng1/bilijump-ai?utm_source=appinn.com" rel="noopener" target="_blank">bilijump-ai</a>，GitHub 424 Star，已清空代码仓库、下架各大商店应用，并公开了一张合规通知图片。</li>
+</ul>
+
+
+
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-1 is-layout-flex wp-block-gallery-is-layout-flex">
+<figure class="wp-block-image size-full"><img alt="B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停 11" class="wp-image-61397" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-07-at-4.05.47-PM402x.avif" title="B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停 11" /></figure>
+
+
+
+<figure class="wp-block-image size-full"><img alt="B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停 12" class="wp-image-61396" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-07-at-4.05.39-PM402x.avif" title="B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停 12" /></figure>
+</figure>
+
+
+
+<p class="wp-block-paragraph">两款工具分别采用用户众包和 AI 自动识别的方式，实现了同一个功能：<strong>自动跳过 UP 主植入视频中的商业广告。</strong></p>
+
+
+
+<h2 class="wp-block-heading">B 站空降助手（BilibiliSponsorBlock）</h2>
+
+
+
+<p class="wp-block-paragraph">小众软件介绍过这款插件：<a href="https://www.appinn.com/bilibilisponsorblock/">BilibiliSponsorBlock – B 站精准空降助手：自动跳过 B 站视频内的恰饭广告、三连提醒、自我推广、片头片尾[社区版，Chrome/Firefox]</a></p>
+
+
+
+<figure class="wp-block-image size-large"><img alt="B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停 13" src="https://www.appinn.com/wp-content/uploads/2024/09/apps.38704.31e6bf53-6ca4-48a5-ae39-f55a947662ae.04675b34-7173-408a-9468-0e22453e3e4c.avif" title="B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停 13" /></figure>
+
+
+
+<p class="wp-block-paragraph">它能跳过：</p>
+
+
+
+<ul class="wp-block-list">
+<li>广告： 自动跳过各种形式的广告，包括但不限于恰饭广告、三连提醒、自我推广等。</li>
+
+
+
+<li>片头片尾：跳过冗长的开场动画、结尾致谢等。</li>
+
+
+
+<li>其他无用片段： 跳过例如主播调试设备、无关内容等片段。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">从 2024 年 4 月 11 日上架 Chrome 扩展商店，到 2026 年 12 月 4 日宣布关停，历时 967 天。</p>
+
+
+
+<p class="wp-block-paragraph">目前：</p>
+
+
+
+<ul class="wp-block-list">
+<li>所有源代码、文档及发布包均已删除；</li>
+
+
+
+<li>配套服务器彻底关停；</li>
+
+
+
+<li>各大浏览器扩展商店同步下架；</li>
+
+
+
+<li>GitHub 仓库仅剩停止维护公告。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">开发者还请求用户不要对该项目进行二次分发或传播。</p>
+
+
+
+<h2 class="wp-block-heading">bilijump-ai</h2>
+
+
+
+<p class="wp-block-paragraph">bilijump-ai 则采用了更直接的方式：利用 AI 自动识别视频中的植入广告，无需等待其他用户标记，即可实现自动跳过。</p>
+
+
+
+<p class="wp-block-paragraph">目前，该项目的 GitHub 仓库仅剩两个文件：一份简短的关停说明，以及一张合规通知图片。</p>
+
+
+
+<h2 class="wp-block-heading">跳过 UP 主的恰饭广告</h2>
+
+
+
+<p class="wp-block-paragraph">这两款工具针对的是 UP 主直接植入视频中的商业广告，即便开通了 B 站大会员，也无法免除这类广告。</p>
+
+
+
+<p class="wp-block-paragraph">目前尚未看到 B 站对此事的公开回应。</p>
+
+
+
+<p class="wp-block-paragraph">不过，对于 UP 主、赞助商、B站、观众四方来说，广告是维系四方的重要经济纽带。</p>
+
+
+
+<p class="wp-block-paragraph">除去少数为爱发电的 UP 主，接广告是让 UP 主活下去，让B站的视频生产继续下去，让赞助商卖出东西，以及让观众留下来继续观看的为数不多的方式了。</p>
+
+
+
+<p class="wp-block-paragraph">对于观众来说，手动跳过一段恰饭广告，可能只是随手拖一下进度条。但当跳过广告这件事变得自动化、规模化之后，也就影响了整个视频创作生态的商业模式。</p>
+
+
+
+<p class="wp-block-paragraph">而国内视频平台的播放分成，又远远远远不及 YouTube 等大平台，几乎无法维持长期的内容创作，接商业广告也就成了重要的收入来源。</p>
+
+
+
+<p class="wp-block-paragraph">当然，观众没有义务看完每一段广告，UP 主也需要恰饭。</p>
+
+
+
+<p class="wp-block-paragraph">自古广告与去广告，就一直在斗争，从不停息。</p>
+
+
+
+<p class="wp-block-paragraph">真的希望能有一种让创作者体面的钱赚，又让观众有好的观看体验的方式啊。</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/windows-shutdown-api/" rel="bookmark" title="Permanent Link: Windows 远程关机服务（可供 AI 使用，HTTP API 服务）">Windows 远程关机服务（可供 AI 使用，HTTP API 服务）</a></li><li><a href="https://www.appinn.com/newpipe-with-sponsorblock/" rel="bookmark" title="Permanent Link: 带 SponsorBlock 功能的 NewPipe 客户端[Android]">带 SponsorBlock 功能的 NewPipe 客户端[Android]</a></li><li><a href="https://www.appinn.com/shutdown-timer-classic/" rel="bookmark" title="Permanent Link: Shutdown Timer Classic &#8211; 小巧的定时关机、重启、休眠、睡眠、锁定小工具[Windows]">Shutdown Timer Classic &#8211; 小巧的定时关机、重启、休眠、睡眠、锁定小工具[Windows]</a></li><li><a href="https://www.appinn.com/xp-shutdown-and-logoff-menu-windows-xp-style/" rel="bookmark" title="Permanent Link: XP Shutdown / Logoff Menu &#8211; Windows XP 风格的关机菜单">XP Shutdown / Logoff Menu &#8211; Windows XP 风格的关机菜单</a></li><li><a href="https://www.appinn.com/smart-shutdown/" rel="bookmark" title="Permanent Link: Smart Shutdown &#8211; 很纯粹的关机软件">Smart Shutdown &#8211; 很纯粹的关机软件</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 08:31:56 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 08:31:56 +0000</pubDate>
+</item>
+<item>
+<title>Peanuts Native – 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏</title>
+<link>https://www.appinn.com/peanuts-native/</link>
+<guid>https://www.appinn.com/peanuts-native/</guid>
+<content:encoded><![CDATA[
+<div> <final>
+关键词：Peanuts Native、Switch 游戏转换、安卓手机、双屏辅助、153 款游戏<br><br>总结:<br>1. Peanuts Native 是 L 同学推荐的工具，最大优势是无需电脑，直接在安卓手机上把 Switch 游戏转换成 Android 应用。<br>2. 它宣称已适配 153 款 Switch 游戏，包括《塞尔达传说：旷野之息》《王国之泪》等，最初为 AYN Thor 双屏掌机开发，还原生支持双屏。<br>3. 原理是将 Switch 游戏的 ARM64 代码重编译为适合其他设备运行的代码，并支持 Vulkan 图形渲染，比传统模拟器帧率更高、更流畅、更省电、发热更少。<br>4. 硬件要求为 Android 13+、64 位 ARM、骁龙处理器、Adreno GPU 支持 Vulkan 1.3、12GB 内存起，推荐 Turnip 驱动。<br>5. 使用流程是安装 APK、导入密钥固件和游戏、点击 Build 转换，首次转换约 5～40 分钟。<br>6. 它还支持 MOD、金手指、amiibo、存档管理和部分局域网联机，并提供 46 个双屏辅助插件。<br>7. 目前仍存在大型游戏转换内存不足、Mali GPU 黑屏崩溃、部分塞尔达显示异常等问题。 <div>
+<p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">在 <a href="https://www.appinn.com/s2arm/">S2Arm – 在安卓手机上，原生运行 Switch 游戏</a>的评论中，<strong>L</strong> 同学推荐了另外一个项目：<strong>Peanuts Native</strong>，最大区别就是无需电脑，直接在手机上将 Switch 游戏转换成 Android 应用。@<a href="https://www.appinn.com/peanuts-native/">Appinn</a></p>
+
+
+
+<p class="wp-block-paragraph">昨天，小众软件介绍了可以在安卓、iOS、macOS 上原生运行 Switch 游戏的 <a href="https://www.appinn.com/s2arm/">S2Arm</a>，L 同学说 <strong>Peanuts Native</strong> 更好，那就看看。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Peanuts Native &#8211; 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏 14" class="wp-image-61389" src="https://www.appinn.com/wp-content/uploads/2026/12/E88AB1E7949FE58E9FE7949FE5AE89E58D93E79585E78EA9SwitchE6B8B8E6888F.jpg" title="Peanuts Native &#8211; 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏 14" /></figure>
+
+
+
+<h2 class="wp-block-heading">Peanuts Native</h2>
+
+
+
+<p class="wp-block-paragraph">相比 <a href="https://www.appinn.com/s2arm/">S2Arm</a>，它有一个很大的优势：无需电脑，直接在安卓手机上完成游戏转换，无需电脑。并且在页面上宣称已经适配了 153 款 Switch 游戏，包括《塞尔达传说：旷野之息》《塞尔达传说：王国之泪》。</p>
+
+
+
+<p class="wp-block-paragraph">另外，它最初针对 AYN Thor 双屏安卓掌机开发，所以还原生支持双屏。</p>
+
+
+
+<p class="wp-block-paragraph">这类工具都是相同的原理，直接将 Switch 游戏的 ARM64 代码，重编译为适合其他设备运行的代码，并支持 Vulkan 实现图形渲染。</p>
+
+
+
+<h3 class="wp-block-heading">比传统模拟器</h3>
+
+
+
+<ul class="wp-block-list">
+<li><strong>帧率更高：</strong> 减少 CPU 在运行时处理游戏代码的开销。</li>
+
+
+
+<li><strong>游戏更流畅：</strong> 减少运行时编译导致的突然卡顿。</li>
+
+
+
+<li><strong>手机更省电：</strong> 减少额外计算。</li>
+
+
+
+<li><strong>手机发热更少：</strong> 有望延长高帧率运行时间，减少降频。</li>
+
+
+
+<li><strong>降低硬件门槛：</strong> 部分性能较弱的设备也有机会运行大型游戏。</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">已适配 153 款 Switch 游戏</h2>
+
+
+
+<p class="wp-block-paragraph">截至 2026 年 12 月 7 日，Peanuts Native 最新正式版本为 0.1.11，官方支持列表中已经有 153 款游戏，包括：</p>
+
+
+
+<ul class="wp-block-list">
+<li>塞尔达传说：旷野之息</li>
+
+
+
+<li>塞尔达传说：王国之泪</li>
+
+
+
+<li>马力欧卡丁车 8 豪华版</li>
+
+
+
+<li>集合啦！动物森友会</li>
+
+
+
+<li>霍格沃茨之遗</li>
+
+
+
+<li>巫师 3：狂猎</li>
+
+
+
+<li>暗黑破坏神 3</li>
+
+
+
+<li>空洞骑士：丝之歌</li>
+
+
+
+<li>猎天使魔女 1、2、3</li>
+</ul>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img alt="Peanuts Native &#8211; 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏 15" class="wp-image-61384" src="https://www.appinn.com/wp-content/uploads/2026/12/pockets.avif" style="width: 388px; height: auto;" title="Peanuts Native &#8211; 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏 15" /></figure>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img alt="Peanuts Native &#8211; 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏 16" class="wp-image-61387" src="https://www.appinn.com/wp-content/uploads/2026/12/map-1.avif" style="width: 392px; height: auto;" title="Peanuts Native &#8211; 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏 16" /></figure>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img alt="Peanuts Native &#8211; 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏 17" class="wp-image-61388" src="https://www.appinn.com/wp-content/uploads/2026/12/map.avif" style="width: 394px; height: auto;" title="Peanuts Native &#8211; 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏 17" /></figure>
+
+
+
+<h2 class="wp-block-heading">硬件要求</h2>
+
+
+
+<p class="wp-block-paragraph">Peanuts Native 官方给出的硬件要求：</p>
+
+
+
+<ul class="wp-block-list">
+<li>Android 13 或更新版本</li>
+
+
+
+<li>64 位 ARM 处理器</li>
+
+
+
+<li>高通骁龙处理器，Adreno GPU 支持 Vulkan 1.3</li>
+
+
+
+<li>12GB 或更多内存</li>
+
+
+
+<li>推荐使用 Turnip GPU 驱动</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">官方主要测试设备为搭载骁龙 8 Gen 2、16GB 内存的 AYN Thor。</p>
+
+
+
+<p class="wp-block-paragraph">单看安卓平台，<strong>Peanuts Native 的系统版本门槛更低，对老款骁龙设备更友好；S2Arm 则明确支持联发科天玑处理器。</strong></p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>硬件要求</th><th>Peanuts Native</th><th>S2Arm</th></tr><tr><td>安卓系统</td><td>Android 13+</td><td>Android 14+</td></tr><tr><td>CPU 架构</td><td>ARM64</td><td>ARM64</td></tr><tr><td>高通骁龙</td><td>未限制具体型号</td><td>骁龙 8+ Gen 1 起</td></tr><tr><td>联发科天玑</td><td>实验性支持</td><td>天玑 9000 起</td></tr><tr><td>GPU</td><td>Adreno 为主</td><td>Adreno、Mali、Immortalis</td></tr><tr><td>内存</td><td>12GB 起，8GB 可尝试</td><td>官方未明确</td></tr><tr><td>图形接口</td><td>Vulkan 1.3+</td><td>Vulkan</td></tr><tr><td>自定义 GPU 驱动</td><td>支持，推荐 Turnip</td><td>官方未明确</td></tr><tr><td>双屏设备</td><td>非必需</td><td>非必需</td></tr><tr><td>电脑</td><td>非必需</td><td>需要，用于转换游戏</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">如何使用？</h2>
+
+
+
+<p class="wp-block-paragraph">整个过程都可以在安卓手机上完成：</p>
+
+
+
+<ol class="wp-block-list" start="1">
+<li>安装 Peanuts Native APK。</li>
+
+
+
+<li>导入自己 Switch 的密钥、固件以及游戏文件。</li>
+
+
+
+<li>选择游戏，点击 Build 进行转换。</li>
+
+
+
+<li>转换完成后，即可运行游戏。</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">根据开发者的测试，在 AYN Thor 上，大多数游戏的首次转换需要 5～40 分钟。</p>
+
+
+
+<p class="wp-block-paragraph">Peanuts Native 还支持游戏 MOD、金手指、amiibo、存档管理，以及部分游戏的局域网联机。</p>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://github.com/igawa6/peanuts-native/" rel="noopener" target="_blank">GitHub</a></li>
+
+
+
+<li><a href="https://d.appinn.com/peanuts-native/" rel="noopener" target="_blank">搬运</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Peanuts Native 免费、开源，不提供游戏、密钥以及 Switch 固件，需要用户自行准备。</p>
+
+
+
+<h2 class="wp-block-heading">实际兼容性如何？</h2>
+
+
+
+<p class="wp-block-paragraph">从 Peanuts Native 的 GitHub Issues 查看，目前仍有一些问题：</p>
+
+
+
+<ul class="wp-block-list">
+<li>部分大型游戏在转换时会因内存不足而失败。</li>
+
+
+
+<li>Mali GPU 可能出现黑屏、崩溃。</li>
+
+
+
+<li>部分塞尔达游戏存在显示异常、崩溃等问题。</li>
+
+
+
+<li>即使是官方主要测试的 16GB 内存掌机，也有个别游戏构建失败的反馈。</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">双屏辅助</h2>
+
+
+
+<p class="wp-block-paragraph">Peanuts Native 还有一个特色功能：<a href="https://github.com/igawa6/eden-duo-companions" rel="noopener" target="_blank">Eden Duo Companions</a>，可以为原本只有一个屏幕的 Switch 游戏增加一个实时、可触摸操作的辅助界面。 有点任天堂 NDS、3DS 的感觉。 </p>
+
+
+
+<p class="wp-block-paragraph">比如： </p>
+
+
+
+<ul class="wp-block-list">
+<li>《塞尔达传说》：实时查看地图、角色位置等信息。</li>
+
+
+
+<li>《女神异闻录 5 皇家版》：查看敌人属性、队伍状态，直接触屏使用道具、更换装备。</li>
+
+
+
+<li>《密特罗德：生存恐惧》：实时显示地图、道具位置以及收集进度。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">这些信息直接来自正在运行的游戏，并随着游戏进程实时更新。 目前，Eden Duo Companions 已提供 46 个辅助屏幕插件。除了双屏安卓掌机，普通单屏手机、平板电脑、折叠屏手机也可以使用，将游戏画面与辅助界面同时显示在一块屏幕上。 </p>
+
+
+
+<p class="wp-block-paragraph">在 Peanuts Native 的 Settings → Screens → Dual-screen companions 中，即可下载安装这些插件，无需另外安装 Eden Duo 模拟器。</p>
+
+
+
+<h2 class="wp-block-heading">Peanuts Native 支持的 153 款 Switch 游戏</h2>
+
+
+
+<p class="wp-block-paragraph">✓ 表示支持 Eden Duo Companions 游戏辅助屏幕，— 表示暂无对应插件。</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>游戏名称</th><th>支持版本</th><th>双屏辅助</th></tr></thead><tbody><tr><td>十三机兵防卫圈</td><td>1.10</td><td>—</td></tr><tr><td>高级战争 1+2：重启训练营</td><td>1.0.0</td><td>—</td></tr><tr><td>AI：梦境档案 涅槃肇始</td><td>1.0.2</td><td>—</td></tr><tr><td>集合啦！动物森友会</td><td>3.0.3</td><td>✓</td></tr><tr><td>神之天平</td><td>1.1.0</td><td>—</td></tr><tr><td>异界锁链</td><td>1.0.1</td><td>—</td></tr><tr><td>BALL x PIT</td><td>1.293, 1.308</td><td>—</td></tr><tr><td>蝙蝠侠：阿卡姆骑士</td><td>1.0.5</td><td>—</td></tr><tr><td>战场兄弟</td><td>1.14.0</td><td>—</td></tr><tr><td>猎天使魔女</td><td>1.1</td><td>—</td></tr><tr><td>猎天使魔女 2</td><td>1.2</td><td>—</td></tr><tr><td>猎天使魔女 3</td><td>1.2.0</td><td>—</td></tr><tr><td>布鲁伊：电子游戏</td><td>1.0.13</td><td>—</td></tr><tr><td>武装原型</td><td>1.1.3167</td><td>—</td></tr><tr><td>前进！奇诺比奥队长</td><td>1.4.2</td><td>—</td></tr><tr><td>足球小将 2：世界战士</td><td>1.0.6</td><td>—</td></tr><tr><td>足球小将：新秀崛起</td><td>1048576</td><td>—</td></tr><tr><td>恶魔城：贝尔蒙特的诅咒</td><td>1.1.0</td><td>✓</td></tr><tr><td>宿命残响</td><td>1.41</td><td>✓</td></tr><tr><td>古惑狼三部曲</td><td>1.0.0</td><td>—</td></tr><tr><td>古惑狼赛车：氮气加速</td><td>1.0.15</td><td>✓</td></tr><tr><td>最终幻想 7：核心危机 重聚</td><td>1.0.0</td><td>—</td></tr><tr><td>咩咩启示录</td><td>1.5.28</td><td>✓</td></tr><tr><td>潜水员戴夫</td><td>1.0.6.1267</td><td>✓</td></tr><tr><td>死亡细胞</td><td>1.25.0</td><td>—</td></tr><tr><td>死或生：沙滩排球 3 绯红</td><td>1.0.6</td><td>—</td></tr><tr><td>鬼灭之刃：火之神血风谭 2</td><td>1.80</td><td>—</td></tr><tr><td>暗黑破坏神 3：永恒收藏版</td><td>2.7.7.92380</td><td>✓</td></tr><tr><td>数码宝贝物语：时空异客</td><td>1.2.2</td><td>✓</td></tr><tr><td>超英派遣中心</td><td>1.0.19657</td><td>—</td></tr><tr><td>大金刚归来 HD</td><td>1.1.0</td><td>—</td></tr><tr><td>双截龙再临</td><td>1.0.0, N1.10</td><td>—</td></tr><tr><td>龙珠斗士 Z</td><td>1.0.0</td><td>—</td></tr><tr><td>龙珠 Z：卡卡罗特 + 新力量觉醒套装</td><td>1.70</td><td>—</td></tr><tr><td>龙珠：电光炸裂！ZERO</td><td>1.0.0, 2.0.76</td><td>—</td></tr><tr><td>勇者斗恶龙 3 HD-2D 重制版</td><td>1.1.2</td><td>✓</td></tr><tr><td>勇者斗恶龙 7 重制版</td><td>1.0.0, 1.1.0, 1.2.0</td><td>—</td></tr><tr><td>勇者斗恶龙 11 S</td><td>1.0.4</td><td>—</td></tr><tr><td>EA Sports FC 27</td><td>1.8d.6523, 1.8d.f570</td><td>—</td></tr><tr><td>欧罗巴</td><td>1.4.0</td><td>—</td></tr><tr><td>幻想曲：新维度</td><td>1.0.0, 1.0.2</td><td>—</td></tr><tr><td>幻想生活 i：转圈圈的龙和偷取时间的少女</td><td>1.5.0, 2.2.0</td><td>—</td></tr><tr><td>最终幻想：像素重制版</td><td>1.2.0</td><td>—</td></tr><tr><td>最终幻想：共鸣</td><td>1.0.1</td><td>✓</td></tr><tr><td>最终幻想：共鸣（亚洲版）</td><td>1.0.1</td><td>—</td></tr><tr><td>最终幻想 12：黄道年代</td><td>1.1.0</td><td>—</td></tr><tr><td>火焰纹章 Engage</td><td>2.0.0</td><td>✓</td></tr><tr><td>火焰纹章：风花雪月</td><td>1.2.0</td><td>✓</td></tr><tr><td>格林魔书 OnceMore</td><td>1.0.0</td><td>—</td></tr><tr><td>哈迪斯</td><td>1.0.38233</td><td>—</td></tr><tr><td>哈迪斯 2</td><td>0.0.126424, 1.0.141667</td><td>—</td></tr><tr><td>霍格沃茨之遗</td><td>1.0.5</td><td>—</td></tr><tr><td>空洞骑士</td><td>1.5.12620</td><td>—</td></tr><tr><td>空洞骑士：丝之歌</td><td>1.0.30000</td><td>—</td></tr><tr><td>塞尔达无双：灾厄启示录</td><td>1.3.0</td><td>—</td></tr><tr><td>K-Pop Rising：闪耀梦想</td><td>1.0.6962</td><td>—</td></tr><tr><td>星之卡比：探索发现</td><td>1.1.0</td><td>—</td></tr><tr><td>星之卡比：新星同盟</td><td>4.0.0a</td><td>—</td></tr><tr><td>星之卡比 Wii 豪华版</td><td>1.0.0</td><td>✓</td></tr><tr><td>乐高 2K 竞速</td><td>1.17</td><td>—</td></tr><tr><td>乐高城市：卧底风云</td><td>1.0.3</td><td>—</td></tr><tr><td>乐高漫威超级英雄</td><td>1.0.1</td><td>—</td></tr><tr><td>路易吉洋馆 3</td><td>1.4.0</td><td>—</td></tr><tr><td>马力欧与路易吉 RPG：兄弟齐航！</td><td>1.0.1</td><td>✓</td></tr><tr><td>马力欧卡丁车 8 豪华版</td><td>4.0.0, 4.0.1</td><td>✓</td></tr><tr><td>超侦探事件簿：雾雨谜宫</td><td>1.4.0</td><td>—</td></tr><tr><td>洛克人 11</td><td>1.0.1</td><td>—</td></tr><tr><td>流星洛克人 经典合集</td><td>1.0.1</td><td>—</td></tr><tr><td>密特罗德：生存恐惧</td><td>2.1.0</td><td>✓</td></tr><tr><td>密特罗德 究极 复刻版</td><td>1.0.0</td><td>✓</td></tr><tr><td>恐龙战队：丽塔的倒带</td><td>1.0.7</td><td>—</td></tr><tr><td>挖洞鼠米娜</td><td>1.0.0</td><td>—</td></tr><tr><td>我的世界：地下城 2</td><td>1.1.3.0</td><td>—</td></tr><tr><td>怪物圣所</td><td>2.1.0</td><td>✓</td></tr><tr><td>世界摩托大奖赛 25</td><td>1.0.4</td><td>—</td></tr><tr><td>沙石镇时光</td><td>1.4.2.0</td><td>✓</td></tr><tr><td>火影忍者×博人传：究极忍者风暴 羁绊</td><td>1.70</td><td>—</td></tr><tr><td>火影忍者×博人传：究极忍者风暴 羁绊（美版）</td><td>1.70</td><td>—</td></tr><tr><td>New 宝可梦随乐拍</td><td>v0</td><td>—</td></tr><tr><td>尼尔：机械纪元 年度版（亚洲版）</td><td>1.0.3</td><td>—</td></tr><tr><td>英雄不再 3</td><td>1.1.1</td><td>—</td></tr><tr><td>歧路旅人</td><td>1.0.5</td><td>—</td></tr><tr><td>歧路旅人 0</td><td>1.0.5</td><td>✓</td></tr><tr><td>歧路旅人 2</td><td>1.1.1</td><td>—</td></tr><tr><td>大神 绝景版</td><td>1.0.0</td><td>—</td></tr><tr><td>海贼王：时光旅诗 豪华版</td><td>1.0.0</td><td>—</td></tr><tr><td>海贼无双 4</td><td>1.0.0, 1.8.7</td><td>—</td></tr><tr><td>奥日与精灵意志</td><td>1.2.1</td><td>—</td></tr><tr><td>纸片马力欧：千年之门</td><td>1.0.1</td><td>—</td></tr><tr><td>胡椒研磨机</td><td>1.0.4</td><td>—</td></tr><tr><td>女神异闻录 5 皇家版</td><td>1.0.2</td><td>✓</td></tr><tr><td>PICROSS S（数织）</td><td>1.6.2</td><td>—</td></tr><tr><td>PICROSS S 世嘉经典版</td><td>1.1.0</td><td>—</td></tr><tr><td>PICROSS S2</td><td>1.5.3</td><td>—</td></tr><tr><td>PICROSS S3</td><td>1.5.3</td><td>—</td></tr><tr><td>PICROSS S4</td><td>1.4.2</td><td>—</td></tr><tr><td>PICROSS S5</td><td>1.3.2</td><td>—</td></tr><tr><td>PICROSS S6</td><td>1.3.0</td><td>—</td></tr><tr><td>PICROSS S7</td><td>1.2.0</td><td>—</td></tr><tr><td>PICROSS S8</td><td>1.0.0</td><td>—</td></tr><tr><td>PICROSS S9</td><td>1.0.0</td><td>—</td></tr><tr><td>宝可梦 晶灿钻石</td><td>1.3.0</td><td>✓</td></tr><tr><td>宝可梦传说：阿尔宙斯</td><td>1.1.1</td><td>✓</td></tr><tr><td>宝可梦传说：Z-A</td><td>2.0.2</td><td>✓</td></tr><tr><td>宝可梦不可思议迷宫：救助队 DX</td><td>1.0.0</td><td>✓</td></tr><tr><td>宝可梦 朱</td><td>4.0.0</td><td>—</td></tr><tr><td>宝可梦 盾</td><td>1.3.2</td><td>✓</td></tr><tr><td>宝可梦 明亮珍珠</td><td>1.3.0</td><td>✓</td></tr><tr><td>宝可梦 剑</td><td>1.3.2</td><td>✓</td></tr><tr><td>宝可梦 紫</td><td>4.0.0</td><td>—</td></tr><tr><td>宝可梦 Let&#8217;s Go！伊布</td><td>1.0.2</td><td>—</td></tr><tr><td>宝可梦 Let&#8217;s Go！皮卡丘</td><td>1.0.2</td><td>—</td></tr><tr><td>生化危机 4</td><td>131072</td><td>✓</td></tr><tr><td>生化危机 6</td><td>2.0.0</td><td>—</td></tr><tr><td>星之海</td><td>1.0.45861, 2.0.59001, 3.0.60151</td><td>—</td></tr><tr><td>真女神转生 5：复仇</td><td>1.0.3</td><td>—</td></tr><tr><td>间谍过家家：日记大作战</td><td>1.0.1</td><td>—</td></tr><tr><td>星之海洋：第二个故事 R</td><td>1.1.0</td><td>✓</td></tr><tr><td>命运石之门 RE:BOOT</td><td>1.0.3, 1.0.4</td><td>—</td></tr><tr><td>牧场物语：来吧！风之繁华集市</td><td>v655360</td><td>—</td></tr><tr><td>迷失</td><td>1.0.0</td><td>—</td></tr><tr><td>超级马力欧 3D 世界 + 狂怒世界</td><td>1.2.2</td><td>—</td></tr><tr><td>超级马力欧兄弟：惊奇</td><td>1.2.1</td><td>✓</td></tr><tr><td>超级马力欧：奥德赛</td><td>1.4.1</td><td>✓</td></tr><tr><td>超级马力欧 RPG</td><td>1.0.1</td><td>—</td></tr><tr><td>任天堂明星大乱斗 特别版</td><td>13.0.5</td><td>—</td></tr><tr><td>俄罗斯方块效应：连接</td><td>2.0.2.2</td><td>—</td></tr><tr><td>以撒的结合：胎衣+</td><td>1.7.9b</td><td>✓</td></tr><tr><td>死亡之屋 2：重制版</td><td>1.0.0, 1.0.2</td><td>—</td></tr><tr><td>死亡之屋：重制版</td><td>1.0.0, 1.1.0</td><td>—</td></tr><tr><td>百日战纪：最终防卫学园</td><td>1.2.1</td><td>—</td></tr><tr><td>英雄传说：黎之轨迹 2</td><td>1.0.0</td><td>—</td></tr><tr><td>塞尔达传说：旷野之息</td><td>1.6.0, 1.9.0</td><td>✓</td></tr><tr><td>塞尔达传说：智慧的再现</td><td>1.1.0</td><td>✓</td></tr><tr><td>塞尔达传说：织梦岛</td><td>1.1.0</td><td>✓</td></tr><tr><td>塞尔达传说：御天之剑 HD</td><td>1.0.1</td><td>✓</td></tr><tr><td>塞尔达传说：王国之泪</td><td>1.4.3</td><td>✓</td></tr><tr><td>巫师 3：狂猎 完全版</td><td>4.04b</td><td>—</td></tr><tr><td>抢七：ATP 与 WTA 官方网球游戏</td><td>1.5.0</td><td>—</td></tr><tr><td>朋友聚会：梦想生活</td><td>1.0.4</td><td>—</td></tr><tr><td>空之轨迹 the 1st</td><td>1.0.7, 1.0.8</td><td>—</td></tr><tr><td>空之轨迹 the 2nd</td><td>1.0.3</td><td>—</td></tr><tr><td>三角战略</td><td>1.1.1</td><td>—</td></tr><tr><td>圣兽之王</td><td>1.05</td><td>—</td></tr><tr><td>无题大鹅模拟</td><td>458752</td><td>—</td></tr><tr><td>取景器</td><td>1.0.0</td><td>—</td></tr><tr><td>分享同乐！瓦力欧制造</td><td>1.0.0</td><td>—</td></tr><tr><td>异度神剑 2</td><td>2.1.0</td><td>—</td></tr><tr><td>异度神剑 3</td><td>2.2.1</td><td>✓</td></tr><tr><td>异度神剑 X 终极版</td><td>1.0.2</td><td>✓</td></tr><tr><td>异度神剑 终极版</td><td>1.1.2</td><td>—</td></tr><tr><td>夜、点灯</td><td>本体（v0）</td><td>✓</td></tr><tr><td>耀西的手工世界</td><td>1.0.1</td><td>—</td></tr></tbody></table></figure>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/peanuts-native/</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/taobao-pc-ai-mcp/" rel="bookmark" title="Permanent Link: 淘宝桌面版的 AI 功能（MCP），真的什么都能干吗？">淘宝桌面版的 AI 功能（MCP），真的什么都能干吗？</a></li><li><a href="https://www.appinn.com/10-addons-android-firefox/" rel="bookmark" title="Permanent Link: 10 款有用的 Android 版本 Firefox 扩展">10 款有用的 Android 版本 Firefox 扩展</a></li><li><a href="https://www.appinn.com/command-conquer-generals-zero-hour-native-mac-ios-ipad/" rel="bookmark" title="Permanent Link: [已开源]将《命令与征服：将军：零点行动》原生移植到 macOS、iPhone、iPad">[已开源]将《命令与征服：将军：零点行动》原生移植到 macOS、iPhone、iPad</a></li><li><a href="https://www.appinn.com/windows-11-new-native-search/" rel="bookmark" title="Permanent Link: 全新 Windows 11 系统搜索：速度快、不卡顿、内存占用低，用了都说好">全新 Windows 11 系统搜索：速度快、不卡顿、内存占用低，用了都说好</a></li><li><a href="https://www.appinn.com/roguecleaner/" rel="bookmark" title="Permanent Link: 流氓软件克星：右键菜单、自启动、计划任务、服务、浏览器插件、文件关联残留">流氓软件克星：右键菜单、自启动、计划任务、服务、浏览器插件、文件关联残留</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/peanuts-native/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/peanuts-native/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 07:50:50 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 07:50:50 +0000</pubDate>
+</item>
+<item>
+<title>OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了</title>
+<link>https://www.appinn.com/openssh-post-quantum-mldsa87/</link>
+<guid>https://www.appinn.com/openssh-post-quantum-mldsa87/</guid>
+<content:encoded><![CDATA[
+<div> OpenSSH、ML-DSA-87、后量子签名、混合签名、SSH密钥迁移<br><br>总结:①OpenSSH新增ML-DSA-87+ECDSA P-384混合签名/证书，用于身份认证。②ssh-keygen -t mldsa87-p384可生成；较旧方案更强但体积更大，双签均须通过；87源自8×7参数。③ML-DSA用于HTTPS、软件更新、Git、区块链等；未默认启用，暂无需换钥，ssh -Q key检查。④Ubuntu LTS普及及默认需久，需两端支持；新旧钥可共存，逐步迁移。 <div>
+<p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">后量子算法的普及，终于动起来了。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了 18" class="wp-image-61382" src="https://www.appinn.com/wp-content/uploads/2026/12/OpenSSH-E5908EE9878FE5AD90E5AF86E992A5E58D87E7BAA7.jpg" title="OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了 18" /></figure>
+
+
+
+<p class="wp-block-paragraph">12 月 5 日，<strong>OpenSSH</strong> 在最近的开发版本<a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" rel="noopener" target="_blank">代码提交</a>中新增了一种更高安全等级的后量子混合数字签名算法：<strong>ML-DSA-87 + ECDSA P-384</strong>，以及对应的 SSH 证书类型。</p>
+
+
+
+<p class="wp-block-paragraph">前几天，青小蛙刚刚介绍了如何在 <a href="https://www.appinn.com/macos-ssh-post-quantum-cryptography/">macOS</a>、<a href="https://www.appinn.com/windows-ssh-post-quantum-cryptography/">Windows</a> 中为 SSH 连接启用后量子加密。不过那次升级的是密钥交换算法，而这次，轮到 SSH 身份认证密钥本身了。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了 19" class="wp-image-61379" src="https://www.appinn.com/wp-content/uploads/2026/12/SSHE4B889E98193E998B2E7BABFE4BFA1E681AFE59BBE.avif" title="OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了 19" /></figure>
+
+
+
+<h2 class="wp-block-heading">SSH 的三道安全防线</h2>
+
+
+
+<p class="wp-block-paragraph">为了防止陌生人连接服务器，SSH 拥有三道安全机制把关：</p>
+
+
+
+<ul class="wp-block-list">
+<li>用户身份认证：防止<strong>有人冒充你</strong>登录服务器。</li>
+
+
+
+<li>密钥交换：安全地协商通信所需的密钥，防止通信内容被泄漏。</li>
+
+
+
+<li>服务器身份认证：再次防止<strong>有人冒充你</strong>的服务器。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">前面提到的为 <a href="https://www.appinn.com/windows-ssh-post-quantum-cryptography/">Windows 与 macOS  的 SSH 连接启用后量子加密</a>，解决的是密钥交换这道防线。</p>
+
+
+
+<p class="wp-block-paragraph">而这次新增的 ML-DSA 后量子签名算法，则用户更新身份认证。</p>
+
+
+
+<p class="wp-block-paragraph">对于普通用户来说，最直观的变化就是，以前我们使用下面的命令生成 SSH 密钥：</p>
+
+
+
+<p class="wp-block-paragraph"><code>ssh-keygen -t ed25519</code></p>
+
+
+
+<p class="wp-block-paragraph">未来，可以使用：</p>
+
+
+
+<p class="wp-block-paragraph"><code>ssh-keygen -t mldsa87-p384</code></p>
+
+
+
+<p class="wp-block-paragraph">这样生成的 SSH 密钥，就具备了后量子混合签名能力。</p>
+
+
+
+<h2 class="wp-block-heading">OpenSSH 新算法多久才能进入 Ubuntu LTS？</h2>
+
+
+
+<p class="wp-block-paragraph">新 OpenSSH 版本正式进入 Ubuntu 等发行版本，一般情况下需要一段时间，从历史上来看，都要好几个月时间：</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>算法</th><th>OpenSSH 支持时间</th><th>Ubuntu LTS</th><th>等待时间</th></tr></thead><tbody><tr><td>Ed25519</td><td>2014.01</td><td>14.04</td><td>███ 3 个月</td></tr><tr><td>sntrup761</td><td>2021.03</td><td>22.04</td><td>█████████████ 13 个月</td></tr><tr><td>ML-KEM-768</td><td>2024.09</td><td>26.04</td><td>███████████████████ 19 个月</td></tr><tr><td>ML-DSA-87</td><td>尚未正式发布</td><td>预计 28.04</td><td>待定</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">而从支持到默认使用，可能需要更长的时间。</p>
+
+
+
+<p class="wp-block-paragraph">比如 Ed25519，2014 年 1 月获得 OpenSSH 支持，直到 2023 年 10 月才成为 ssh-keygen 默认生成的密钥类型，前后相隔近 10 年。</p>
+
+
+
+<h2 class="wp-block-heading">更强的后量子算法</h2>
+
+
+
+<p class="wp-block-paragraph">实际上，在这次更新之前，OpenSSH 的开发代码中就已经加入了另一种后量子混合签名算法：ML-DSA-44 + Ed25519。</p>
+
+
+
+<p class="wp-block-paragraph">两者的区别如下：</p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th></th><th>此前的方案</th><th>新方案</th></tr><tr><td>后量子算法</td><td>ML-DSA-44</td><td>ML-DSA-87</td></tr><tr><td>传统算法</td><td>Ed25519</td><td>ECDSA P-384</td></tr><tr><td>NIST 后量子安全等级</td><td>2</td><td>5</td></tr><tr><td>传统部分安全强度</td><td>约 128 位</td><td>约 192 位</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">新方案同时提高了传统算法和后量子算法的安全强度，代价是公钥和签名的体积也变大了。</p>
+
+
+
+<p class="wp-block-paragraph">所谓混合签名，就是同时使用两种算法进行签名，验证时两种签名都必须通过。</p>
+
+
+
+<p class="wp-block-paragraph">即使未来其中一种算法被破解，另一种算法仍然可以提供保护。</p>
+
+
+
+<p class="wp-block-paragraph">P.S. 有一个有趣的网站，叫 <a href="https://ecdlp.live/?utm_source=appinn.com" rel="noopener" target="_blank">ECDLP</a>，<strong>是一个公开的椭圆曲线密码破解挑战平台</strong>，列出了当前加密算法的破解时间，比如 ECDLP-36 只需要 0.26 毫秒即可破解，而 Ed25519（SSH）需要 2.7 万亿亿年才能破解。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了 20" class="wp-image-61380" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-07-at-12.13.16-PM402x.avif" title="OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了 20" /></figure>
+
+
+
+<p class="wp-block-paragraph">但注意，这些时间是每日更新的，说不定哪天就变化了 <img alt="😂" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png" style="height: 1em;" /></p>
+
+
+
+<h2 class="wp-block-heading">有趣的算法命名 &amp;&amp; 黎曼猜想</h2>
+
+
+
+<p class="wp-block-paragraph">青小蛙一直比较好奇，这些密码学算法后面奇奇怪怪的数字，究竟是怎么来的？</p>
+
+
+
+<p class="wp-block-paragraph">比如 ML-DSA-87，为什么是 87？为什么不是 88？</p>
+
+
+
+<p class="wp-block-paragraph">ML-DSA 的全称是 Module-Lattice-Based Digital Signature Algorithm，即基于模格的数字签名算法。它的前身叫 Dilithium，后来由美国国家标准与技术研究院（NIST）标准化。</p>
+
+
+
+<p class="wp-block-paragraph">ML-DSA 一共有三个规格：</p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>算法</th><th>内部矩阵维度</th><th>NIST 安全等级</th></tr><tr><td>ML-DSA-44</td><td>4 × 4</td><td>2</td></tr><tr><td>ML-DSA-65</td><td>6 × 5</td><td>3</td></tr><tr><td>ML-DSA-87</td><td>8 × 7</td><td>5</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">没想到吧，87 居然是两个矩阵维度参数拼在一起。</p>
+
+
+
+<p class="wp-block-paragraph">而其他常见密码学算法的命名，也各有各的规律：</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><th>算法</th><th>数字的含义</th></tr><tr><td>ML-KEM-768</td><td>内部参数 3 × 256</td></tr><tr><td>ECDSA P-384</td><td>384 位素数域</td></tr><tr><td>RSA-4096</td><td>4096 位模数</td></tr><tr><td>AES-256</td><td>256 位密钥</td></tr><tr><td>SHA-256</td><td>256 位哈希输出</td></tr><tr><td>ChaCha20</td><td>20 轮运算</td></tr><tr><td>X25519</td><td>使用素数 2²⁵⁵ − 19</td></tr><tr><td>Ed25519</td><td>同样使用素数 2²⁵⁵ − 19</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">不过，上面这些算法中，RSA、ECDSA、Ed25519、ML-KEM、ML-DSA 等都涉及素数，只是利用素数的方式各不相同。</p>
+
+
+
+<p class="wp-block-paragraph">这就不得不提最近备受关注的<strong>黎曼猜想（Riemann Hypothesis）</strong>，这个由德国数学家黎曼于 1859 年提出的数学难题，研究的正是素数分布背后的规律。</p>
+
+
+
+<p class="wp-block-paragraph">你看，这一切，都连起来了。</p>
+
+
+
+<h2 class="wp-block-heading">除了 SSH，还能用在哪里？</h2>
+
+
+
+<p class="wp-block-paragraph">ML-DSA 是一种数字签名算法，它的应用范围远不止 SSH。</p>
+
+
+
+<p class="wp-block-paragraph">比如：</p>
+
+
+
+<ul class="wp-block-list">
+<li>HTTPS 网站证书</li>
+
+
+
+<li>软件安装包签名</li>
+
+
+
+<li>Windows 驱动程序签名</li>
+
+
+
+<li>UEFI 安全启动</li>
+
+
+
+<li>手机系统更新</li>
+
+
+
+<li>PDF 电子签名</li>
+
+
+
+<li>Git 提交签名</li>
+
+
+
+<li>区块链交易签名</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">这些我们每天都在使用的技术，都在不同程度上依赖数字签名。</p>
+
+
+
+<h2 class="wp-block-heading">现在需要更换 SSH 密钥吗？</h2>
+
+
+
+<p class="wp-block-paragraph">暂时不用。</p>
+
+
+
+<p class="wp-block-paragraph">OpenSSH 开发者在本次代码提交中明确提到，新算法尚未默认启用（Not yet enabled by default）。</p>
+
+
+
+<p class="wp-block-paragraph">如果你想看看自己的 OpenSSH 是否已经支持后量子签名算法，可以在 macOS、Linux 中运行：</p>
+
+
+
+<p class="wp-block-paragraph"><code>ssh -Q key | grep mldsa</code></p>
+
+
+
+<p class="wp-block-paragraph">Windows PowerShell 用户可以运行：</p>
+
+
+
+<p class="wp-block-paragraph"><code>ssh -Q key | Select-String mldsa</code></p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了 21" class="wp-image-61381" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-07-at-12.21.42-PM402x.avif" title="OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了 21" /></figure>
+
+
+
+<p class="wp-block-paragraph">目前为止，使用后量子签名算法的密钥，是安全的。</p>
+
+
+
+<h2 class="wp-block-heading">后量子 SSH 的普及，可能还需要很长时间</h2>
+
+
+
+<p class="wp-block-paragraph">需要注意的是，无论是后量子密钥交换，还是后量子数字签名，都需要 SSH 客户端与服务器端共同支持。</p>
+
+
+
+<p class="wp-block-paragraph">客户端升级相对容易，但服务器端就比较麻烦了。</p>
+
+
+
+<p class="wp-block-paragraph">目前，大量 Linux 服务器使用 Ubuntu LTS、Debian 等长期支持或稳定版本。这些操作系统通常不会轻易升级 OpenSSH 的大版本，而是通过回移安全补丁来修复漏洞。</p>
+
+
+
+<p class="wp-block-paragraph">青小蛙曾尝试在 Ubuntu 中升级 OpenSSH，最终结果是重装升级 Ubuntu&#8230;很不划算 <img alt="😂" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png" style="height: 1em;" /></p>
+
+
+
+<p class="wp-block-paragraph">好在，新旧 SSH 密钥可以共存，用户可以逐步完成迁移，无须一次性更换所有设备的密钥。</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/windows-ssh-post-quantum-cryptography/" rel="bookmark" title="Permanent Link: 向 PQC 迁移：一行配置，为 Windows 的 SSH 连接启用后量子加密">向 PQC 迁移：一行配置，为 Windows 的 SSH 连接启用后量子加密</a></li><li><a href="https://www.appinn.com/file-browser-quantum/" rel="bookmark" title="Permanent Link: 15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum">15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum</a></li><li><a href="https://www.appinn.com/macos-ssh-post-quantum-cryptography/" rel="bookmark" title="Permanent Link: 向 PQC 迁移：一行配置，为 macOS 的 SSH 连接启用后量子加密">向 PQC 迁移：一行配置，为 macOS 的 SSH 连接启用后量子加密</a></li><li><a href="https://www.appinn.com/openssh-sshole-cve-2026-123158/" rel="bookmark" title="Permanent Link: OpenSSH 爆出 10 年老漏洞：输入超长密码，就能绕过 SSH 登录验证｜CVE-2026-123158">OpenSSH 爆出 10 年老漏洞：输入超长密码，就能绕过 SSH 登录验证｜CVE-2026-123158</a></li><li><a href="https://www.appinn.com/firefox-quantum/" rel="bookmark" title="Permanent Link: Chrome 负责超越其他浏览器，Firefox 负责超越 Chrome">Chrome 负责超越其他浏览器，Firefox 负责超越 Chrome</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/openssh-post-quantum-mldsa87/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/openssh-post-quantum-mldsa87/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 05:00:15 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 05:00:15 +0000</pubDate>
+</item>
+<item>
+<title>发现频道：10款大家发现的好评软件[2026年第49期]</title>
+<link>https://www.appinn.com/faxian-top10-2649/</link>
+<guid>https://www.appinn.com/faxian-top10-2649/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：跨生态传输 文件管理 Markdown编辑 桌面增强 本地生成
+<br><br>总结:1.nekodrop让Windows原生收发AirDrop并兼容安卓/华为/LocalSend；2.FileHub是Rust自托管HTTP文件管理器；3.MailX支持Win/mac/Linux多架构；4.Morz为Rust+Tauri Markdown编辑器，兼具所见即所得与双链；5.Perch给Chrome加Arc式自动收起侧边栏；6.城市制霸在线生成城市足迹地图；7.Hanakos Music为1.9MB Windows本地播放器，带3D封面墙和灵动岛；8.CopyCraft字帖工坊本地生成字帖并导出PDF/Word；9.Strata Files是Apple芯片Mac开源文件管理器；10.Magpie Pulse为macOS悬浮面板，查看AI订阅用量。 <div>
+<figure class="wp-block-image size-large"><img alt="发现频道：10款大家发现的好评软件[2026年第49期] 22" src="https://static3cdn.appinn.com/images/2026/01/Copy-of-appinn-homework-16.jpg" title="发现频道：10款大家发现的好评软件[2026年第49期] 22" /></figure>
+
+
+
+<p class="wp-block-paragraph">最近10日，来自<a href="https://meta.appinn.net/" rel="noreferrer noopener" target="_blank">小众软件论坛</a>的<a href="https://meta.appinn.net/c/faxian/10" rel="noreferrer noopener" target="_blank">发现频道</a>的热门排行榜，由系统自动生成，直接列出来：</p>
+
+
+
+<h3 class="wp-block-heading">1&#x20e3; nekodrop</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97558" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97558</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Windows</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网；同时打通安卓互传联盟、Google Quick Share、华为分享、LocalSend 与跨生态规则中继。</p>
+
+
+
+<h3 class="wp-block-heading">2&#x20e3; FileHub</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97302" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97302</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Linux、Windows、Android</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：Rust 开发的更好用的自托管 http 文件管理器</p>
+
+
+
+<h3 class="wp-block-heading">3&#x20e3; MailX</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97668" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97668</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Windows、macOS、Linux</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：支持平台：Windows（x64 / ARM64）、macOS（Apple Silicon / Intel，已通过 Apple Developer ID 公证）、Linux（x64 / ARM64，提供 AppImage / deb / rpm）</p>
+
+
+
+<h3 class="wp-block-heading">4&#x20e3; Morz</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97746" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97746</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Windows、macOS、Linux、Android、在线服务（Web 、 PWA）</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：一款基于 Rust + Tauri 开发的本地 Markdown 编辑器，兼顾 Typora 式所见即所得写作体验与 Obsidian 式双向链接和知识管理能力。</p>
+
+
+
+<h3 class="wp-block-heading">5&#x20e3; Perch</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97505" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97505</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Chrome 扩展（只在 macOS 上用过、Windows 没测过）、有简体中文界面</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：给 Chrome 加一个像 Arc 一样清爽的侧边栏，鼠标移走自动收起。</p>
+
+
+
+<h3 class="wp-block-heading">6&#x20e3; 城市制霸</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97345" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97345</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：在线服务</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：标记去过的中国城市，生成你的城市足迹地图</p>
+
+
+
+<h3 class="wp-block-heading">7&#x20e3; Hanakos Music（萤火虫之国音乐桌面端）</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97367" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97367</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Windows（Windows 10 、 11）、在线服务（网页版免安装直接体验 3D 封面墙）</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：一款基于 Tauri 2（Rust + WebView2）开发的 1.9MB 轻量 Windows 本地音乐播放器，主打 3D 鱼眼专辑封面墙与屏幕顶部常驻「气泡水灵动岛」。</p>
+
+
+
+<h3 class="wp-block-heading">8&#x20e3; CopyCraft 字帖工坊</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97483" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97483</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：Web（浏览器打开即用）、macOS（Apple Silicon 、 Intel）、Windows（安装包 、 免安装 zip）、Linux（AppImage 、 deb）</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：面向小朋友练字、学校教学与家庭练习的字帖生成器：内置 24 种字帖和课本同步模板，选好字体、字号和格子后可直接导出 PDF 或 Word，所有内容都在本地生成。</p>
+
+
+
+<h3 class="wp-block-heading">9&#x20e3; Strata Files</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97782" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97782</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：macOS26、仅 Apple 芯片。安装包已由 Apple 签名并公证。界面有简体中文</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：给 Apple 芯片 Mac 做的免费开源文件管理器。找文件、看文件夹体积、移动大量文件，都在这一个窗口里完成。</p>
+
+
+
+<h3 class="wp-block-heading"><img alt="🔟" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f51f.png" style="height: 1em;" /> Magpie Pulse</h3>
+
+
+
+<p class="wp-block-paragraph">链接：<a href="https://meta.appinn.net/t/97438" rel="noreferrer noopener" target="_blank">https://meta.appinn.net/t/97438</a></p>
+
+
+
+<p class="wp-block-paragraph">适用平台：以 macOS 为主、界面有简体中文。Windows 和 Linux 也提供实验版安装包。使用前需先运行 Magpie、并在 Magpie 里接入要查看的账号</p>
+
+
+
+<p class="wp-block-paragraph">一句话描述：给 Magpie 配的桌面悬浮面板，边写代码边看各个 AI 订阅的用量、重置倒计时和消耗速度。</p>
+
+
+
+<h2 class="wp-block-heading">上期回顾</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://www.appinn.com/faxian-top10-2648/">发现频道近10日热门排行榜[2026年第48期]</a></li>
+</ul>
+
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/appinn-2023-top-15-list-2/" rel="bookmark" title="Permanent Link: 小众软件 2023年度精选.2">小众软件 2023年度精选.2</a></li><li><a href="https://www.appinn.com/appinn-2023-top-15-list-1/" rel="bookmark" title="Permanent Link: 小众软件 2023 年度精选.1">小众软件 2023 年度精选.1</a></li><li><a href="https://www.appinn.com/faxian-327/" rel="bookmark" title="Permanent Link: 每日发现：即时翻译聊天、HDR 修图、兴趣社区、照片统一收集、聊天聚合等">每日发现：即时翻译聊天、HDR 修图、兴趣社区、照片统一收集、聊天聚合等</a></li><li><a href="https://www.appinn.com/faxian-201603/" rel="bookmark" title="Permanent Link: 每日发现：云收藏『勺子』、云算、硬盘女神、杰客等">每日发现：云收藏『勺子』、云算、硬盘女神、杰客等</a></li><li><a href="https://www.appinn.com/faxian-160227/" rel="bookmark" title="Permanent Link: 每日发现：大法媒体工具、Mac 高仿 Win、AHK 输入法自动切换、校园直播、Windows 版的 Alfred 等等">每日发现：大法媒体工具、Mac 高仿 Win、AHK 输入法自动切换、校园直播、Windows 版的 Alfred 等等</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/faxian-top10-2649/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/faxian-top10-2649/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 01:00:57 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 01:00:57 +0000</pubDate>
+</item>
+<item>
+<title>S2Arm – 在安卓手机上，原生运行 Switch 游戏</title>
+<link>https://www.appinn.com/s2arm/</link>
+<guid>https://www.appinn.com/s2arm/</guid>
+<content:encoded><![CDATA[
+<div> Unsupported <div>
+<p class="wp-block-paragraph"><strong>S2Arm</strong> 是一款免费、开源的 Switch 游戏自动移植工具，它可以帮你把 Switch 里的游戏，重新编译为 iOS、安卓游戏。@<a href="https://www.appinn.com/s2arm/">Appinn</a></p>
+
+
+
+<p class="wp-block-paragraph">注意：<strong>S2Arm</strong> 本身是一个启动器，游戏需要自己从 Switch 里提取。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="S2Arm &#8211; 在安卓手机上，原生运行 Switch 游戏 23" class="wp-image-61372" src="https://www.appinn.com/wp-content/uploads/2026/12/S2ArmE5AE89E58D93E6898BE69CBAE79585E78EA9SwitchE6B8B8E6888F.jpg" title="S2Arm &#8211; 在安卓手机上，原生运行 Switch 游戏 23" /></figure>
+
+
+
+<h2 class="wp-block-heading">原生运行 Switch 游戏</h2>
+
+
+
+<p class="wp-block-paragraph">与此前的工具类似：</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://www.appinn.com/totk-recomp/">TotK Recomp – 在 Windows 上原生运行《塞尔达传说：王国之泪》</a></li>
+
+
+
+<li><a href="https://www.appinn.com/totk-recomp-0-5-0/">《塞尔达传说：王国之泪》PC 原生版 TotK Recomp 0.5.0</a></li>
+
+
+
+<li><a href="https://www.appinn.com/hookshot/">Hookshot v2.3.2 – 《塞尔达传说：时之笛》重制版已能在 PC 原生运行</a></li>
+
+
+
+<li><a href="https://www.appinn.com/mkw-recomp/">mkw-recomp – 原生运行 Switch 2 游戏《马力欧赛车世界》</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">S2Arm 也是原生编译工具，它可以在电脑中提前改写游戏代码，让它直接在手机处理器上执行，并将 Switch 的图形调用转换为安卓上的 Vulkan 图形接口。</p>
+
+
+
+<h2 class="wp-block-heading">如何使用？</h2>
+
+
+
+<p class="wp-block-paragraph">你需要一台 Windows 或 Mac 电脑，以及自己准备的 Switch 游戏文件和密钥。</p>
+
+
+
+<ol class="wp-block-list" start="1">
+<li>在电脑上安装 S2Arm 启动器。</li>
+
+
+
+<li>在安卓手机上安装 S2Arm APK。</li>
+
+
+
+<li>在电脑上导入游戏，选择安卓平台，进行转换。</li>
+
+
+
+<li>通过数据线将游戏推送到手机。</li>
+
+
+
+<li>在手机上打开 S2Arm，选择游戏，开玩。</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">手机上只需要安装一个 S2Arm 应用，就能管理所有游戏。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="S2Arm &#8211; 在安卓手机上，原生运行 Switch 游戏 24" class="wp-image-61373" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-06-at-4.51.24-PM402x-scaled-1.avif" title="S2Arm &#8211; 在安卓手机上，原生运行 Switch 游戏 24" /></figure>
+
+
+
+<h2 class="wp-block-heading">对安卓手机有什么要求？</h2>
+
+
+
+<ul class="wp-block-list">
+<li>高通骁龙 8+ Gen 1 及以上</li>
+
+
+
+<li>联发科天玑 9000 及以上</li>
+
+
+
+<li>Android 14 及以上</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">另外，S2Arm 目前仅支持 64 位 Switch 游戏，部分早期的 32 位游戏无法运行。</p>
+
+
+
+<h2 class="wp-block-heading">游戏兼容性如何？</h2>
+
+
+
+<p class="wp-block-paragraph">S2Arm 开发者公布了一组测试数据：在已经完成普查的 211 款游戏中，符合统计条件的游戏首次出包并通过运行检验的成功率达到了 95.6%。</p>
+
+
+
+<p class="wp-block-paragraph">目前安卓版仍处于 Beta 阶段，存在画面异常、卡顿、闪退等问题，开发者正在快速迭代。</p>
+
+
+
+<p class="wp-block-paragraph">S2Arm 甚至已经开始尝试支持部分 Switch 2 游戏。</p>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<p class="wp-block-paragraph">S2Arm 完全免费、开源，采用 Apache-2.0 开源许可证，开发者也不接受任何捐赠。</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://s2arm.com" rel="noopener" target="_blank">官网</a> / <a href="https://github.com/jhaizhou-ops/S2Arm" rel="noopener" target="_blank">GitHub</a></li>
+
+
+
+<li><a href="https://d.appinn.com/s2arm/" rel="noopener" target="_blank">搬运</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">有性能不错的安卓手机，又有 Switch 游戏的同学，可以试试了。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/s2arm/</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/peanuts-native/" rel="bookmark" title="Permanent Link: Peanuts Native &#8211; 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏">Peanuts Native &#8211; 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/s2arm/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/s2arm/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Sun, 06 Dec 2026 08:56:32 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 08:56:32 +0000</pubDate>
+</item>
+
+<item>
 <title>抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能</title>
 <link>https://www.appinn.com/douyin-cli-47-to-9/</link>
 <guid>https://www.appinn.com/douyin-cli-47-to-9/</guid>
 <content:encoded><![CDATA[
-<div> BR标签。</think>关键词：抖音CLI、47条命令、9条命令、功能删减、AI Agent<br><br>总结:<br>1. 12月3日抖音开放平台推出官方CLI，让AI Agent能操作抖音账号，早期版本有47条命令。<br>2. 第二天1.0.12版本只剩9条公开命令，净少38条，搜索、上传投稿、评论和AI分身入口都没了。<br>3. 作者从官方CDN找到1.0.0到1.0.12共13个Mac安装包，核对SHA-256后在隔离环境逐版安装测试，全程未扫码登录。<br>4. 保留的9条命令包括查看自己作品、收藏、作品文本、扫码登录、登录状态、退出登录、检查更新和帮助。<br>5. 被删命令涵盖搜索、作品与投稿、评论、账号与历史记录、AI分身及自建Agent分身等大量功能。<br>6. 现在实际只能扫码登录后获取自己的作品，功能十分有限。 <div>
+<div> BR标签。关键词：抖音CLI、47条命令、9条命令、功能删减、AI Agent<br /><br />总结:<br />1. 12月3日抖音开放平台推出官方CLI，让AI Agent能操作抖音账号，早期版本有47条命令。<br />2. 第二天1.0.12版本只剩9条公开命令，净少38条，搜索、上传投稿、评论和AI分身入口都没了。<br />3. 作者从官方CDN找到1.0.0到1.0.12共13个Mac安装包，核对SHA-256后在隔离环境逐版安装测试，全程未扫码登录。<br />4. 保留的9条命令包括查看自己作品、收藏、作品文本、扫码登录、登录状态、退出登录、检查更新和帮助。<br />5. 被删命令涵盖搜索、作品与投稿、评论、账号与历史记录、AI分身及自建Agent分身等大量功能。<br />6. 现在实际只能扫码登录后获取自己的作品，功能十分有限。 <div>
 <p class="wp-block-paragraph">12 月 3 日，抖音开放平台宣布推出官方 CLI，让 AI Agent 能过操作你的抖音账号。</p>
 
 
@@ -318,23 +1674,22 @@ https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-ins
 <a href="https://www.appinn.com/douyin-cli-47-to-9/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/douyin-cli-47-to-9/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Sun, 06 Dec 2026 08:01:07 +0000</pubDate>
-<pubDate>Sun, 06 Dec 2026 08:01:07 +0000</pubDate>
 </item>
 <item>
 <title>AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节</title>
 <link>https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/</link>
 <guid>https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/</guid>
 <content:encoded><![CDATA[
-<div> /analysis<analysis>
-我们需要回答中文总结。需要先提取5个关键词，同一行输出，然后换行，用中文200字内总结包含所有要点，按顺序分要点输出，格式必须：关键词一行，然后 "<br><br>总结:"，然后要点。必须保留两个 <br> 在总结前。需要控制200字内。要总结文章内容：OpenAI/Anthropic联合声明测试未发布AI模型发现密码学弱点，底层数学一直存在；报告美国政府，促互联网升级加密；未公开具体算法/方法/时间，有传ECC P-256；影响银行支付通信软件汽车医疗加密货币；迁移截止提前2027上半年；普通用户无需多做什么，由企业升级；新后量子标准不受影响；比特币暴跌，转移未公开公钥新地址；AI开始产生新知识。关键词5个：AI、密码学弱点、加密升级、比特币、2027迁移。总结精简按要点顺序。注意200字内（中文字数）。要包含所有要点。可能用分号分要点。不要额外内容。必须"<br><br>总结:"保留两个br。关键词同一行。输出：
+<div> /analysis
+我们需要回答中文总结。需要先提取5个关键词，同一行输出，然后换行，用中文200字内总结包含所有要点，按顺序分要点输出，格式必须：关键词一行，然后 "<br /><br />总结:"，然后要点。必须保留两个 <br /> 在总结前。需要控制200字内。要总结文章内容：OpenAI/Anthropic联合声明测试未发布AI模型发现密码学弱点，底层数学一直存在；报告美国政府，促互联网升级加密；未公开具体算法/方法/时间，有传ECC P-256；影响银行支付通信软件汽车医疗加密货币；迁移截止提前2027上半年；普通用户无需多做什么，由企业升级；新后量子标准不受影响；比特币暴跌，转移未公开公钥新地址；AI开始产生新知识。关键词5个：AI、密码学弱点、加密升级、比特币、2027迁移。总结精简按要点顺序。注意200字内（中文字数）。要包含所有要点。可能用分号分要点。不要额外内容。必须"<br /><br />总结:"保留两个br。关键词同一行。输出：
 AI、密码学弱点、加密升级、比特币、2027迁移
-<br><br>总结:
+<br /><br />总结:
 1. OpenAI与Anthropic称测试未发布模型时发现底层密码学弱点，已报告美政府。
 2. 具体算法、方法和时间未公开，传涉及ECC P-256；新后量子标准不受影响。
 3. 银行、支付、通信、软件、汽车、医疗、加密货币等或受影响，迁移截止提前至2027上半年。
 4. 普通用户无需多操作，由银行和科技公司升级；比特币暴跌，交易所转向未公开公钥的新地址。
-需要数一下字数。关键词不计？总结部分要求200字内。上面大约140字？算：1条约43，2约34，3约50，4约45，总172。可以。但"包含所有要点，按顺序分要点输出" 已分4点。好。注意原文有"什么时候被影响"未知。可加"影响程度未知"在第2或3。字数需控制。可以更紧凑。最终只输出要求格式。要保留两个br。关键词同一行用顿号。完成。</think>AI、密码学弱点、加密升级、比特币、2027迁移
-<br><br>总结:
+需要数一下字数。关键词不计？总结部分要求200字内。上面大约140字？算：1条约43，2约34，3约50，4约45，总172。可以。但"包含所有要点，按顺序分要点输出" 已分4点。好。注意原文有"什么时候被影响"未知。可加"影响程度未知"在第2或3。字数需控制。可以更紧凑。最终只输出要求格式。要保留两个br。关键词同一行用顿号。完成。AI、密码学弱点、加密升级、比特币、2027迁移
+<br /><br />总结:
 1. OpenAI与Anthropic称测试未发布模型时发现底层数学密码学弱点，已报告美国政府。
 2. 具体算法、方法和时间未公开，传涉及ECC P-256；新后量子标准不受影响。
 3. 银行、支付、通信、软件、汽车、医疗、加密货币等或受影响，迁移截止提前至2027上半年。
@@ -683,9 +2038,7 @@ AI、密码学弱点、加密升级、比特币、2027迁移
 <a href="https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Sun, 06 Dec 2026 04:30:12 +0000</pubDate>
-<pubDate>Sun, 06 Dec 2026 04:30:12 +0000</pubDate>
 </item>
-
 <item>
 <title>Chrome 开始淘汰旧时代的 HTTPS 加密证书</title>
 <link>https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates/</link>
