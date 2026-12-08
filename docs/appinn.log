@@ -196,3 +196,18 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [S2Arm – 在安卓手机上，原生运行 Switch 游戏](https://www.appinn.com/s2arm/)
 append_entries: 6
 Finish: 2026-12-07 09:42:10.050402
+------------------------------------------------------
+Started: 2026-12-08 11:53:01.221002
+Existing_entries: 44
+Fetching from https://www.appinn.com/feed/
+Token length: 730
+Summarized using deepseek-v4.1-flash-1017
+Append: [FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复](https://www.appinn.com/ffmpeg-rce-2612/)
+Token length: 1040
+Summarized using deepseek-v4.1-flash-1017
+Append: [除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office](https://www.appinn.com/ulet-office/)
+Token length: 894
+Summarized using deepseek-v4.1-flash-1017
+Append: [TeamViewer 曝出 10 分漏洞，可远程执行代码，桌面版请更新到 15.84.7](https://www.appinn.com/teamviewer-cve-2026-125690/)
+append_entries: 3
+Finish: 2026-12-08 11:53:30.573540

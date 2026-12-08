@@ -5,16 +5,217 @@
 <link>https://www.searchenginejournal.com/</link>
 
 <item>
+<title>Google Announces December 2026 Spam Update via @sejournal, @martinibuster</title>
+<link>https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/</link>
+<guid>https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/</guid>
+<content:encoded><![CDATA[
+<div> <think>
+The user asked to summarize an article, but the article content wasn't actually included in the message — only a title fragment: "Google's December spam update comes with new guidance on why some ranking losses cannot be reversed. The post appeared first on ." There's no body text. I should note I don't have the full article. But the user wants a specific format.
+
+I should tell them the article body wasn't pasted, and ask for it — or provide a summary based on the title alone? Better to be honest: the message only contains the headline and a truncated "The post appeared first on ." line, likely from an RSS feed. I can't extract 5 keywords meaningfully beyond the title.
+
+Best approach: explain briefly in Chinese that the content is missing, and offer what can be inferred from the title, perhaps still following the format loosely but flagging it. Actually, I should just ask for the full text. But the user gave a strict format request. I could produce a tentative output based on the headline only, noting the limitation. Hmm — providing a summary that's essentially invented details would be bad (hallucination). I should say the body is missing and ask them to paste it.
+
+Let me answer in Chinese: 你只发了标题和一行被截断的"The post appeared first on ."，没有正文，无法提取关键词和总结。请粘贴正文。Then optionally offer what the title implies — but carefully, as inference: Google 12月垃圾内容更新附带新指引，说明部分排名下降无法恢复。
+
+I'll keep it concise. Format: I can't fulfill the format meaningfully, so just ask. Maybe I'll give a minimal output noting it's title-based only. I think just asking is cleanest, with a short note of what the title alone says.</think>你这条消息里只有标题和一行被截断的 “The post appeared first on .”这看起来是 RSS 摘要或抓取时丢失了正文。由于没有正文，我无法提取关键词，也无法做要点总结（否则只能凭空编造）。
+
+请把文章正文粘贴过来，我会按你要求的格式输出：5 个关键词放在同一行，然后输出 `<br><br>总结:`，再分要点写出 200 字以内的中文总结。
+
+另外，仅从标题能确定的信息是：Google 12 月垃圾内容更新伴随一份新说明，解释为何某些排名下降无法恢复。如果你只需要标题层面的概括，我也可以基于这一点写，但会明确标注“仅据标题推断”。 <div>
+<p>Google's December spam update comes with new guidance on why some ranking losses cannot be reversed.</p>
+<p>The post <a href="https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/">Google Announces December 2026 Spam Update</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 11:28:11 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 11:28:11 +0000</pubDate>
+</item>
+<item>
+<title>Google Ads To Pause Shopping Ads In Italy On December 16 via @sejournal, @brookeosmundson</title>
+<link>https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/</link>
+<guid>https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/</guid>
+<content:encoded><![CDATA[
+<div> <think>
+用户给了一段英文新闻摘要：Google will pause Shopping ads in Italy on December 16. See which placements are affected and what retailers can still run before Christmas. 还提到文章来自某个来源但来源被省略了。
+
+要求：
+1. 提取5个关键词（英文或中文？原文是英文，但用户用中文提问，关键词可以用中文）
+2. 同一行输出关键词
+3. 换行
+4. 200字内中文总结，包含所有要点，按顺序分要点
+5. 格式：关键词行 + <br><br>总结: + 分要点总结
+
+内容要点：
+- Google 将于12月16日暂停意大利的 Shopping ads
+- 受影响的是哪些 placements
+- 零售商在圣诞节前还能投放什么
+
+关键词可以是：Google、意大利、Shopping ads、暂停、零售商（或 placements/圣诞节）
+
+总结需要包含：暂停时间12月16日、地点意大利、措施暂停Shopping ads、说明受影响版位、零售商圣诞前可继续投放的内容。200字内。
+
+输出格式：一行关键词，然后<br><br>总结: 后面分要点。注意"输出时必须保留2个<br>"，即"<br><br>总结:"这个格式。可能在总结各要点之间用换行？要求按顺序分要点输出。可以写成：
+关键词1 关键词2...
+<br><br>总结:
+1. ...
+2. ...
+3. ...
+但要确保"总结:"前有2个<br>。分要点可以用1. 2. 3. 或 - 等。200字内。</think>Google 意大利 Shopping ads 暂停 零售商 圣诞节
+
+<br><br>总结:
+1. 谷歌将于12月16日暂停在意大利投放购物广告（Shopping ads）。
+2. 文章说明了受此次调整影响的广告版位。
+3. 同时介绍零售商在圣诞节前仍可继续投放的广告类型。 <div>
+<p>Google will pause Shopping ads in Italy on December 16. See which placements are affected and what retailers can still run before Christmas.</p>
+<p>The post <a href="https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/">Google Ads To Pause Shopping Ads In Italy On December 16</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 20:58:04 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 20:58:04 +0000</pubDate>
+</item>
+<item>
+<title>Forget Google Zero, The Real Threat Is Discover Zero</title>
+<link>https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/</link>
+<guid>https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/</guid>
+<content:encoded><![CDATA[
+<div> # 5个关键词
+以下是指令要求：5个关键词，同一行内输出；换行；中文200字内总结，包含所有要点，按顺序分要点输出；格式：'<br><br>总结:'，<br>必须保留2个且在'总结:'之前。
+
+需要基于用户给的这段文本总结。原文很短:
+"Discover traffic is diminishing in mature markets, and AI will take most of what's left. Treat it as bonus traffic and build reader loyalty instead.
+The post  appeared first on ."
+
+这是关于成熟市场中发现型流量（Discover traffic）下降，AI会拿走剩下的大部分流量。应该把它当作额外/奖励流量，转而建立读者忠诚度。
+
+提取5个关键词：Discover流量、成熟市场、AI、奖励流量、读者忠诚度。
+
+总结200字内，分要点，按顺序。要点：
+1. 成熟市场中 Discover 流量持续减少；
+2. AI 将占据剩余流量的大部分；
+3. 应把 Discover 流量视为额外（bonus）流量；
+4. 重点转向建立读者忠诚度。
+
+格式要求：关键词同一行；换行；然后'<br><br>总结:'，注意<br><br>必须在总结前且保留2个。输出内容必须包含这个格式。中文总结分要点，可以用1. 2. 等。需要控制200字内。虽然原文有"The post appeared first on ."可能是残缺的，不必总结。
+
+最终输出：
+Discover流量、成熟市场、AI、奖励流量、读者忠诚度
+<br><br>总结:
+1. 成熟市场中Discover流量持续下降。
+2. AI将拿走剩余流量的大部分。
+3. 因此应把Discover流量当作额外奖励流量。
+4. 应转而建立读者忠诚度。
+
+注意"总结:"在<br><br>之后。关键词行与总结之间换行。需要保留两个<br>，即"<br><br>总结:"。上面已经。字数统计约70字。关键词同一行。符合。不要额外解释。用中文。好。</think>Discover流量、成熟市场、AI、奖励流量、读者忠诚度
+<br><br>总结:
+1. 成熟市场中Discover流量持续下降。
+2. AI将拿走剩余流量的大部分。
+3. 因此应把Discover流量视为额外奖励流量。
+4. 应转而建立读者忠诚度。 <div>
+<p>Discover traffic is diminishing in mature markets, and AI will take most of what's left. Treat it as bonus traffic and build reader loyalty instead.</p>
+<p>The post <a href="https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/">Forget Google Zero, The Real Threat Is Discover Zero</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 20:00:30 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 20:00:30 +0000</pubDate>
+</item>
+<item>
+<title>More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150 via @sejournal, @slobodanmanic</title>
+<link>https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/</link>
+<guid>https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/</guid>
+<content:encoded><![CDATA[
+<div> <cl> <div>
+<p>About 30 Black Friday AI shopping numbers line up like a ladder. Every step down, from choosing to buying, the number gets smaller.</p>
+<p>The post <a href="https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/">More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 18:00:44 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 18:00:44 +0000</pubDate>
+</item>
+<item>
+<title>Before You Finalize Your 2027 Search Plan, Join Us [Free Event]</title>
+<link>https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/</link>
+<guid>https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/</guid>
+<content:encoded><![CDATA[
+<div> 
+ <div>
+<p>Join SEJ's Newsroom, December 9, to decide what to keep in your AI search plan, what to fund in 2027, and how to measure results.</p>
+<p>The post <a href="https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/">Before You Finalize Your 2027 Search Plan, Join Us [Free Event]</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 15:41:51 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 15:41:51 +0000</pubDate>
+</item>
+<item>
+<title>39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds via @sejournal, @gregjarboe</title>
+<link>https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/</link>
+<guid>https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/</guid>
+<content:encoded><![CDATA[
+<div> 
+Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and loss
+
+The user wants me to summarize a post. But I don't have the actual article content — the prompt only contains a headline fragment: "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data." The " appeared first on ." is broken.
+
+I should note I don't have the full article. But I need to follow the format. I can't fabricate. Let me be honest but still provide format? The instruction demands specific format output. I should say I can't summarize without content, but I could provide what's inferable.
+
+Best: explain the article body is missing, and give a best-effort summary based on the title only, clearly flagged. Keep format.
+
+Let me produce keywords: Google Ads, 搜索词, 查询数据, 广告支出, 归因/可见性.
+
+Output format: keywords on one line, then <br><br>总结: ... with 2 <br> before 总结:.
+
+I'll note limitation briefly inside. 200字内.
+
+Let me draft summary points:
+1. 文章主题: 检查Google Ads支出中有多少能与搜索词对应。
+2. 广告主反馈查询数据有得有失(可见性增减)。
+3. 建议: 用搜索词报告衡量可归因支出比例。
+4. 提示: 缺失数据部分需注意。
+
+But I must be transparent that I lack the article. I can include a short note before. However format requires keywords line first. I'll add note after summary maybe. Keep it.
+
+Actually to be honest, I'll state upfront a brief caveat in Chinese before keywords — but format says first output 5 keywords. I'll put caveat after summary. Hmm, better: keyword line, then <br><br>总结: ... then caveat. That's fine.
+
+Word count under 200 Chinese chars.</think>Google Ads、搜索词、查询数据、广告支出、归因
+
+<br><br>总结:<br>1. 文章主题是核查Google Ads支出中有多少能够对应到具体搜索词。<br>2. 广告主反馈查询数据既有增益也有损失，可见性并非一边倒。<br>3. 建议借助搜索词报告测算可归因支出的比例，识别数据缺口。<br>4. 对无法对应到搜索词的支出应保持警惕，避免误判投放效果。<br><br>说明：原文正文未提供，以上仅依据标题推断，非对原文的完整总结。 <div>
+<p>Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data.</p>
+<p>The post <a href="https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/">39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 15:00:33 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 15:00:33 +0000</pubDate>
+</item>
+<item>
+<title>The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands</title>
+<link>https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/</link>
+<guid>https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/</guid>
+<content:encoded><![CDATA[
+<div> 
+ <div>
+<p>Should you cut or keep search spend after Christmas? Store data from four ecommerce brands shows what separates them, and how to set budgets.</p>
+<p>The post <a href="https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/">The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 13:00:26 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 13:00:26 +0000</pubDate>
+</item>
+<item>
+<title>GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property via @sejournal, @MattGSouthern</title>
+<link>https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/</link>
+<guid>https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/</guid>
+<content:encoded><![CDATA[
+<div> 
+ <div>
+<p>A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources.</p>
+<p>The post <a href="https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/">GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 11:00:27 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 11:00:27 +0000</pubDate>
+</item>
+
+<item>
 <title>Adding Stats &amp; Quotes Barely Moved AI Citations, Study Finds via @sejournal, @MattGSouthern</title>
 <link>https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/</link>
 <guid>https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/</guid>
 <content:encoded><![CDATA[
 <div> GEO改写、AI搜索、引用、统计数据与引语、针对性修复
-<br><br>总结: 研究者测试了常见GEO改写对AI搜索引用的影响；在实验室版AI搜索中，添加统计数据或引语对提升引用作用不大；针对性修复则效果更明显。 <div>
+<br /><br />总结: 研究者测试了常见GEO改写对AI搜索引用的影响；在实验室版AI搜索中，添加统计数据或引语对提升引用作用不大；针对性修复则效果更明显。 <div>
 <p>Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more.</p>
 <p>The post <a href="https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/">Adding Stats &#038; Quotes Barely Moved AI Citations, Study Finds</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Mon, 07 Dec 2026 09:30:03 +0000</pubDate>
 <pubDate>Mon, 07 Dec 2026 09:30:03 +0000</pubDate>
 </item>
 <item>
@@ -23,11 +224,10 @@
 <guid>https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/</guid>
 <content:encoded><![CDATA[
 <div> 谷歌、Google Trends、Explore、关联主题、交互式地图
-<br><br>总结: 1. 谷歌表示正逐步停用Google Trends经典Explore页面；2. 新页面增加关联主题；3. 提供快速比较；4. 加入交互式地图；5. 文章首发来源未注明。 <div>
+<br /><br />总结: 1. 谷歌表示正逐步停用Google Trends经典Explore页面；2. 新页面增加关联主题；3. 提供快速比较；4. 加入交互式地图；5. 文章首发来源未注明。 <div>
 <p>Google says it's gradually sunsetting classic Explore in Google Trends. The new page adds associated topics alongside quick comparisons and interactive maps.</p>
 <p>The post <a href="https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/">Google Trends Is Retiring Classic Explore. Here&#8217;s What Replaces It</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
 <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
 </item>
 <item>
@@ -41,7 +241,6 @@
 <p>The post <a href="https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/">Google AI CTR Beat Regular CTR By Page Type, Except On Homepages</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
 <pubDate>Mon, 07 Dec 2026 06:30:48 +0000</pubDate>
-<pubDate>Mon, 07 Dec 2026 06:30:48 +0000</pubDate>
 </item>
 <item>
 <title>Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson</title>
@@ -51,14 +250,12 @@
 <div> 
 <｜end▁of▁thinking｜>关键词：Google Ads、低流量账户、智能出价、合格线索、成交转化
 
-<br><br>总结:<br>1. Ginny Marvin 解释了低流量 Google Ads 账户如何围绕合格线索进行出价。<br>2. 建议将成交交易作为次要转化目标，用于智能出价优化。<br>3. 这种方法帮助广告主在数据量有限时仍能聚焦高质量线索与最终成交。<br>4. 核心思路是让智能出价同时参考前端线索质量和后端成交结果。 <div>
+<br /><br />总结:<br />1. Ginny Marvin 解释了低流量 Google Ads 账户如何围绕合格线索进行出价。<br />2. 建议将成交交易作为次要转化目标，用于智能出价优化。<br />3. 这种方法帮助广告主在数据量有限时仍能聚焦高质量线索与最终成交。<br />4. 核心思路是让智能出价同时参考前端线索质量和后端成交结果。 <div>
 <p>Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding.</p>
 <p>The post <a href="https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/">Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
 <pubDate>Sun, 06 Dec 2026 21:33:11 +0000</pubDate>
-<pubDate>Sun, 06 Dec 2026 21:33:11 +0000</pubDate>
 </item>
-
 <item>
 <title>Google Reveals AI Click Data &amp; How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern</title>
 <link>https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/</link>

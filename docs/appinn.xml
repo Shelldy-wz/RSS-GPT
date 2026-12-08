@@ -5,12 +5,299 @@
 <link>https://www.appinn.com</link>
 
 <item>
+<title>FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复</title>
+<link>https://www.appinn.com/ffmpeg-rce-2612/</link>
+<guid>https://www.appinn.com/ffmpeg-rce-2612/</guid>
+<content:encoded><![CDATA[
+<div> <think>思考过程</think></think>关键词：Telegram、FFmpeg、漏洞、升级、未确认实际攻击<br><br>总结:<br>1. 安全研究人员演示：在 Telegram 点音频播放，电脑却运行了计算器，说明点播放触发了别的程序。<br>2. 杜罗夫称漏洞出在 FFmpeg，已在 FFmpeg 8.1.2 修复，Telegram 的 iOS 和 Android 客户端几个月前已用上修复版本。<br>3. FFmpeg 被大量软件使用，其他应用是否受影响取决于所用版本和功能；用户可先检查 Telegram 客户端更新。<br>4. 升级所有 FFmpeg 很尴尬，但攻击者还需找到未升级的 FFmpeg 并让应用用它处理内容；目前无公开报道确认该漏洞被实际利用。<br>5. 标题“已修复”指程序已修复，但仍需用户自己升级。 <div>
+<p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">在 Telegram 里点了一下播放音频，Mac 的计算器运行了。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复 1" class="wp-image-61437" src="https://www.appinn.com/wp-content/uploads/2026/12/ffmpeg-telegram-appinn-cover.jpg" title="FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复 1" /></figure>
+
+
+
+<p class="wp-block-paragraph">这是安全研究人员 Kirill Firsov 在 12 月 7 日放出的一段演示：</p>
+
+
+<div class="appinn-bilibili-embed"><div class="aspect-ratio appinn-bilibili-embed__ratio"></div><p class="appinn-bilibili-embed__link"><a href="https://www.bilibili.com/video/BV1HhkZzxEiF/?p=1" rel="noopener noreferrer" target="_blank">在 B 站观看 <img alt="↗" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/2197.png" style="height: 1em;" /></a></p></div>
+
+
+<p class="wp-block-paragraph">视频里，他打开 Telegram 的「已保存的消息」，点了一条音频的播放按钮。几秒后，左下角蹦出一个计算器。</p>
+
+
+
+<h2 class="wp-block-heading">弹个计算器有什么大不了？</h2>
+
+
+
+<p class="wp-block-paragraph">问题在于，<strong>点的是播放，电脑却运行了别的程序。</strong> </p>
+
+
+
+<p class="wp-block-paragraph">按 Telegram 创始人杜罗夫的说法，漏洞出在 FFmpeg：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复 2" class="wp-image-61436" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-08-at-9.24.27-AM402x.avif" title="FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复 2" /></figure>
+
+
+
+<p class="wp-block-paragraph"><a href="https://t.me/durov/581">杜罗夫</a>说：这个漏洞已在 <strong>FFmpeg 8.1.2</strong> 修复，Telegram 的 iOS 和 Android 客户端几个月前就用上了修复版本。用 FFmpeg 的软件可太多了，其他应用受不受影响，还得看它用的是哪个版本、用到了哪些功能。平时用 Telegram 的同学，可以先检查一下客户端更新。</p>
+
+
+
+<h2 class="wp-block-heading">使用 FFmpeg 的项目太多了</h2>
+
+
+
+<p class="wp-block-paragraph">FFmpeg 可以算作开源届的明星项目，基于 FFmpeg 的软件实在是太多了。</p>
+
+
+
+<p class="wp-block-paragraph">甚至可以这样说：每个人的电脑上，总有几个 FFmpeg。播放器可以带一份，视频剪辑软件可以带一份，聊天软件也可以带一份</p>
+
+
+
+<p class="wp-block-paragraph">所以，就很尴尬，要不要升级每一个 FFmpeg？</p>
+
+
+
+<p class="wp-block-paragraph">不过比较安心的是，攻击者除了需要找到这份未升级的 FFmpeg，还需要让某个应用去使用这份 FFmpeg 处理内容才行。目前为止，还没有公开报道确认这个漏洞被用于实际攻击。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/ffmpeg-rce-2612/</p>
+
+
+
+<p class="wp-block-paragraph">还好还好，去升级吧。</p>
+
+
+
+<p class="wp-block-paragraph">注意啊，标题里「已修复」的意思是程序已经修复了，但需要你自己升级。</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/ffmpeg-online-tools/" rel="bookmark" title="Permanent Link: 史上最简单，在线 FFmpeg！浏览器直接用 + AI 懂人话，不用下载、不用命令行">史上最简单，在线 FFmpeg！浏览器直接用 + AI 懂人话，不用下载、不用命令行</a></li><li><a href="https://www.appinn.com/ffmpeg-7-0-dijkstra/" rel="bookmark" title="Permanent Link: FFmpeg 7.0 &#8220;Dijkstra&#8221; 发布，全世界最低调的视频与音频处理工具">FFmpeg 7.0 &#8220;Dijkstra&#8221; 发布，全世界最低调的视频与音频处理工具</a></li><li><a href="https://www.appinn.com/ffmpeg-dmca-rockchip-code-removal/" rel="bookmark" title="Permanent Link: FFmpeg 投诉 Rockchip(瑞芯微电子) 两年无果，向 GitHub 提交 DMCA 删除通知后，相关代码被屏蔽">FFmpeg 投诉 Rockchip(瑞芯微电子) 两年无果，向 GitHub 提交 DMCA 删除通知后，相关代码被屏蔽</a></li><li><a href="https://www.appinn.com/ffmpeg-over-ip/" rel="bookmark" title="Permanent Link: ffmpeg-over-ip &#8211; 远程 FFmpeg，异地处理视频。但是有用吗？">ffmpeg-over-ip &#8211; 远程 FFmpeg，异地处理视频。但是有用吗？</a></li><li><a href="https://www.appinn.com/nginx-rewrite-rce-cve-2026-42945/" rel="bookmark" title="Permanent Link: Nginx rewrite 模块爆高危漏洞：可能已经存在十几年｜CVE-2026-42945">Nginx rewrite 模块爆高危漏洞：可能已经存在十几年｜CVE-2026-42945</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/ffmpeg-rce-2612/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/ffmpeg-rce-2612/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 08:47:49 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 08:47:49 +0000</pubDate>
+</item>
+<item>
+<title>除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office</title>
+<link>https://www.appinn.com/ulet-office/</link>
+<guid>https://www.appinn.com/ulet-office/</guid>
+<content:encoded><![CDATA[
+<div> <context_metadata>
+抱歉，我注意到您可能只看到了一个简短的回复。不过，您的问题确实出现在对话上下文中，我会认真回答。如果您需要我用中文总结这篇文章，请参照下面的要点。
+
+总结:
+关键词：办公软件、Ulet、文档表格PPT、PDF、Markdown<br><br>总结:
+1. Ulet是一款支持Windows和Mac的办公软件，可处理文档、表格、PPT、PDF和Markdown，终身版19.9元且无广告。
+2. 首页提供五类入口，支持新建和打开文件，文件以顶部标签排列，可同时切换查看，并显示最近使用文件。
+3. 文档与表格布局清晰，常用排版和公式工具易找到；PPT可打开查看30页文件。
+4. PDF功能丰富，支持查找、合并、拆分、压缩、格式转换、OCR、填表签名及页面旋转、提取、插入、裁剪。
+5. Markdown工具齐全，另有“资料引用”功能，可引用整份文件、表格区域、PDF内容或PPT某页并带来源信息。
+6. 适合想尝试其他办公软件且希望价格简单的用户，建议先用免费功能和常用文件试用。 <div>
+<p class="wp-block-paragraph">一款办公软件，<strong>文档、表格、</strong><strong>PPT</strong><strong>、</strong><strong>PDF</strong> <strong>和</strong> <strong>Markdown</strong> 都能处理，支持 Windows 和 Mac，终身版只要 <strong>19.9</strong> <strong>元</strong>，而且没有广告，你会愿意试试吗？</p>
+
+
+
+<p class="wp-block-paragraph">这款软件叫 <a href="https://ulet.cn/?channel=flora-26123&amp;utm_source=web-appinn&amp;utm_medium=web-appinn&amp;utm_campaign=fchr202612" rel="noopener" target="_blank"><strong>Ulet Office</strong></a>，像 Office 和 WPS 的办公功能都有，界面和操作方式也比较熟悉。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 3" class="wp-image-61432" src="https://www.appinn.com/wp-content/uploads/2026/12/UletE4BA94E59088E4B880E58A9EE585ACE8BDAFE4BBB6E5AEA3E4BCA0E6A8AAE5B985.jpg" title="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 3" /></figure>
+
+
+
+<h2 class="wp-block-heading"><strong>不用在不同办公软件之间频繁切换</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Ulet 首页提供文档、表格、演示、PDF 和 Markdown 入口，既可以新建文件，也可以打开已有文件。</p>
+
+
+
+<p class="wp-block-paragraph">打开的文件会排列在顶部标签栏。比如一边写方案，一边查看 PDF 和表格数据，不需要先关闭当前文件，直接点击标签切换就行。</p>
+
+
+
+<p class="wp-block-paragraph">软件还会显示最近使用过的文件。上次没写完的文档，打开首页就能继续处理。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 4" class="wp-image-61424" src="https://www.appinn.com/wp-content/uploads/2026/12/01.avif" title="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 4" /></figure>
+
+
+
+<h2 class="wp-block-heading"><strong>文档，表格，PPT</strong> <strong>功能布局清晰</strong></h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://ulet.cn/document-editor/?channel=flora-26123&amp;utm_source=web-appinn&amp;utm_medium=web-appinn&amp;utm_campaign=fchr202612" rel="noopener" target="_blank">文档编辑</a>时，字体、字号、加粗、段落对齐等常用工具放在上方。写会议记录、计划书或简单报告，用过其他办公软件的人基本能找到操作位置。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 5" class="wp-image-61425" src="https://www.appinn.com/wp-content/uploads/2026/12/02.avif" title="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 5" /></figure>
+
+
+
+<p class="wp-block-paragraph">表格方面，我打开了一份成绩统计表。原表中有数据、公式、颜色标记和图表，Ulet 打开后这些内容都显示了出来。选中单元格，可以在上方查看公式；<a href="https://ulet.cn/spreadsheet-editor/?channel=flora-26123&amp;utm_source=web-appinn&amp;utm_medium=web-appinn&amp;utm_campaign=fchr202612" rel="noopener" target="_blank">图表、排序筛选</a>等工具也能在工具栏找到。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 6" class="wp-image-61426" src="https://www.appinn.com/wp-content/uploads/2026/12/03.avif" title="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 6" /></figure>
+
+
+
+<p class="wp-block-paragraph">PPT 的界面同样熟悉：左侧是页面缩略图，中间是当前页面，上方提供设计、切换和动画等工具。一份 30 页的<a href="https://ulet.cn/presentation-maker/?channel=flora-26123&amp;utm_source=web-appinn&amp;utm_medium=web-appinn&amp;utm_campaign=fchr202612" rel="noopener" target="_blank">演示文稿</a>可以在 Ulet 中打开查看。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 7" class="wp-image-61427" src="https://www.appinn.com/wp-content/uploads/2026/12/04.avif" title="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 7" /></figure>
+
+
+
+<h2 class="wp-block-heading"><strong>PDF</strong> <strong>功能比想象中丰富，支持</strong> <strong>Markdown</strong> <strong>编辑</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Ulet 的 PDF 不只是提供阅读入口。它还能找到<a href="https://ulet.cn/pdf-editor/?channel=flora-26123&amp;utm_source=web-appinn&amp;utm_medium=web-appinn&amp;utm_campaign=fchr202612" rel="noopener" target="_blank">文字编辑、批注</a>、合并、拆分、压缩、格式转换、OCR、填写表单和签名等功能。</p>
+
+
+
+<p class="wp-block-paragraph">如果需要处理页面，也可以在工具栏中找到旋转、提取、插入和裁剪等选项。平时处理合同、报告或扫描资料，有不少常用工具可以直接调用。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 8" class="wp-image-61428" src="https://www.appinn.com/wp-content/uploads/2026/12/05.avif" title="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 8" /></figure>
+
+
+
+<p class="wp-block-paragraph"><a href="https://ulet.cn/markdown-editor/?channel=flora-26123&amp;utm_source=web-appinn&amp;utm_medium=web-appinn&amp;utm_campaign=fchr202612" rel="noopener" target="_blank">Markdown</a> 也没有落下。软件提供标题、列表、链接、图片和代码块等工具，写笔记、整理工作记录都可以使用。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 9" class="wp-image-61429" src="https://www.appinn.com/wp-content/uploads/2026/12/06.avif" title="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 9" /></figure>
+
+
+
+<h2 class="wp-block-heading"><strong>写东西时，可以把参考资料带上</strong></h2>
+
+
+
+<p class="wp-block-paragraph">Ulet 还有一个比较特别的“资料引用”。写文档或 Markdown 时，可以选择整份文件卡片，也可以引用表格中的某个区域、PDF 内容或 PPT 某一页。</p>
+
+
+
+<p class="wp-block-paragraph">选择后可以先预览，再插入文档。引用内容带有来源信息，日后需要核对数据、查找参考资料时，会方便一些。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 10" class="wp-image-61430" src="https://www.appinn.com/wp-content/uploads/2026/12/07.avif" title="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 10" /></figure>
+
+
+
+<p class="wp-block-paragraph">WPS 的免费版已经能满足不少日常工作需求，Ulet 则适合想尝试其他办公软件、又希望价格简单一点的用户。建议先用免费功能和自己的常用文件试试，再判断是否适合长期使用。</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-full"><img alt="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 11" class="wp-image-61431" src="https://www.appinn.com/wp-content/uploads/2026/12/08_E58A9FE883BDE5AFB9E785A7E8A1A8.avif" title="除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office 11" /><figcaption class="wp-element-caption"><strong>办公软件功能与价格对照</strong></figcaption></figure>
+</div>
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://ulet.cn/?channel=flora-26123&amp;utm_source=web-appinn&amp;utm_medium=web-appinn&amp;utm_campaign=fchr202612" rel="noopener" target="_blank">Ulet 官网</a></li>
+</ul>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/the-new-microsoft-office/" rel="bookmark" title="Permanent Link: 全新微软 Office：将 Word、Excel 和 PowerPoint 合并为一款应用[iOS/Android]">全新微软 Office：将 Word、Excel 和 PowerPoint 合并为一款应用[iOS/Android]</a></li><li><a href="https://www.appinn.com/office-2016-lizhi-399/" rel="bookmark" title="Permanent Link: 不喜欢订阅？Office 2016 家庭与学生版终身授权清仓中">不喜欢订阅？Office 2016 家庭与学生版终身授权清仓中</a></li><li><a href="https://www.appinn.com/office-365-201903-lizhi/" rel="bookmark" title="Permanent Link: Office 365 个人/家庭版 5+ 折 特价，立即拥有正版 Word/Excel/PPT/Outlook">Office 365 个人/家庭版 5+ 折 特价，立即拥有正版 Word/Excel/PPT/Outlook</a></li><li><a href="https://www.appinn.com/office-365-lizhi-share/" rel="bookmark" title="Permanent Link: 嘀嘀，Office 365 开车啦">嘀嘀，Office 365 开车啦</a></li><li><a href="https://www.appinn.com/google-cloud-connect-for-microsoft-office/" rel="bookmark" title="Permanent Link: Google Cloud Connect &#8211; 云端的 Microsoft Office">Google Cloud Connect &#8211; 云端的 Microsoft Office</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/ulet-office/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/ulet-office/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 03:10:18 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 03:10:18 +0000</pubDate>
+</item>
+<item>
+<title>TeamViewer 曝出 10 分漏洞，可远程执行代码，桌面版请更新到 15.84.7</title>
+<link>https://www.appinn.com/teamviewer-cve-2026-125690/</link>
+<guid>https://www.appinn.com/teamviewer-cve-2026-125690/</guid>
+<content:encoded><![CDATA[
+<div> # 关键词
+TeamViewer CVE-2026-125690 远程代码执行 更新版本 服务端限制
+
+<br><br>总结:
+<br>1. 12月7日TeamViewer公布漏洞链CVE-2026-125690，CVSS 3.1评分10.0，攻击者无需权限、无需用户点“允许”即可远程执行代码，官方称暂未发现被利用迹象，未公开技术细节。
+<br>2. 官方在服务端临时限制受影响版本设备只接受此前成功连接过的伙伴，被控端更新后才能接受新连接；该限制服务端实施，客户端仍需装补丁。
+<br>3. 需更新版本：Windows、macOS、Linux桌面端更新至15.84.7或更新；QuickSupport、团队版Host、Windows便携版和ARM版均已发布修复。
+<br>4. 手机端：Android QuickSupport更新至15.84.325，iPhone更新至15.84.419，Android TeamViewer Host更新至15.84.326；Windows 7/8的15.64分支更新至15.64.12，13.2和14.7分支也有补丁。
+<br>5. 常用TeamViewer连家里或办公室电脑的用户也应检查被控端版本；无法立即更新时，官方建议先停止受影响设备上的应用和服务，装好补丁再开。 <div>
+<figure class="wp-block-image size-full"><img alt="TeamViewer 漏洞 CVE-2026-125690，CVSS 评分 10.0" src="https://eucf.appinn.net/wp-content/uploads/2026/12/teamviewer-cve-2026-125690.jpg" title="TeamViewer 曝出 10 分漏洞，可远程执行代码，桌面版请更新到 15.84.7 12" /></figure>
+
+
+
+<p class="wp-block-paragraph">电脑上装了 TeamViewer 的同学，先看看版本。12 月 7 日，TeamViewer 公布了一条可导致<strong>远程代码执行</strong>的漏洞链，编号 <strong>CVE-2026-125690</strong>，CVSS 3.1 评分 <strong>10.0，满分</strong>。</p>
+
+
+
+<p class="wp-block-paragraph">如果中招，攻击者无需事先取得权限，也不需要用户点「允许」，就可以通过网络在受影响的设备上执行代码。截至公告发布时，TeamViewer 尚未发现漏洞被利用的迹象。官方暂未公开技术细节，也没有给出公开日期。</p>
+
+
+
+<h2 class="wp-block-heading">TeamViewer 暂停了受影响设备接受新伙伴连接</h2>
+
+
+
+<p class="wp-block-paragraph">TeamViewer 在服务端加了一道临时限制。<strong>还在运行受影响版本的设备，只接受以前成功连过它的伙伴。</strong> 被控端更新后，新的伙伴才能连进去。</p>
+
+
+
+<p class="wp-block-paragraph">比如，你第一次用 TeamViewer 帮家里人修电脑，如果对方用的还是受影响的版本，就得先请对方更新客户端。如果你以前已经连过这台电脑，原来的连接仍可使用。这项限制由 TeamViewer 在服务端实施，客户端仍需安装补丁。</p>
+
+
+
+<h2 class="wp-block-heading">哪些版本要更新？</h2>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Windows、macOS、Linux 桌面端</strong>更新到 <strong>15.84.7</strong> 或更新版本。完整客户端、QuickSupport、用于无人值守远程控制的 TeamViewer Host，以及 Windows 便携版和 ARM 版都已发布修复。</li>
+
+
+
+<li><strong>手机上的 QuickSupport</strong>，Android 更新到 <strong>15.84.325</strong>，iPhone 更新到 <strong>15.84.419</strong>。Android 上的 <strong>TeamViewer Host</strong> 更新到 <strong>15.84.326</strong>。</li>
+
+
+
+<li><strong>Windows 7、Windows 8 上的 TeamViewer 15.64 分支</strong>更新到 <strong>15.64.12</strong>。13.2 和 14.7 分支也有补丁，具体版本和更新方式见官方公告。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">平时用 TeamViewer 连家里或办公室电脑的，记得也检查一下被控端的版本。如果暂时无法更新，TeamViewer 建议先停止受影响设备上的应用和服务，装好补丁再开。<a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" rel="noopener" target="_blank">TeamViewer 安全公告及修复版本表</a> · <a href="https://www.teamviewer.com/en/download/portal/" rel="noopener" target="_blank">TeamViewer 官方下载</a>。</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/teamviewer-quicksupport/" rel="bookmark" title="Permanent Link: 千呼万唤始出来，iPhone 终于支持「远程协助」">千呼万唤始出来，iPhone 终于支持「远程协助」</a></li><li><a href="https://www.appinn.com/windows-apps-fake-websites-malware/" rel="bookmark" title="Permanent Link: PowerToys、Wintoys 等 70 多款 Windows 软件遭遇冒牌官网攻击">PowerToys、Wintoys 等 70 多款 Windows 软件遭遇冒牌官网攻击</a></li><li><a href="https://www.appinn.com/synology-dsm-27-security-vulnerabilities-2026/" rel="bookmark" title="Permanent Link: 群晖公布 27 个 DSM 安全漏洞，最高危 9.8 分！与此前勒索攻击有关吗？">群晖公布 27 个 DSM 安全漏洞，最高危 9.8 分！与此前勒索攻击有关吗？</a></li><li><a href="https://www.appinn.com/pwnescape-cve-2026-99999/" rel="bookmark" title="Permanent Link: PwnEscape：Linux 爆 9.3 分严重漏洞，一台 VPS 可能攻陷整台宿主机｜CVE-2026-99999">PwnEscape：Linux 爆 9.3 分严重漏洞，一台 VPS 可能攻陷整台宿主机｜CVE-2026-99999</a></li><li><a href="https://www.appinn.com/synology-dsm-telnetd-cve-2026-24061-cve-2026-32746/" rel="bookmark" title="Permanent Link: 群晖两连更：几乎没人用功能，Telnetd 爆出两个 9.8 分 CVE 漏洞">群晖两连更：几乎没人用功能，Telnetd 爆出两个 9.8 分 CVE 漏洞</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/teamviewer-cve-2026-125690/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/teamviewer-cve-2026-125690/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 13:50:29 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 13:50:29 +0000</pubDate>
+</item>
+
+<item>
 <title>又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器</title>
 <link>https://www.appinn.com/dew-browser/</link>
 <guid>https://www.appinn.com/dew-browser/</guid>
 <content:encoded><![CDATA[
 <div> Arc关闭、Dew浏览器、垂直标签、双引擎、AI操作
-<br><br>总结:
+<br /><br />总结:
 1. Arc将于2026年12月22日关闭，其设计受部分用户喜爱，但争议不断。
 2. 前SigmaOS联合创始人赶在关闭前推出Dew，保留垂直标签、工作空间、文件夹、分屏、预览，支持自动整理、自然语言搜索及主流浏览器数据导入。
 3. Dew内置WebKit/Chromium双引擎，支持Chrome扩展；内置AI，并可用dew connect让Claude Code、Codex等操作浏览器，Agent Hub后台执行，AI可关闭。
@@ -255,7 +542,6 @@
 <a href="https://www.appinn.com/dew-browser/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/dew-browser/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Mon, 07 Dec 2026 09:23:29 +0000</pubDate>
-<pubDate>Mon, 07 Dec 2026 09:23:29 +0000</pubDate>
 </item>
 <item>
 <title>B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停</title>
@@ -263,7 +549,7 @@
 <guid>https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/</guid>
 <content:encoded><![CDATA[
 <div> B站空降助手、bilijump-ai、恰饭广告、合规下架、广告生态
-<br><br>总结:1. B站两款可自动跳过UP主恰饭广告的开源扩展因合规问题删库、下架。2. 12月4日B站空降助手（6700+Star）停止维护、关服，967天后删源码并下架，仅留公告，请求勿二次分发。3. 截至7日bilijump-ai（424Star）清空仓库、下架应用，仅留关停说明与合规通知图。4. 二者分别靠用户众包和AI识别广告。5. 广告维系UP主、赞助商、B站、观众，自动化跳过影响创作商业模式；国内分成远低YouTube，接广告重要，需平衡创作者收益与观看体验。 <div>
+<br /><br />总结:1. B站两款可自动跳过UP主恰饭广告的开源扩展因合规问题删库、下架。2. 12月4日B站空降助手（6700+Star）停止维护、关服，967天后删源码并下架，仅留公告，请求勿二次分发。3. 截至7日bilijump-ai（424Star）清空仓库、下架应用，仅留关停说明与合规通知图。4. 二者分别靠用户众包和AI识别广告。5. 广告维系UP主、赞助商、B站、观众，自动化跳过影响创作商业模式；国内分成远低YouTube，接广告重要，需平衡创作者收益与观看体验。 <div>
 <figure class="wp-block-image size-full"><img alt="B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停 10" class="wp-image-61398" src="https://www.appinn.com/wp-content/uploads/2026/12/BE7AB99E68F92E4BBB6E585B3E5819CE696B0E997BBE68F92E794BB.jpg" title="B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停 10" /></figure>
 
 
@@ -414,15 +700,14 @@
 <a href="https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Mon, 07 Dec 2026 08:31:56 +0000</pubDate>
-<pubDate>Mon, 07 Dec 2026 08:31:56 +0000</pubDate>
 </item>
 <item>
 <title>Peanuts Native – 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏</title>
 <link>https://www.appinn.com/peanuts-native/</link>
 <guid>https://www.appinn.com/peanuts-native/</guid>
 <content:encoded><![CDATA[
-<div> <final>
-关键词：Peanuts Native、Switch 游戏转换、安卓手机、双屏辅助、153 款游戏<br><br>总结:<br>1. Peanuts Native 是 L 同学推荐的工具，最大优势是无需电脑，直接在安卓手机上把 Switch 游戏转换成 Android 应用。<br>2. 它宣称已适配 153 款 Switch 游戏，包括《塞尔达传说：旷野之息》《王国之泪》等，最初为 AYN Thor 双屏掌机开发，还原生支持双屏。<br>3. 原理是将 Switch 游戏的 ARM64 代码重编译为适合其他设备运行的代码，并支持 Vulkan 图形渲染，比传统模拟器帧率更高、更流畅、更省电、发热更少。<br>4. 硬件要求为 Android 13+、64 位 ARM、骁龙处理器、Adreno GPU 支持 Vulkan 1.3、12GB 内存起，推荐 Turnip 驱动。<br>5. 使用流程是安装 APK、导入密钥固件和游戏、点击 Build 转换，首次转换约 5～40 分钟。<br>6. 它还支持 MOD、金手指、amiibo、存档管理和部分局域网联机，并提供 46 个双屏辅助插件。<br>7. 目前仍存在大型游戏转换内存不足、Mali GPU 黑屏崩溃、部分塞尔达显示异常等问题。 <div>
+<div> 
+关键词：Peanuts Native、Switch 游戏转换、安卓手机、双屏辅助、153 款游戏<br /><br />总结:<br />1. Peanuts Native 是 L 同学推荐的工具，最大优势是无需电脑，直接在安卓手机上把 Switch 游戏转换成 Android 应用。<br />2. 它宣称已适配 153 款 Switch 游戏，包括《塞尔达传说：旷野之息》《王国之泪》等，最初为 AYN Thor 双屏掌机开发，还原生支持双屏。<br />3. 原理是将 Switch 游戏的 ARM64 代码重编译为适合其他设备运行的代码，并支持 Vulkan 图形渲染，比传统模拟器帧率更高、更流畅、更省电、发热更少。<br />4. 硬件要求为 Android 13+、64 位 ARM、骁龙处理器、Adreno GPU 支持 Vulkan 1.3、12GB 内存起，推荐 Turnip 驱动。<br />5. 使用流程是安装 APK、导入密钥固件和游戏、点击 Build 转换，首次转换约 5～40 分钟。<br />6. 它还支持 MOD、金手指、amiibo、存档管理和部分局域网联机，并提供 46 个双屏辅助插件。<br />7. 目前仍存在大型游戏转换内存不足、Mali GPU 黑屏崩溃、部分塞尔达显示异常等问题。 <div>
 <p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">在 <a href="https://www.appinn.com/s2arm/">S2Arm – 在安卓手机上，原生运行 Switch 游戏</a>的评论中，<strong>L</strong> 同学推荐了另外一个项目：<strong>Peanuts Native</strong>，最大区别就是无需电脑，直接在手机上将 Switch 游戏转换成 Android 应用。@<a href="https://www.appinn.com/peanuts-native/">Appinn</a></p>
 
 
@@ -711,14 +996,13 @@
 <a href="https://www.appinn.com/peanuts-native/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/peanuts-native/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Mon, 07 Dec 2026 07:50:50 +0000</pubDate>
-<pubDate>Mon, 07 Dec 2026 07:50:50 +0000</pubDate>
 </item>
 <item>
 <title>OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了</title>
 <link>https://www.appinn.com/openssh-post-quantum-mldsa87/</link>
 <guid>https://www.appinn.com/openssh-post-quantum-mldsa87/</guid>
 <content:encoded><![CDATA[
-<div> OpenSSH、ML-DSA-87、后量子签名、混合签名、SSH密钥迁移<br><br>总结:①OpenSSH新增ML-DSA-87+ECDSA P-384混合签名/证书，用于身份认证。②ssh-keygen -t mldsa87-p384可生成；较旧方案更强但体积更大，双签均须通过；87源自8×7参数。③ML-DSA用于HTTPS、软件更新、Git、区块链等；未默认启用，暂无需换钥，ssh -Q key检查。④Ubuntu LTS普及及默认需久，需两端支持；新旧钥可共存，逐步迁移。 <div>
+<div> OpenSSH、ML-DSA-87、后量子签名、混合签名、SSH密钥迁移<br /><br />总结:①OpenSSH新增ML-DSA-87+ECDSA P-384混合签名/证书，用于身份认证。②ssh-keygen -t mldsa87-p384可生成；较旧方案更强但体积更大，双签均须通过；87源自8×7参数。③ML-DSA用于HTTPS、软件更新、Git、区块链等；未默认启用，暂无需换钥，ssh -Q key检查。④Ubuntu LTS普及及默认需久，需两端支持；新旧钥可共存，逐步迁移。 <div>
 <p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">后量子算法的普及，终于动起来了。</p>
 
 
@@ -1009,7 +1293,6 @@
 <a href="https://www.appinn.com/openssh-post-quantum-mldsa87/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/openssh-post-quantum-mldsa87/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Mon, 07 Dec 2026 05:00:15 +0000</pubDate>
-<pubDate>Mon, 07 Dec 2026 05:00:15 +0000</pubDate>
 </item>
 <item>
 <title>发现频道：10款大家发现的好评软件[2026年第49期]</title>
@@ -1017,7 +1300,7 @@
 <guid>https://www.appinn.com/faxian-top10-2649/</guid>
 <content:encoded><![CDATA[
 <div> 关键词：跨生态传输 文件管理 Markdown编辑 桌面增强 本地生成
-<br><br>总结:1.nekodrop让Windows原生收发AirDrop并兼容安卓/华为/LocalSend；2.FileHub是Rust自托管HTTP文件管理器；3.MailX支持Win/mac/Linux多架构；4.Morz为Rust+Tauri Markdown编辑器，兼具所见即所得与双链；5.Perch给Chrome加Arc式自动收起侧边栏；6.城市制霸在线生成城市足迹地图；7.Hanakos Music为1.9MB Windows本地播放器，带3D封面墙和灵动岛；8.CopyCraft字帖工坊本地生成字帖并导出PDF/Word；9.Strata Files是Apple芯片Mac开源文件管理器；10.Magpie Pulse为macOS悬浮面板，查看AI订阅用量。 <div>
+<br /><br />总结:1.nekodrop让Windows原生收发AirDrop并兼容安卓/华为/LocalSend；2.FileHub是Rust自托管HTTP文件管理器；3.MailX支持Win/mac/Linux多架构；4.Morz为Rust+Tauri Markdown编辑器，兼具所见即所得与双链；5.Perch给Chrome加Arc式自动收起侧边栏；6.城市制霸在线生成城市足迹地图；7.Hanakos Music为1.9MB Windows本地播放器，带3D封面墙和灵动岛；8.CopyCraft字帖工坊本地生成字帖并导出PDF/Word；9.Strata Files是Apple芯片Mac开源文件管理器；10.Magpie Pulse为macOS悬浮面板，查看AI订阅用量。 <div>
 <figure class="wp-block-image size-large"><img alt="发现频道：10款大家发现的好评软件[2026年第49期] 22" src="https://static3cdn.appinn.com/images/2026/01/Copy-of-appinn-homework-16.jpg" title="发现频道：10款大家发现的好评软件[2026年第49期] 22" /></figure>
 
 
@@ -1199,7 +1482,6 @@
 <a href="https://www.appinn.com/faxian-top10-2649/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/faxian-top10-2649/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Mon, 07 Dec 2026 01:00:57 +0000</pubDate>
-<pubDate>Mon, 07 Dec 2026 01:00:57 +0000</pubDate>
 </item>
 <item>
 <title>S2Arm – 在安卓手机上，原生运行 Switch 游戏</title>
@@ -1357,9 +1639,7 @@
 <a href="https://www.appinn.com/s2arm/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/s2arm/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Sun, 06 Dec 2026 08:56:32 +0000</pubDate>
-<pubDate>Sun, 06 Dec 2026 08:56:32 +0000</pubDate>
 </item>
-
 <item>
 <title>抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能</title>
 <link>https://www.appinn.com/douyin-cli-47-to-9/</link>

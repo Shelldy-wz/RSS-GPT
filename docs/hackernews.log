@@ -502,3 +502,49 @@ Append: [Cracking the cryptogram in a Zürich law firm's window](https://www.dog
 Append: [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
 append_entries: 20
 Finish: 2026-12-07 09:40:28.661846
+------------------------------------------------------
+Started: 2026-12-08 11:50:39.546848
+Existing_entries: 218
+Fetching from https://hnrss.org/frontpage
+Token length: 3054
+Summarized using deepseek-v4.1-flash-1017
+Append: [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Asked coding agents to record the problems while working, they recorded nothing](https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/)
+Token length: 52
+Summarized using deepseek-v4.1-flash-1017
+Append: [Zeit AI (YC S24) is hiring a product engineer (London)](https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593)
+Token length: 55
+Summarized using deepseek-v4.1-flash-1017
+Append: [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
+Token length: 56
+Summarized using deepseek-v4.1-flash-1017
+Append: [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+Token length: 55
+Summarized using deepseek-v4.1-flash-1017
+Append: [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
+Token length: 634
+Summarized using deepseek-v4.1-flash-1017
+Append: [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Let's Make a Theremin](https://blog.coredump.cx/p/lets-make-a-theremin)
+Token length: 56
+Summarized using deepseek-v4.1-flash-1017
+Append: [Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888)
+Append: [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
+Append: [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+Append: [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
+Append: [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/)
+Append: [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+Append: [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973)
+Append: [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
+Append: [Small acts of kindness matter more than you think (2023)](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap)
+Append: [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504)
+Append: [Tesla and SpaceX end talks over merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2)
+append_entries: 20
+Finish: 2026-12-08 11:53:00.973636

@@ -4,6 +4,99 @@
 <title>Semrush blog</title>
 <link>https://www.semrush.com/blog/</link>
 
+<item>
+<title>Google Search Console now reports AI search clicks</title>
+<link>https://www.semrush.com/blog/google-search-console-reports-ai-search-clicks/</link>
+<guid>https://www.semrush.com/blog/google-search-console-reports-ai-search-clicks/</guid>
+<content:encoded><![CDATA[
+<div> <think>The user wants a Chinese summary of an article about Search Console's generative AI report breaking out clicks and CTR by page, so you can see what AI Overviews and AI Mode send you. Wait — is there actually an article provided? The user gives a statement: "Search Console's generative AI report now breaks out clicks and CTR by page, so you can see what AI Overviews and AI Mode send you." That's the content. I need to summarize that. But it's quite short. I should treat this as the article/content to summarize.
+
+Requirements:
+- First extract 5 keywords, output on the same line.
+- Then newline, within 200 Chinese characters, summarize all key points in order, in bullet-point style output.
+- Format: output '<br><br>总结:' — must keep 2 <br> tags, and it must be before "总结:".
+- Keywords on one line, then the summary.
+
+Need to be careful: 5 keywords on same line; then <br><br>总结: then bullet points. The summary should be in Chinese, under 200 characters, include all key points, ordered.
+
+Let me parse the statement:
+1. Search Console 的生成式 AI 报告现在按页面拆分点击量和 CTR。
+2. 这样你可以看到 AI Overviews 和 AI Mode 给你带来的流量。
+
+Keywords: Search Console, 生成式AI报告, 点击量, CTR, 按页面拆分. Maybe "AI Overviews" and "AI Mode" too, but only 5 keywords. Choose: Search Console、生成式AI报告、按页面、点击量与CTR、AI Overviews/AI Mode. Hmm, 5 keywords. Maybe: Search Console；生成式AI报告；按页面拆分；点击量与CTR；AI Overviews和AI Mode. That's 5 if semicolon separated. Good.
+
+Summary under 200 Chinese chars, bullet style in order. Something like:
+
+- Search Console 的生成式 AI 报告新增按页面维度的数据拆分。
+- 现在可以分别查看每个页面的点击量和点击率（CTR）。
+- 借此能了解 AI Overviews 与 AI Mode 为网站带来的流量情况。
+
+Count characters ~100. Good. Must include all key points. Output format: keywords line, then <br><br>总结: then bullets. The instruction says "按照以下格式输出'<br><br>总结:'，<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前。" So exactly two <br> before 总结:. Should I also use <br> for line breaks in bullets? It says output must preserve 2 <br> and before 总结. It doesn't require br elsewhere, but since it's HTML-ish, maybe use <br> for line breaks. However, careful: "输出时必须保留2个" means the two <br><br> must be retained. Additional <br> might be okay but could confuse. Better to output plain lines after 总结: maybe each bullet on new line using actual newline or <br>. The format likely expects:
+
+关键词1、关键词2、关键词3、关键词4、关键词5
+<br><br>总结:
+- ...
+- ...
+- ...
+
+But then there's a line break after 总结: not using <br>. That's fine. However, if they want HTML line breaks, maybe use <br> after each bullet? The instruction only mandates the '<br><br>总结:' format. I'll use newline for bullets to avoid extra <br>? But "输出时必须保留2个" could mean exactly 2 br tags. Let's keep exactly two <br> tags total, right before 总结:. Keywords line then newline, then <br><br>总结: then newline bullets. The newline before <br><br> is okay.
+
+But "在同一行内输出" keywords means same line. Then "然后换行" — newline. So:
+
+Search Console、生成式AI报告、按页面拆分、点击量与CTR、AI Overviews和AI Mode
+<br><br>总结:
+- ...
+- ...
+- ...
+
+Wait, there's a newline after keywords, then <br><br>总结:. That's a new line. Good.
+
+Need summary in Chinese under 200 chars, include all points in order. "按顺序分要点输出" means ordered bullet points. Let's make 3 bullets.
+
+Potential issue: The original statement isn't a full article; but summarize it as given. Don't invent extra details. Mention "现在" and "可以查看". Ensure "AI Overviews 和 AI Mode" included.
+
+Let's draft:
+
+Search Console、生成式AI报告、按页面拆分、点击量与CTR、AI Overviews和AI Mode
+<br><br>总结:
+- Search Console 的生成式 AI 报告现已按页面拆分数据。
+- 报告可分别展示各页面的点击量和点击率（CTR）。
+- 由此可查看 AI Overviews 与 AI Mode 为网站带来的流量。
+
+Character count: bullet 1 ~27, bullet 2 ~23, bullet 3 ~25 => ~75 plus labels. Under 200. Good.
+
+Maybe keyword line should use "、" or "；"? Fine. Need exactly 5 keywords. Yes.
+
+Should "总结:" be immediately after `<br><br>` with no space. Yes: `<br><br>总结:`. The instruction says output '<br><br>总结:' exactly. Do that.
+
+Could include `<br>` for bullet lines? If I do, then more than 2 br tags, but the requirement "必须保留2个" doesn't say exactly 2. It says must retain 2. Hmm. To be safe, use actual newlines for bullets. But in HTML, newlines collapse. However user is likely evaluating text format, not rendering. The mandated `<br><br>` is explicit. I'll keep only those two `<br>` tags and use newline characters elsewhere.
+
+One nuance: "先提取出5个关键词，在同一行内输出，然后换行" — so after keywords line, a newline. Then output `<br><br>总结:`. That results in:
+
+keywords
+<br><br>总结:
+...
+
+There is a newline before `<br><br>`. In rendered HTML, that's a line break plus two brs, but okay.
+
+Could do keywords then `<br><br>总结:` on next line. Fine.
+
+Let's ensure no extra words like "关键词：". The instruction says extract 5 keywords, same line. I can just list them separated by "、". No label. Good.
+
+Potential concern: "包含所有要点的总结" — the source has two main points: report now breaks out clicks and CTR by page; lets you see what AI Overviews and AI Mode send you. Bullets cover all. Good.
+
+"按顺序分要点输出" — order matches: report change first, then clicks/CTR by page, then visibility into AI Overviews/AI Mode traffic. Good.
+
+I think final answer.</think>Search Console、生成式AI报告、按页面拆分、点击量与CTR、AI Overviews和AI Mode
+<br><br>总结:
+- Search Console 的生成式 AI 报告现已按页面拆分数据。
+- 报告可分别展示各页面的点击量和点击率（CTR）。
+- 由此可查看 AI Overviews 与 AI Mode 为网站带来的流量。 <div>
+<p>Search Console‘s generative AI report now breaks out clicks and CTR by page, so you can see what AI Overviews and AI Mode send you.</p>
+]]></content:encoded>
+<pubDate>Mon, 07 Dec 2026 12:03:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:03:00 +0000</pubDate>
+</item>
 
 <item>
 <title>For smaller brands, the AI search opportunity is in the long tail</title>

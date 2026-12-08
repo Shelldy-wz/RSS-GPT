@@ -140,3 +140,12 @@ Existing_entries: 32
 Fetching from https://www.semrush.com/blog/feed/
 append_entries: 0
 Finish: 2026-12-07 09:39:08.802390
+------------------------------------------------------
+Started: 2026-12-08 11:49:41.004199
+Existing_entries: 32
+Fetching from https://www.semrush.com/blog/feed/
+Token length: 131
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Search Console now reports AI search clicks](https://www.semrush.com/blog/google-search-console-reports-ai-search-clicks/)
+append_entries: 1
+Finish: 2026-12-08 11:50:39.389260
