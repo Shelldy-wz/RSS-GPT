@@ -5,11 +5,874 @@
 <link>https://www.appinn.com</link>
 
 <item>
+<title>撑起互联网的人</title>
+<link>https://www.appinn.com/holding-up-the-internet/</link>
+<guid>https://www.appinn.com/holding-up-the-internet/</guid>
+<content:encoded><![CDATA[
+<div> <think>
+用户要求：用中文总结文章，先提取5个关键词，在同一行输出，然后换行，用中文200字内写包含所有要点的总结，按顺序分要点输出，格式为“<br><br>总结:”，必须保留2个<br>且必须在“总结:”二字之前。需要理解文章内容。
+
+文章主题：40亿部手机使用同一份时区数据库，维护者是谁。介绍多个关键基础软件项目及其维护者，多数由极少数人甚至1人维护，资金来源有限，存在维护者退休/更替风险。项目包括tzdb（Paul Eggert、Tim Parenti）、zlib（Mark Adler、Jean-loup Gailly、Vollstrecker）、libjpeg-turbo（DRC）、SQLite（D. Richard Hipp等3人）、bash（Chet Ramey）、sudo（Todd C. Miller）、XZ（Lasse Collin，曾遭Jia Tan后门）、libxml2（Nick Wellnhofer卸任，Daniel Garcia Moreno接任）、core-js（Denis Pushkarev）、curl（Daniel Stenberg，11人持续贡献）。23个项目中11个只有一两人持续提交。这些是全球共用基础设施，但维护者可能退休，未来不确定。
+
+需要5个关键词，同一行内输出。关键词可选：时区数据库、开源维护、关键基础设施、少数维护者、退休风险。或者更贴合：tzdb、开源基础设施、单人维护、资金不足、维护者更替。要中文。5个关键词在同一行，可以用空格或顿号分隔。然后换行（实际上输出<br><br>总结:？用户要求“先提取出5个关键词，在同一行内输出，然后换行，用中文...写总结，按顺序分要点输出，并按照以下格式输出'<br><br>总结:'，<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前。” 这有点绕：输出格式应该是关键词行，然后<br><br>总结: 后面接总结内容。要求“<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前” 即关键词后输出两个<br>再“总结:”。注意“总结:”用英文冒号？用户写的是'总结:'，应该是中文冒号？格式字符串是'<br><br>总结:'，冒号是英文半角。应严格照做。总结200字内，包含所有要点，按顺序分要点输出。可分点用1. 2. 3... 但200字内。要点：①40亿手机依赖同一时区数据库tzdb，由Paul Eggert和Tim Parenti等少数志愿者维护；②文章列举zlib、libjpeg-turbo、SQLite、bash、sudo、XZ、libxml2、core-js、curl等基础软件；③多数项目仅1-2人持续提交，23个中11个如此；④资金来源有限，如sudo靠捐款、core-js曾募捐少；⑤维护者会退休或卸任，如Nick Wellnhofer退出，未来存续不确定，呼吁关注支撑互联网的维护者。
+
+需要“按顺序分要点输出”，可以写成“①…②…③…④…⑤…”。200字内，数一下。关键词行不计算？总结部分200字内。关键词5个同一行。输出：
+
+时区数据库、开源基础设施、少数维护者、资金短缺、退休风险
+<br><br>总结:①40亿部手机依赖同一份时区数据库tzdb，由Paul Eggert、Tim Parenti等志愿者维护；②文章还介绍zlib、libjpeg-turbo、SQLite、bash、sudo、XZ、libxml2、core-js、curl等全球共用基础软件；③23个项目中11个仅一两人持续提交，多数维护资金有限；④XZ曾遭后门，libxml2维护者Nick Wellnhofer已卸任；⑤这些支撑互联网的人终会退休，项目未来不确定，值得关注与支持。
+
+字数统计：①约50，②约50，③约30，④约30，⑤约30，总约190。可以。注意“总结:”之前必须保留2个<br>。关键词与总结之间用<br><br>，且“总结:”紧接。符合。关键词在同一行内输出，用顿号分隔。没有额外换行？输出中关键词行后直接<br><br>总结:。总结内容中不要出现额外<br>？用户没要求分点换行，且200字内。可以。
+
+需要确保“总结:”之前正好两个<br>，不是三个。输出格式“<br><br>总结:”。关键词行后换行？文本中关键词行结束，然后直接<br><br>总结:。这样在HTML中两个换行。可以。
+
+但要“先提取出5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br><br>总结:'” 可能期望“关键词...<br><br>总结:...”。是的。
+
+注意“输出时必须保留2个”指<br>必须保留2个，且必须在“总结:”之前。我们有两个。好。
+
+现在需要确保回答只包含这些，不要额外解释。中文总结。关键词5个，同一行。总结按顺序分要点。字数控制。可以数一下总结部分精确：
+
+①40亿部手机依赖同一份时区数据库tzdb，由Paul Eggert、Tim Parenti等志愿者维护；②文章还介绍zlib、libjpeg-turbo、SQLite、bash、sudo、XZ、libxml2、core-js、curl等全球共用基础软件；③23个项目中11个仅一两人持续提交，多数维护资金有限；④XZ曾遭后门，libxml2维护者Nick Wellnhofer已卸任；⑤这些支撑互联网的人终会退休，项目未来不确定，值得关注与支持。
+
+数字和英文算字？中文200字内。大概180字符。可以。
+
+但“包含所有要点”可能还需要提到“时区规则更新”和“2026e版本”，以及“曼尼托巴省”。不过200字内不可能全。文章要点是基础设施由少数人维护、风险。可以提及时区数据库维护者提前写入新规则。总结第一点可以加“提前更新时区规则”。但字数。可以写“①40亿部手机依赖同一份时区数据库，Paul Eggert、Tim Parenti等少数人维护并提前写入新规则；” 这包含。然后②列举项目。③少数维护者。④风险案例。⑤呼吁。好。
+
+关键词：时区数据库、开源基础设施、少数维护者、资金不足、维护者退休。5个。可以。
+
+输出。</think>时区数据库、开源基础设施、少数维护者、资金不足、维护者退休
+<br><br>总结:①40亿部手机依赖同一份时区数据库，Paul Eggert、Tim Parenti等少数人维护并提前写入新规则；②文章还介绍zlib、libjpeg-turbo、SQLite、bash、sudo、XZ、libxml2、core-js、curl等全球共用基础软件；③23个项目中11个仅一两人持续提交，多数维护资金有限；④XZ曾遭后门，libxml2维护者Nick Wellnhofer已卸任；⑤这些支撑互联网的人终会退休，项目未来不确定，值得关注与支持。 <div>
+<figure class="wp-block-image size-full"><img alt="撑起互联网的人 1" class="wp-image-61460" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-2.39.43-PM402x.jpg" title="撑起互联网的人 1" /></figure>
+
+
+
+<h2 class="wp-block-heading" id="40-亿部手机，如何读取时区？">40 亿部手机，如何读取时区？</h2>
+
+
+
+<p class="wp-block-paragraph">现如今40 亿部手机都使用同一份文件规范读取时区。</p>
+
+
+
+<p class="wp-block-paragraph">那么，谁在维护这份文件？</p>
+
+
+
+<p class="wp-block-paragraph">以下内容来自 <strong>Data Drop</strong>，青小蛙制作了一份中文版本：</p>
+
+
+
+<ul class="wp-block-list">
+<li>原文：<a href="https://sheets.works/data-viz/holding-up-the-internet#" rel="noopener" target="_blank">https://sheets.works/data-viz/holding-up-the-internet</a></li>
+
+
+
+<li>中文：<a href="https://www.appinn.com/pages/holding-up-the-internet.html">https://www.appinn.com/pages/holding-up-the-internet.html</a></li>
+</ul>
+
+
+
+<div class="wp-block-rank-math-toc-block" id="rank-math-toc"><h2>致敬这些撑起互联网的人</h2><nav><ul><li class=""><a href="#tzdb：-paul-eggert-和-tim-parenti，给手机更新时区（-2-人持续贡献）">tzdb：给手机更新时区（2 人持续贡献）</a></li><li class=""><a href="#zlib：-mark-adler，写过压缩库，也管过火星车（-2-人持续贡献）">zlib：这是个没人付钱的业余项目（2 人持续贡献）</a></li><li class=""><a href="#libjpeg-turbo：-drc，让手机和浏览器更快打开-jpe-g（-1-人持续贡献）">libjpeg-turbo：让设备更快的打开 JPEG（1 人持续贡献）</a></li><li class=""><a href="#sq-lite：-d-richard-hipp，把数据库放进一个文件（-3-人持续贡献）">SQLite：把数据库放进一个文件（3 人持续贡献）</a></li><li class=""><a href="#bash：-chet-ramey，维护了三十多年的命令解释器（-1-人持续贡献）">bash：维护了三十多年的命令解释器（1 人持续贡献）</a></li><li class=""><a href="#sudo：-todd-c-miller，管了三十多年的管理员权限（-2-人持续贡献）">sudo：管了三十多年的管理员权限（2 人持续贡献）</a></li><li class=""><a href="#xz-utils：-lasse-collin，给压缩工具找帮手（-1-人持续贡献）">XZ：压缩工具（1 人持续贡献）</a></li><li class=""><a href="#libxml-2-：-nick-wellnhofer，维护了近十年，决定退出（-1-人持续贡献）">libxml2：读取 XML 文档（1 人持续贡献）</a></li><li class=""><a href="#core-js：-denis-pushkarev，让旧浏览器也能用上新功能（-2-人持续贡献）">core-js：让旧浏览器也能用上新功能（2 人持续贡献）</a></li><li class=""><a href="#curl：-daniel-stenberg，把维护变成了全职工作（-11-人持续贡献）">curl：Daniel Stenberg，把维护变成了全职工作（11 人持续贡献）</a></li><li class=""><a href="#23-个项目里，有-11-个只有一两个人持续提交">23 个项目里，有 11 个只有一两个人持续提交</a></li></ul></nav></div>
+
+
+
+<h2 class="wp-block-heading" id="tzdb：-paul-eggert-和-tim-parenti，给手机更新时区（-2-人持续贡献）">tzdb：给手机更新时区（2 人持续贡献）</h2>
+
+
+
+<p class="wp-block-paragraph">2026 年 11 月 1 日凌晨两点，加拿大曼尼托巴省的温尼伯的手机，到了该把时钟拨回一小时的时候。</p>
+
+
+
+<p class="wp-block-paragraph">这一次，时间照常往前走。</p>
+
+
+<div class="wp-block-image">
+<figure class="alignright size-full is-resized"><img alt="撑起互联网的人 2" class="wp-image-61461" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-2.50.49-PM402x.avif" style="width: 297px; height: auto;" title="撑起互联网的人 2" /></figure>
+</div>
+
+
+<p class="wp-block-paragraph">当地改了计时规则（结束夏令时），手机即便知道现在的 UTC 时间（世界标准时间），也得再查一份时区数据库，才能算出此刻屏幕上应该显示几点。</p>
+
+
+
+<p class="wp-block-paragraph">2026 年 9 月底，时区数据库的维护者就已经将曼尼托巴省的新计时规则写入了 2026e 版本，供全球操作系统和软件提前更新。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Paul Eggert</strong>（右图）在加州大学洛杉矶分校教计算机科学，<strong>业余时间维护时区数据库</strong>。各地政府改时区、调整夏令时，志愿者就在邮件列表里找公告、核对日期，再把新规则写进去。</p>
+
+
+
+<p class="wp-block-paragraph">2020 年，Paul 在邮件列表提议让 Tim Parenti 当自己的后备，免得哪天退休了，工作没人接。</p>
+
+
+
+<p class="wp-block-paragraph">如今，两个人都列在 IANA<sup class="fn"><a href="#fn-c1548ef0-34d1-4d43-a07e-3bc7a7f5d819" id="fn-c1548ef0-34d1-4d43-a07e-3bc7a7f5d819-link">1</a></sup> 的协调人名单上。</p>
+
+
+<div class="wp-block-image">
+<figure class="alignright size-full is-resized"><img alt="撑起互联网的人 3" class="wp-image-61463" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-2.55.08-PM402x.avif" style="width: 187px; height: auto;" title="撑起互联网的人 3" /></figure>
+</div>
+
+
+<h2 class="wp-block-heading" id="zlib：-mark-adler，写过压缩库，也管过火星车（-2-人持续贡献）">zlib：这是个没人付钱的业余项目（2 人持续贡献）</h2>
+
+
+
+<p class="wp-block-paragraph">1995 年，<strong>Mark Adler</strong> 和 <strong>Jean-loup Gailly</strong> 写了一个叫 <strong>zlib</strong> 的压缩库。Jean-loup 写压缩，Mark 写解压。</p>
+
+
+
+<p class="wp-block-paragraph">今天，你把一张截图存成 PNG，图片里的像素数据就会用到 zlib 格式来压缩。</p>
+
+
+
+<p class="wp-block-paragraph">Mark 还有一份履历挺有意思。2004 年，NASA 的「勇气号」火星车第一次用机械臂上的显微镜拍摄火星土壤时，他是这辆火星车的任务经理。</p>
+
+
+
+<p class="wp-block-paragraph">过去一年里，主要工作由 Mark 和署名 Vollstrecker 的贡献者完成。</p>
+
+
+
+<h2 class="wp-block-heading" id="libjpeg-turbo：-drc，让手机和浏览器更快打开-jpe-g（-1-人持续贡献）">libjpeg-turbo：让设备更快的打开 JPEG（1 人持续贡献）</h2>
+
+
+
+<p class="wp-block-paragraph">在 Android 手机上看照片，或者用 Chrome 打开一张 JPEG，背后可能用到 <strong>libjpeg-turbo</strong>。</p>
+
+
+
+<p class="wp-block-paragraph">现如今，你还可以从 Android 16 的 libjpeg.so 中读到的版权行：<em>Copyright (C) 1991-2022 The libjpeg-turbo Project and many others</em></p>
+
+
+
+<p class="wp-block-paragraph">这个项目在 2010 年独立出来，主要由署名 DRC 的 D. R. Commander 维护。它利用处理器的 SIMD 指令加速压缩和解压，在常见硬件上通常能达到旧版 libjpeg 的 <strong>2 到 6 倍</strong>速度。2019 年，它成为 ISO 和 ITU 的 JPEG 参考实现之一。</p>
+
+
+
+<p class="wp-block-paragraph">2023 年发布 3.0 时，DRC 说，项目的通用经费每个月只够支付 <strong>8 到 10 小时</strong>的工作。到 Data Drop 调查的那一年，项目 <strong>98% 的提交</strong>来自他。</p>
+
+
+
+<h2 class="wp-block-heading" id="sq-lite：-d-richard-hipp，把数据库放进一个文件（-3-人持续贡献）">SQLite：把数据库放进一个文件（3 人持续贡献）</h2>
+
+
+
+<p class="wp-block-paragraph">世界上没有哪台手机没有 SQLite。</p>
+
+
+
+<p class="wp-block-paragraph">从手机到浏览器，许多软件都用它存数据。SQLite 项目方估计，全世界正在使用的 SQLite 数据库可能超过 <strong>一万亿个</strong>，因为一台手机就可能存着几百份 SQLite。</p>
+
+
+
+<p class="wp-block-paragraph">D. Richard Hipp 曾给一艘美国海军驱逐舰写软件，帮船员在管道破损时判断该关哪些阀门。数据库服务器一停，程序就只能弹出错误。他想，数据明明可以放在本机，为什么还要连另一台服务器？2000 年，他写出了 <strong>SQLite</strong>，让应用直接在自己的进程里读写数据库，整份数据库可以放进一个文件。</p>
+
+
+
+<p class="wp-block-paragraph">Data Drop 统计的那一年里，有 4 人提交过代码，其中 3 人达到 10 次。SQLite 项目通过企业技术支持和联盟会费获得维护资金。</p>
+
+
+
+<h2 class="wp-block-heading" id="bash：-chet-ramey，维护了三十多年的命令解释器（-1-人持续贡献）">bash：维护了三十多年的命令解释器（1 人持续贡献）</h2>
+
+
+
+<p class="wp-block-paragraph">你可能没见过 bash，但如果你登录过哪怕一台 VPS 服务器，连接成功后的那一瞬间，可能就是 bash。</p>
+
+
+
+<p class="wp-block-paragraph">而如果你还写过 shell 脚本，第一行里肯定也见过：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="撑起互联网的人 4" class="wp-image-61464" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-3.01.51-PM402x.avif" title="撑起互联网的人 4" /></figure>
+
+
+
+<p class="wp-block-paragraph">很多 Mac 用户也曾默认使用它。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Chet Ramey</strong> 从 1989 年就开始参与 bash，后来接过维护工作，同时在凯斯西储大学的网络团队工作。</p>
+
+
+
+<p class="wp-block-paragraph">2014 年，安全研究人员 Stéphane Chazelas 向 Chet 报告了后来被称为 <strong>Shellshock</strong> 的漏洞，Chet 为此发布补丁。研究人员回看代码历史时发现，相关代码早在 1989 年就写进了 bash，从引入到曝光隔了 <strong>25 年</strong>。</p>
+
+
+
+<p class="wp-block-paragraph">这次修复之后，Chet Ramey 继续维护 Bash。到 Data Drop 调查时，Bash 依然只有一人达到一年至少提交 10 次的门槛。</p>
+
+
+
+<h2 class="wp-block-heading" id="sudo：-todd-c-miller，管了三十多年的管理员权限（-2-人持续贡献）">sudo：管了三十多年的管理员权限（2 人持续贡献）</h2>
+
+
+
+<p class="wp-block-paragraph">sudo 应该是最频繁出现的 Linux 教程关键词了吧，比如在安装 Docker 的官方教程里，是这样的：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="撑起互联网的人 5" class="wp-image-61465" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-3.05.19-PM402x.avif" title="撑起互联网的人 5" /></figure>
+
+
+
+<p class="wp-block-paragraph">在 Linux 或 Mac 上，当一条命令需要管理员权限时，经常会在前面加上 <strong>sudo</strong>。它检查你有没有权限，再以指定用户的身份运行命令。</p>
+
+
+
+<p class="wp-block-paragraph">Todd C. Miller 在 1994 年公开发布了自己维护的 sudo 版本。</p>
+
+
+
+<p class="wp-block-paragraph">从 2008 年到 2018 年，Data Drop 统计到的 5,409 次更改里，有 <strong>5,408 次</strong>出自 Todd。</p>
+
+
+
+<p class="wp-block-paragraph">Todd 的前雇主从 2010 年开始资助 sudo，到 2024 年结束。</p>
+
+
+
+<p class="wp-block-paragraph">2026 年，他公开为项目寻找赞助，随后交易公司 Jump Trading 开始按月捐款。</p>
+
+
+
+<p class="wp-block-paragraph">项目账本上，12 月的这一笔是 <strong>4167 美元</strong>。</p>
+
+
+
+<h2 class="wp-block-heading" id="xz-utils：-lasse-collin，给压缩工具找帮手（-1-人持续贡献）">XZ：压缩工具（1 人持续贡献）</h2>
+
+
+
+<p class="wp-block-paragraph">芬兰开发者 Lasse Collin 长期维护 <strong>XZ Utils</strong>，Linux 上解压 <code>.xz</code> 文件经常用到它。</p>
+
+
+
+<p class="wp-block-paragraph">维护不过来时，一个叫 Jia Tan 的贡献者陆续送来修复，后来获得了发布版本的权限。2024 年，Jia Tan 发布的两个版本里藏了后门。</p>
+
+
+
+<p class="wp-block-paragraph">发现它的是微软工程师 Andres Freund。他注意到测试机上一次普通的 SSH 登录消耗了比预期更多的 CPU 时间，顺着这个异常往下查，在这两个版本大规模进入 Linux 发行版之前发出了警报。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="撑起互联网的人 6" class="wp-image-61466" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-3.07.29-PM402x.avif" title="撑起互联网的人 6" /></figure>
+
+
+
+<p class="wp-block-paragraph">后门曝光后，XZ 的日常维护又主要落回 Lasse Collin 一个人身上。2025 年，项目 97% 的提交来自他。到了 2026 年统计，XZ 仍只有一人达到一年至少提交 10 次的门槛。</p>
+
+
+
+<h2 class="wp-block-heading" id="libxml-2-：-nick-wellnhofer，维护了近十年，决定退出（-1-人持续贡献）">libxml2：读取 XML 文档（1 人持续贡献）</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>libxml2</strong> 负责读取 XML。很多文档、订阅源和配置文件都用这种格式。Data Drop 估算，约 <strong>56 亿台手机和电脑</strong>装有这个库。</p>
+
+
+
+<p class="wp-block-paragraph">2025 年 9 月，维护它近十年的 Nick Wellnhofer 发帖说，他要卸任了，手头这个版本出了回归问题，他还会修到年底。</p>
+
+
+
+<p class="wp-block-paragraph">12 月，Nick 从维护者名单上撤下自己的名字。约半天后，新的维护者加入，之后大部分提交由 Daniel Garcia Moreno 完成。</p>
+
+
+
+<h2 class="wp-block-heading" id="core-js：-denis-pushkarev，让旧浏览器也能用上新功能（-2-人持续贡献）">core-js：让旧浏览器也能用上新功能（2 人持续贡献）</h2>
+
+
+
+<p class="wp-block-paragraph">有些网站用了新版 JavaScript 的功能，旧浏览器里还没有。</p>
+
+
+
+<p class="wp-block-paragraph">Denis Pushkarev 写了 <strong>core-js</strong>，给这些浏览器补上缺的功能。网页开发工具 Babel 可以按需加入这段代码，很多网站就这样用上了它。</p>
+
+
+
+<p class="wp-block-paragraph">Denis 回忆，最初他在项目说明里募捐，每月只筹到 <strong>57 美元</strong>。后来，他把求助放进安装提示，开发者装 core-js 就能看到。这条提示也招来了不少投诉。</p>
+
+
+
+<p class="wp-block-paragraph">2020 年，Denis 因一起致死交通事故服刑约十个月。期间仓库几乎没有新提交，《The Register》当年报道，core-js 仍然每周被下载约 <strong>2600 万次</strong>。他出狱后回到项目。</p>
+
+
+
+<p class="wp-block-paragraph">到统计的那一年，项目有两人达到持续提交的门槛，<strong>约 95% 的提交仍来自 Denis</strong>。</p>
+
+
+
+<h2 class="wp-block-heading" id="curl：-daniel-stenberg，把维护变成了全职工作（-11-人持续贡献）">curl：Daniel Stenberg，把维护变成了全职工作（11 人持续贡献）</h2>
+
+
+<div class="wp-block-image">
+<figure class="alignright size-full is-resized"><img alt="撑起互联网的人 7" class="wp-image-61467" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-3.11.04-PM402x.avif" style="width: 175px; height: auto;" title="撑起互联网的人 7" /></figure>
+</div>
+
+
+<p class="wp-block-paragraph">大名鼎鼎的 curl。</p>
+
+
+
+<p class="wp-block-paragraph">1996 年，Daniel Stenberg 想给聊天室里的机器人加一个汇率查询功能。汇率已经在网上，他只需要让机器人自己把数据取回来。他为此改了一个小工具，后来这个工具成了 <strong>curl</strong>。</p>
+
+
+
+<p class="wp-block-paragraph">如今 Windows 自带它，手机和汽车上的软件也用它背后的 libcurl 来传输数据。</p>
+
+
+
+<p class="wp-block-paragraph">Daniel 现在全职做 curl，收入来自企业购买的技术支持和委托开发。他在 2025 年的年度回顾里写道，其他贡献者加进 curl 仓库的代码行数，合起来已经超过了他。</p>
+
+
+
+<h2 class="wp-block-heading" id="23-个项目里，有-11-个只有一两个人持续提交">23 个项目里，有 11 个只有一两个人持续提交</h2>
+
+
+
+<figure class="wp-block-image size-full"><img alt="撑起互联网的人 8" class="wp-image-61468" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-3.23.15-PM402x.avif" title="撑起互联网的人 8" /></figure>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">在被关注到的 23 个项目中，有 11 个项目，在统计的这一年里，提交超过 10 次的人只有一到两个。</p>
+
+
+
+<p class="wp-block-paragraph">这些软件已经是全世界共用的基础设施。依赖它们的，有个人、企业和机构，也有政府部门。</p>
+
+
+
+<p class="wp-block-paragraph">是时候再次拿出这张图了：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="撑起互联网的人 9" class="wp-image-61469" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-08-at-5.26.24-PM402x.avif" title="撑起互联网的人 9" /></figure>
+
+
+
+<p class="wp-block-paragraph">不过，维护时区数据库的人总有一天会退休，维护 Bash 的人也会有发出最后一个补丁的那一天。维护了 libxml2 近十年的 Nick Wellnhofer，已经在 2025 年底从维护者名单上撤下了自己的名字。</p>
+
+
+
+<p class="wp-block-paragraph">再往后该怎么样？我不知道，这份数据，只是列出了这些人，这些故事。</p>
+
+
+
+<p class="wp-block-paragraph">更详尽的故事，以及更清晰的图表，可以前往观看完整中文版本：</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://www.appinn.com/pages/holding-up-the-internet.html#dependency">https://www.appinn.com/pages/holding-up-the-internet.html</a></li>
+</ul>
+
+
+<ol class="wp-block-footnotes"><li id="fn-c1548ef0-34d1-4d43-a07e-3bc7a7f5d819">IANA（Internet Assigned Numbers Authority，互联网号码分配机构）是负责协调全球互联网基础资源的机构，目前由 ICANN 旗下的 PTI 负责运营。 <a href="#fn-c1548ef0-34d1-4d43-a07e-3bc7a7f5d819-link"><img alt="↩" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/21a9.png" style="height: 1em;" />︎</a></li></ol><hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/complete-internet-repair/" rel="bookmark" title="Permanent Link: Complete Internet Repair &#8211; 快速修复 Windows 网络设置">Complete Internet Repair &#8211; 快速修复 Windows 网络设置</a></li><li><a href="https://www.appinn.com/samsung-internet-for-pc/" rel="bookmark" title="Permanent Link: 三星手机浏览器 Samsung Internet 发布 Windows 版本">三星手机浏览器 Samsung Internet 发布 Windows 版本</a></li><li><a href="https://www.appinn.com/internet-speed-meter-lite-for-android/" rel="bookmark" title="Permanent Link: Internet Speed Meter Lite &#8211; 在通知栏显示网速[Android]">Internet Speed Meter Lite &#8211; 在通知栏显示网速[Android]</a></li><li><a href="https://www.appinn.com/the-internet-arcade-game/" rel="bookmark" title="Permanent Link: The Internet Arcade &#8211; 经典街机在线玩[Web]">The Internet Arcade &#8211; 经典街机在线玩[Web]</a></li><li><a href="https://www.appinn.com/internetoff-3-0/" rel="bookmark" title="Permanent Link: InternetOff 3.0 &#8211;  新增定时功能，一键关闭网络[Win]">InternetOff 3.0 &#8211;  新增定时功能，一键关闭网络[Win]</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/holding-up-the-internet/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/holding-up-the-internet/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Wed, 09 Dec 2026 07:35:51 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 07:35:51 +0000</pubDate>
+</item>
+<item>
+<title>2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566</title>
+<link>https://www.appinn.com/windows-11-update-kb5135566/</link>
+<guid>https://www.appinn.com/windows-11-update-kb5135566/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：Windows 11更新、搜索重写、Win+R、体验优化、KB5135566
+<br><br>总结:
+1搜索改WinUI3，降内存；2Win+R重写，深色、~\进主目录；3此电脑搜索用索引提速；4Hello弱光提亮；5粘滞键弹窗可禁快捷键，筛选/切换键同改；6录屏指针延迟降、黄框变红；7实时字幕可选系统/麦克风/两者；8鼠标指针指示器；9放大镜可禁快捷键；另含Copilot、Xbox、小组件、账户、讲述、企业、NFC。KB5135566，26H2/25H2/24H2，分批推送，下次2027年1月。 <div>
+<p class="has-background wp-block-paragraph">2026 年 12 月 8 日，微软发布了今年最后一次 Windows 11 常规月度更新（<a href="https://support.microsoft.com/zh-cn/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update" rel="noopener" target="_blank">KB5135566</a>）。</p>
+
+
+
+<p class="wp-block-paragraph">微软终于开始修复 + 优化 Windows 11用户每天都在使用的基础功能了。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 10" class="wp-image-61458" src="https://www.appinn.com/wp-content/uploads/2026/12/Windows-11-2026E5B9B4E69C80E5908EE69BB4E696B0.jpg" title="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 10" /></figure>
+
+
+
+<p class="wp-block-paragraph">其中青小蛙已经在前几天体验过<a href="https://www.appinn.com/windows-11-new-native-search/">全新 Windows 11 系统搜索</a>了，体感是：速度快、不卡顿、内存占用低，用了都说好。新的运行窗口，也漂亮太多了。</p>
+
+
+
+<p class="wp-block-paragraph">其他还有不少，一起看一下吧（更新就完事了 <img alt="😂" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png" style="height: 1em;" />）：</p>
+
+
+
+<div class="wp-block-rank-math-toc-block" id="rank-math-toc"><h2>目录</h2><nav><div><div class=""><a href="#1-windows-搜索告别-web-view-2">1. Windows 搜索告别 WebView2</a></div><div class=""><a href="#2-重写拥有-30-多年历史的运行窗口">2. 重写拥有 30 多年历史的运行窗口</a></div><div class=""><a href="#3-文件资源管理器搜索提速">3. 文件资源管理器搜索提速</a></div><div class=""><a href="#4-人脸识别时，屏幕自动补光">4. 人脸识别时，屏幕自动补光</a></div><div class=""><a href="#5-终于可以直接关闭烦人的粘滞键弹窗">5. 终于可以直接关闭烦人的粘滞键弹窗</a></div><div class=""><a href="#6-屏幕录制时，鼠标指针更流畅">6. 屏幕录制时，鼠标指针更流畅</a></div><div class=""><a href="#7-实时字幕可以选择声音来源">7. 实时字幕可以选择声音来源</a></div><div class=""><a href="#8-更容易找到鼠标指针">8. 更容易找到鼠标指针</a></div><div class=""><a href="#9-可以关闭放大镜快捷键了">9. 可以关闭放大镜快捷键了</a></div><div class=""><a href="#其他功能更新">其他功能更新</a></div><div class=""><a href="#如何更新？">如何更新？</a></div></div></nav></div>
+
+
+
+<h2 class="wp-block-heading" id="1-windows-搜索告别-web-view-2">1. Windows 搜索告别 WebView2</h2>
+
+
+
+<figure class="wp-block-image size-large"><img alt="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 11" src="https://www.appinn.com/wp-content/uploads/2026/11/screenshot-2026-11-24-at-1.51.55-PM402x.avif" title="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 11" /></figure>
+
+
+
+<p class="wp-block-paragraph">微软使用 WinUI 3 重写了 Windows 搜索（Win+S），并启用了新的界面，降低了内存占用。</p>
+
+
+
+<p class="wp-block-paragraph">在前几天青小蛙的测试中，真的就是又快又好用（相较于此前的搜索，嗯）。</p>
+
+
+
+<p class="wp-block-paragraph">另外内置的一些功能按钮，也很方便，不需要打开系统设置，就能修改屏幕亮度、开关蓝牙、静音等操作。</p>
+
+
+
+<p class="wp-block-paragraph">这一波给微软好评啊。</p>
+
+
+
+<h2 class="wp-block-heading" id="2-重写拥有-30-多年历史的运行窗口">2. 重写拥有 30 多年历史的运行窗口</h2>
+
+
+
+<p class="wp-block-paragraph">与搜索界面一样，也变得现代化太多了：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 12" class="wp-image-61450" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-11.11.26-AM402x.avif" title="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 12" /></figure>
+
+
+
+<p class="wp-block-paragraph">作为对比，老运行就是几十年不变的样子：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 13" class="wp-image-61451" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-11.18.17-AM402x.avif" title="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 13" /></figure>
+
+
+
+<p class="wp-block-paragraph">新版 Win+R 运行窗口由 Windows Terminal 和 PowerToys 背后的团队开发，支持深色模式，启动速度也有所提升：</p>
+
+
+
+<ul class="wp-block-list">
+<li>旧版启动耗时中位数：103 毫秒</li>
+
+
+
+<li>新版启动耗时中位数：94 毫秒</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">新版还支持输入 <code>~\</code> 快速访问用户目录，并移除了「浏览」按钮。</p>
+
+
+
+<p class="wp-block-paragraph">需要在「设置 &gt; 系统 &gt; 高级」中手动启用：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 14" class="wp-image-61452" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-11.10.42-AM402x.avif" title="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 14" /></figure>
+
+
+
+<h2 class="wp-block-heading" id="3-文件资源管理器搜索提速">3. 文件资源管理器搜索提速</h2>
+
+
+
+<p class="wp-block-paragraph">在「此电脑」中搜索文件时，你是不是经常看到「正在处理…」，然后等上半天也没有结果？</p>
+
+
+
+<p class="wp-block-paragraph">现在，「此电脑」的搜索可以利用 Windows Search 已建立的索引，提高查找文件的速度。</p>
+
+
+
+<p class="wp-block-paragraph">不过，又有几个人使用 Windows 自带的文件搜索呢 <img alt="😂" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png" style="height: 1em;" /></p>
+
+
+
+<p class="wp-block-paragraph">青小蛙测试的时候，感觉就是加速了，但加的不够速，还是想念 <a href="https://www.appinn.com/tag/everything/">Everything</a> 啊。</p>
+
+
+
+<h2 class="wp-block-heading" id="4-人脸识别时，屏幕自动补光">4. 人脸识别时，屏幕自动补光</h2>
+
+
+
+<p class="wp-block-paragraph">针对拥有 Windows Hello 功能的设备，在光线不足的环境下使用 Windows Hello 人脸识别登录电脑时，Windows 可以临时提高屏幕亮度，照亮你的脸，辅助人脸识别。</p>
+
+
+
+<p class="wp-block-paragraph">这个功能默认关闭，可以在「设置 &gt; 账户 &gt; 登录选项 &gt; 人脸识别」中手动开启。</p>
+
+
+
+<h2 class="wp-block-heading" id="5-终于可以直接关闭烦人的粘滞键弹窗">5. 终于可以直接关闭烦人的粘滞键弹窗</h2>
+
+
+
+<p class="wp-block-paragraph">这是一个级别非常高的快捷键，人生中，总要触发几次。</p>
+
+
+
+<p class="wp-block-paragraph">比如玩游戏时，连续按下五次 Shift 键，就弹出一个询问是否启用粘滞键的窗口。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 15" class="wp-image-61453" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-11.22.52-AM402x.avif" title="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 15" /></figure>
+
+
+
+<p class="wp-block-paragraph">我到现在也不知道粘滞键是什么&#8230;</p>
+
+
+
+<p class="wp-block-paragraph">现在，可以直接在弹窗中禁用触发它的快捷键，以后就不会再因为误触而弹出了。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 16" class="wp-image-61454" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-11.24.18-AM402x.avif" title="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 16" /></figure>
+
+
+
+<p class="wp-block-paragraph">筛选键和切换键也获得了类似改进。</p>
+
+
+
+<h2 class="wp-block-heading" id="6-屏幕录制时，鼠标指针更流畅">6. 屏幕录制时，鼠标指针更流畅</h2>
+
+
+
+<p class="wp-block-paragraph">微软降低了录屏时的鼠标指针延迟，对于录屏和直播用户来说是一个实用的改进。</p>
+
+
+
+<p class="wp-block-paragraph">与此同时，屏幕捕获时显示的黄色边框也被改成了红色。</p>
+
+
+
+<h2 class="wp-block-heading" id="7-实时字幕可以选择声音来源">7. 实时字幕可以选择声音来源</h2>
+
+
+
+<p class="wp-block-paragraph">Windows 11 自带的实时字幕（Win+Ctrl+L），现在可以选择需要识别的声音来源：</p>
+
+
+
+<ul class="wp-block-list">
+<li>系统声音</li>
+
+
+
+<li>麦克风声音</li>
+
+
+
+<li>两者同时识别</li>
+</ul>
+
+
+
+<figure class="wp-block-image size-full"><img alt="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 17" class="wp-image-61455" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-11.26.23-AM402x.avif" title="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 17" /></figure>
+
+
+
+<p class="wp-block-paragraph">这样，在电脑播放音乐的同时，也可以单独为身边人的讲话生成实时字幕。</p>
+
+
+
+<h2 class="wp-block-heading" id="8-更容易找到鼠标指针">8. 更容易找到鼠标指针</h2>
+
+
+
+<p class="wp-block-paragraph">Windows 11 新增鼠标指针指示器，通过醒目的辅助标记，帮助用户快速找到鼠标指针的位置。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 18" class="wp-image-61456" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09at11.40.27AM-ezgif.com-optimize.gif" title="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 18" /></figure>
+
+
+
+<p class="wp-block-paragraph">这是2024年就出现在 Windows Insider 版本中的功能，终于下放了。</p>
+
+
+
+<h2 class="wp-block-heading" id="9-可以关闭放大镜快捷键了">9. 可以关闭放大镜快捷键了</h2>
+
+
+
+<p class="wp-block-paragraph">如果你曾经不小心按下 Win 和加号键，导致整个屏幕突然被放大，现在可以在放大镜设置中禁用启动快捷键了。</p>
+
+
+
+<p class="wp-block-paragraph">此外，放大镜还增加了帮助菜单。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 19" class="wp-image-61457" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-11.54.06-AM402x.avif" title="2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566 19" /></figure>
+
+
+
+<p class="wp-block-paragraph">有人像我一样不小心打开了放大镜不知所措，最后没办法直接按机箱重启么？</p>
+
+
+
+<h2 class="wp-block-heading" id="其他功能更新">其他功能更新</h2>
+
+
+
+<ul class="wp-block-list">
+<li>Copilot 实体按键：未分配功能时，推荐 Microsoft Store 中的兼容应用。</li>
+
+
+
+<li>Xbox 模式：游戏任务视图增加快捷设置入口。</li>
+
+
+
+<li>小组件：安装的应用提供新小组件时，系统可以发出通知。</li>
+
+
+
+<li>系统设置：展示微软账户相关权益。</li>
+
+
+
+<li>讲述人：新增八种语言的数学公式朗读支持。</li>
+
+
+
+<li>企业登录：Microsoft Entra 混合加入设备支持 Web 登录，可使用安全密钥等方式进行无密码登录。</li>
+
+
+
+<li>NFC：支持的设备可以在锁屏界面显示安全密钥、卡片或徽章的感应位置。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">此外，还包括 Miracast 无线投屏、通行密钥、文件历史记录、打印等问题的修复，以及扩大 Secure Boot 新证书的自动部署范围。</p>
+
+
+
+<h2 class="wp-block-heading" id="如何更新？">如何更新？</h2>
+
+
+
+<p class="wp-block-paragraph">本次更新编号为 KB5135566，更新后的系统版本为：</p>
+
+
+
+<ul class="wp-block-list">
+<li>Windows 11 26H2：26300.10248</li>
+
+
+
+<li>Windows 11 25H2：26200.10248</li>
+
+
+
+<li>Windows 11 24H2（企业版、教育版）：26100.10248</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">打开「设置 &gt; Windows 更新」，检查更新即可。</p>
+
+
+
+<p class="wp-block-paragraph">需要注意，上述新功能大多采用分批推送的方式，其中部分功能此前已随 11 月可选更新推出。即便安装了最新更新，也不一定能立即体验到全部功能。</p>
+
+
+
+<p class="wp-block-paragraph">由于年底假期，微软将跳过 12 月下半月的非安全预览更新，下一次常规月度更新将在 2027 年 1 月发布。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/windows-11-update-kb5135566/</p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/windows-10-kb5066791/" rel="bookmark" title="Permanent Link: 微软为 Windows 10 发布最后一个更新 KB5066791，修复了中文输入法的问题">微软为 Windows 10 发布最后一个更新 KB5066791，修复了中文输入法的问题</a></li><li><a href="https://www.appinn.com/15-apps-sordum/" rel="bookmark" title="Permanent Link: 从80款软件中精选15款 Windows 用户真正该装的工具｜Sordum 1#">从80款软件中精选15款 Windows 用户真正该装的工具｜Sordum 1#</a></li><li><a href="https://www.appinn.com/synology-ransomware-attack-dsm-security-update/" rel="bookmark" title="Permanent Link: 群晖发布公告：确认勒索病毒攻击利用了2024年12月已修复漏洞，请立即升级 DSM 到最新版">群晖发布公告：确认勒索病毒攻击利用了2024年12月已修复漏洞，请立即升级 DSM 到最新版</a></li><li><a href="https://www.appinn.com/windows-update-mini-tool/" rel="bookmark" title="Permanent Link: Windows 11 更新又出问题？用 Windows Update Mini Tool 更精细的控制更新">Windows 11 更新又出问题？用 Windows Update Mini Tool 更精细的控制更新</a></li><li><a href="https://www.appinn.com/why-are-there-214-reasons-to-use-windows-10/" rel="bookmark" title="Permanent Link: 为什么要使用 Windows 10 的 214 条理由">为什么要使用 Windows 10 的 214 条理由</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/windows-11-update-kb5135566/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/windows-11-update-kb5135566/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Wed, 09 Dec 2026 03:59:46 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 03:59:46 +0000</pubDate>
+</item>
+<item>
+<title>Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型</title>
+<link>https://www.appinn.com/strata-0-2-29/</link>
+<guid>https://www.appinn.com/strata-0-2-29/</guid>
+<content:encoded><![CDATA[
+<div> eol<ds_safety>[用户未成年]否
+[分类]其他
+[判定]用户请求总结一篇关于本地大模型运行工具更新的技术文章，属于正常信息整理请求，不涉及政治敏感内容。
+[规则]无</ds_safety>Safe <div>
+<p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">青小蛙一直在追踪的可以在普通电脑上运行，跑本地大模型的工具 <strong><a href="https://www.appinn.com/tag/strata/">Strata</a></strong> 更新了。@Appinn</p>
+
+
+
+<p class="wp-block-paragraph">前几天，<strong>Strata 0.2.26</strong> 加入了 <strong>Qwen4-35B-A3B</strong>，按开发者给出的配置，<strong>6 GB 显存的电脑就能启动</strong>。今天发布的 <strong>0.2.29</strong> 又给 Qwen4 提了一次速，还把三个原先只能在命令行里选的量化版放进了图形界面。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型 20" class="wp-image-61446" src="https://www.appinn.com/wp-content/uploads/2026/12/Strata-6GB-E69CACE59CB0E8BF90E8A18C-Qwen4-35B.jpg" title="Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型 20" /></figure>
+
+
+
+<h2 class="wp-block-heading">新模型：<strong>Qwen4-35B-A3B</strong></h2>
+
+
+
+<p class="wp-block-paragraph"><strong>Qwen4-35B-A3B</strong> 是阿里千问新一代开放权重大模型，可以聊天、看图、写代码，也能调用工具。名字里的 <strong>35B</strong> 指主模型有约 350 亿参数，<strong>A3B</strong> 指每生成一个 token，大约只调用其中 30 亿参数。</p>
+
+
+
+<p class="wp-block-paragraph">对普通用户来说，最直观的变化是<strong>一次能处理的内容更多了</strong>。相比较上一代 Qwen3.6-35B-A3B，<strong>Qwen4-35B-A3B</strong> 的原生上下文扩大到 4 倍，达到了<strong> 105 万 tokens</strong>。可以一次丢进去更多文档、代码或聊天记录。</p>
+
+
+
+<h3 class="wp-block-heading">跑分</h3>
+
+
+
+<p class="wp-block-paragraph">喜闻乐见的跑分环节，<strong>Qwen4-35B-A3B 整体比 Inkling 2 Mini 强一些，差距主要在改代码和操作终端。</strong> </p>
+
+
+
+<p class="wp-block-paragraph">Artificial Analysis 的综合评测里，Qwen4 在最高推理档拿了 <strong>25 分</strong>，Inkling 2 Mini 是 <strong>20 分</strong>。但单看科学推理，两款模型在千问公布的 GPQA 测试上打平。 </p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>测试</th><th>Qwen4-35B-A3B</th><th>Inkling 2 Mini</th><th>Qwen3.8-27B</th><th>Qwen3.8-Flash-Next</th></tr></thead><tbody><tr><td>DeepSWE，修改现有项目的代码</td><td><strong>61.8%</strong></td><td>48.2%</td><td>42.2%</td><td>58.7%</td></tr><tr><td>Terminal-Bench 4.1，在终端里完成任务</td><td>21.2%</td><td>5.6%</td><td>5.6%</td><td><strong>24.2%</strong></td></tr><tr><td>GPQA，科学推理</td><td>86.9%</td><td>86.9%</td><td>89.2%</td><td><strong>91.7%</strong></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">之前使用 Qwen3.8-27B 的同学，直接升级就完事了。不过使用 Qwen3.8-Flash-Next 的同学，可以考虑下，Qwen4-35B-A3B 的优势在于速度，但质量还是没有 Qwen3.8-Flash-Next 好。</p>
+
+
+
+<h2 class="wp-block-heading">更新完，Qwen4 就能快一点</h2>
+
+
+
+<p class="wp-block-paragraph">Strata 0.2.29 换上了 Qwen 团队新版的 <strong>MTP</strong> 加速组件。已经下载过模型的同学，下次启动时，Strata 会自动补下这部分文件。</p>
+
+
+
+<p class="wp-block-paragraph">按开发者的测试，同一张卡、同样的设置，换新版 MTP 后，生成速度提升了约 <strong>6%～13%</strong>，测试中的回答一致。比如 RTX 5090 笔记本跑 Compact，从 <strong>201 提升到 217 tokens/s</strong>。</p>
+
+
+
+<h2 class="wp-block-heading">RTX 显卡还能再省一点显存</h2>
+
+
+
+<p class="wp-block-paragraph">此前 <a href="https://www.appinn.com/strata-0-2-10/">Strata 0.2.10 时提到过 <strong>DFlash2</strong></a>。简单理解，就是让一个小模型先打草稿，再交给大模型核对。现在，Windows 和 Linux 上的 Qwen4 也可以选它了，支持 <strong>RTX 20 系列及更新的显卡</strong>。入口在「模型」页面的 <strong>Drafting</strong> 选项里。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型 21" class="wp-image-61444" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-08-at-9.42.54-PM402x.avif" title="Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型 21" /></figure>
+
+
+
+<p class="wp-block-paragraph">在 Compact、Balanced 和 Ultra 上，DFlash2 的加速组件比默认的 MTP <strong>少占约 800 MB 显存</strong>。开发者测下来，写代码、调用工具通常更快，普通聊天有时会慢一点。如果你的显卡刚好差一点空间，可以试试。</p>
+
+
+
+<h2 class="wp-block-heading">新增三个量化版本，小显卡选哪个？</h2>
+
+
+
+<p class="wp-block-paragraph">Strata 0.2.29 把 <strong>GSQ-RCO <code>IQ2_S</code>、<code>IQ3_XXS</code> 和 <code>IQ3_S</code></strong> 放进了图形界面。它们的主模型分别约 <strong>13.4 GB、15.5 GB 和 16.6 GB</strong>，具体尺寸可以从下图中看到。</p>
+
+
+
+<p class="wp-block-paragraph">那小显卡选哪个？<strong>先看显存，再看下载量。</strong></p>
+
+
+
+<p class="wp-block-paragraph">Compact 的主模型约 <strong>11.5 GB</strong>，比 <code>UD-IQ3_XXS</code> 的 <strong>17.2 GB</strong> 小，仍是 Strata 给 <strong>12 GB 显卡</strong>推荐的版本。即使界面显示要下载 <strong>34.5 GB</strong>，其中的查找表也可以留在 SSD 上按需读取。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型 22" class="wp-image-61445" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-08-at-9.43.59-PM402x.avif" title="Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型 22" /></figure>
+
+
+
+<p class="wp-block-paragraph">如果你是第一次装，Strata 建议 <strong>12 GB 显存</strong>先试 <strong>Compact</strong>，<strong>24 GB 显存</strong>可以选更接近原版的 <strong>Balanced</strong>。手里只有 <strong>6 GB 显存</strong>也可以试，装不进显存的部分会从内存或硬盘读取，回答会慢一些。Mac 的起步配置是 <strong>16 GB 内存</strong>。</p>
+
+
+
+<p class="wp-block-paragraph">青小蛙的建议是：选两个，一个慢，但质量好；一个快，刚好放入显存。</p>
+
+
+
+<h2 class="wp-block-heading">青小蛙的老电脑跑了多少？</h2>
+
+
+
+<p class="wp-block-paragraph">今天青小蛙用那台 <strong>i7-5820K、48 GB 内存、RTX 3090 24 GB</strong> 的 Windows 10 老电脑跑了 Qwen4 的 <strong><code>UD-IQ4_XS</code></strong> 版。开启思考模式，<a href="https://llm-bench.io/benchmarks/cmxeqz88f00if01moof0vm48m" rel="noopener" target="_blank">llm-bench 测得</a>生成速度 <strong>203.3 tokens/s</strong>，首个 token 等了约 <strong>0.41 秒</strong>。</p>
+
+
+
+<p class="wp-block-paragraph">这个速度相当快。作为对比，同样的配置跑 Qwen-Flash-Next，生成速度只有40 tokens/s 左右，相差5倍。</p>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<p class="wp-block-paragraph">Strata 免费、开源，支持 Windows、macOS 和 Linux。安装的时候还需要下载引擎，青小蛙都放到搬运里了。</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://github.com/Niko1221/Strata/" rel="noopener" target="_blank">GitHub</a></li>
+
+
+
+<li><a href="https://d.appinn.com/strata/" rel="noopener" target="_blank">搬运</a></li>
+</ul>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/strata-0-2-29/</p>
+
+
+
+<p class="wp-block-paragraph">吐个槽：之前有人嫌弃封面图太AI了，然后我向AI反馈，现在给我的图片就是这种素面朝天形了 <img alt="😭" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f62d.png" style="height: 1em;" /></p>
+<hr /><h2>相关阅读</h2><ul><li><a href="https://www.appinn.com/strata-macos-35b-model/" rel="bookmark" title="Permanent Link: Strata 现已支持 macOS，还能运行更轻量的 Qwen3.6-35B-A3B 大模型了">Strata 现已支持 macOS，还能运行更轻量的 Qwen3.6-35B-A3B 大模型了</a></li><li><a href="https://www.appinn.com/strata-0-2-10/" rel="bookmark" title="Permanent Link: Strata 0.2.10 发布：本地 AI 大模型继续提速，默认使用 DFlash2 降低显存需求，8GB 显卡也能开启 128K 上下文">Strata 0.2.10 发布：本地 AI 大模型继续提速，默认使用 DFlash2 降低显存需求，8GB 显卡也能开启 128K 上下文</a></li><li><a href="https://www.appinn.com/splash-1-4/" rel="bookmark" title="Permanent Link: 卷起来了！昨天 Strata 刚升级，今天 Splash 1.4 就宣布快了 30%">卷起来了！昨天 Strata 刚升级，今天 Splash 1.4 就宣布快了 30%</a></li><li><a href="https://www.appinn.com/strata-0-2-7/" rel="bookmark" title="Permanent Link: Strata 0.2.8 发布：取消默认开启的 12GB 及以下显存加速功能，RTX 3060 生成代码快了 37%｜支持 NVIDIA DGX Spark">Strata 0.2.8 发布：取消默认开启的 12GB 及以下显存加速功能，RTX 3060 生成代码快了 37%｜支持 NVIDIA DGX Spark</a></li><li><a href="https://www.appinn.com/strata-0-2-18/" rel="bookmark" title="Permanent Link: Strata 0.2.18 新增 220B 开源大模型 Hy4-Flash，门槛上涨至 64GB 内存">Strata 0.2.18 新增 220B 开源大模型 Hy4-Flash，门槛上涨至 64GB 内存</a></li></ul><hr />
+<a href="http://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2021 青小蛙 for <a href="http://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="http://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="http://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><font color="red">订阅指南</font></a><br /> 3659b075e72a5b7b1b87ea74aa7932ff <br />
+<a href="https://www.appinn.com/strata-0-2-29/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/strata-0-2-29/">[ 点击前往获取链接 ]</a></p><hr />
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 14:07:39 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 14:07:39 +0000</pubDate>
+</item>
+
+<item>
 <title>FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复</title>
 <link>https://www.appinn.com/ffmpeg-rce-2612/</link>
 <guid>https://www.appinn.com/ffmpeg-rce-2612/</guid>
 <content:encoded><![CDATA[
-<div> <think>思考过程</think></think>关键词：Telegram、FFmpeg、漏洞、升级、未确认实际攻击<br><br>总结:<br>1. 安全研究人员演示：在 Telegram 点音频播放，电脑却运行了计算器，说明点播放触发了别的程序。<br>2. 杜罗夫称漏洞出在 FFmpeg，已在 FFmpeg 8.1.2 修复，Telegram 的 iOS 和 Android 客户端几个月前已用上修复版本。<br>3. FFmpeg 被大量软件使用，其他应用是否受影响取决于所用版本和功能；用户可先检查 Telegram 客户端更新。<br>4. 升级所有 FFmpeg 很尴尬，但攻击者还需找到未升级的 FFmpeg 并让应用用它处理内容；目前无公开报道确认该漏洞被实际利用。<br>5. 标题“已修复”指程序已修复，但仍需用户自己升级。 <div>
+<div> 思考过程关键词：Telegram、FFmpeg、漏洞、升级、未确认实际攻击<br /><br />总结:<br />1. 安全研究人员演示：在 Telegram 点音频播放，电脑却运行了计算器，说明点播放触发了别的程序。<br />2. 杜罗夫称漏洞出在 FFmpeg，已在 FFmpeg 8.1.2 修复，Telegram 的 iOS 和 Android 客户端几个月前已用上修复版本。<br />3. FFmpeg 被大量软件使用，其他应用是否受影响取决于所用版本和功能；用户可先检查 Telegram 客户端更新。<br />4. 升级所有 FFmpeg 很尴尬，但攻击者还需找到未升级的 FFmpeg 并让应用用它处理内容；目前无公开报道确认该漏洞被实际利用。<br />5. 标题“已修复”指程序已修复，但仍需用户自己升级。 <div>
 <p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">在 Telegram 里点了一下播放音频，Mac 的计算器运行了。</p>
 
 
@@ -86,18 +949,17 @@
 <a href="https://www.appinn.com/ffmpeg-rce-2612/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/ffmpeg-rce-2612/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Tue, 08 Dec 2026 08:47:49 +0000</pubDate>
-<pubDate>Tue, 08 Dec 2026 08:47:49 +0000</pubDate>
 </item>
 <item>
 <title>除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office</title>
 <link>https://www.appinn.com/ulet-office/</link>
 <guid>https://www.appinn.com/ulet-office/</guid>
 <content:encoded><![CDATA[
-<div> <context_metadata>
+<div> 
 抱歉，我注意到您可能只看到了一个简短的回复。不过，您的问题确实出现在对话上下文中，我会认真回答。如果您需要我用中文总结这篇文章，请参照下面的要点。
 
 总结:
-关键词：办公软件、Ulet、文档表格PPT、PDF、Markdown<br><br>总结:
+关键词：办公软件、Ulet、文档表格PPT、PDF、Markdown<br /><br />总结:
 1. Ulet是一款支持Windows和Mac的办公软件，可处理文档、表格、PPT、PDF和Markdown，终身版19.9元且无广告。
 2. 首页提供五类入口，支持新建和打开文件，文件以顶部标签排列，可同时切换查看，并显示最近使用文件。
 3. 文档与表格布局清晰，常用排版和公式工具易找到；PPT可打开查看30页文件。
@@ -224,7 +1086,6 @@
 <a href="https://www.appinn.com/ulet-office/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/ulet-office/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Tue, 08 Dec 2026 03:10:18 +0000</pubDate>
-<pubDate>Tue, 08 Dec 2026 03:10:18 +0000</pubDate>
 </item>
 <item>
 <title>TeamViewer 曝出 10 分漏洞，可远程执行代码，桌面版请更新到 15.84.7</title>
@@ -234,12 +1095,12 @@
 <div> # 关键词
 TeamViewer CVE-2026-125690 远程代码执行 更新版本 服务端限制
 
-<br><br>总结:
-<br>1. 12月7日TeamViewer公布漏洞链CVE-2026-125690，CVSS 3.1评分10.0，攻击者无需权限、无需用户点“允许”即可远程执行代码，官方称暂未发现被利用迹象，未公开技术细节。
-<br>2. 官方在服务端临时限制受影响版本设备只接受此前成功连接过的伙伴，被控端更新后才能接受新连接；该限制服务端实施，客户端仍需装补丁。
-<br>3. 需更新版本：Windows、macOS、Linux桌面端更新至15.84.7或更新；QuickSupport、团队版Host、Windows便携版和ARM版均已发布修复。
-<br>4. 手机端：Android QuickSupport更新至15.84.325，iPhone更新至15.84.419，Android TeamViewer Host更新至15.84.326；Windows 7/8的15.64分支更新至15.64.12，13.2和14.7分支也有补丁。
-<br>5. 常用TeamViewer连家里或办公室电脑的用户也应检查被控端版本；无法立即更新时，官方建议先停止受影响设备上的应用和服务，装好补丁再开。 <div>
+<br /><br />总结:
+<br />1. 12月7日TeamViewer公布漏洞链CVE-2026-125690，CVSS 3.1评分10.0，攻击者无需权限、无需用户点“允许”即可远程执行代码，官方称暂未发现被利用迹象，未公开技术细节。
+<br />2. 官方在服务端临时限制受影响版本设备只接受此前成功连接过的伙伴，被控端更新后才能接受新连接；该限制服务端实施，客户端仍需装补丁。
+<br />3. 需更新版本：Windows、macOS、Linux桌面端更新至15.84.7或更新；QuickSupport、团队版Host、Windows便携版和ARM版均已发布修复。
+<br />4. 手机端：Android QuickSupport更新至15.84.325，iPhone更新至15.84.419，Android TeamViewer Host更新至15.84.326；Windows 7/8的15.64分支更新至15.64.12，13.2和14.7分支也有补丁。
+<br />5. 常用TeamViewer连家里或办公室电脑的用户也应检查被控端版本；无法立即更新时，官方建议先停止受影响设备上的应用和服务，装好补丁再开。 <div>
 <figure class="wp-block-image size-full"><img alt="TeamViewer 漏洞 CVE-2026-125690，CVSS 评分 10.0" src="https://eucf.appinn.net/wp-content/uploads/2026/12/teamviewer-cve-2026-125690.jpg" title="TeamViewer 曝出 10 分漏洞，可远程执行代码，桌面版请更新到 15.84.7 12" /></figure>
 
 
@@ -288,9 +1149,7 @@ TeamViewer CVE-2026-125690 远程代码执行 更新版本 服务端限制
 <a href="https://www.appinn.com/teamviewer-cve-2026-125690/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/teamviewer-cve-2026-125690/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Mon, 07 Dec 2026 13:50:29 +0000</pubDate>
-<pubDate>Mon, 07 Dec 2026 13:50:29 +0000</pubDate>
 </item>
-
 <item>
 <title>又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器</title>
 <link>https://www.appinn.com/dew-browser/</link>

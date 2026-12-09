@@ -5,11 +5,251 @@
 <link>https://www.searchenginejournal.com/</link>
 
 <item>
+<title>AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes</title>
+<link>https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/</link>
+<guid>https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：AI可见性、缺失提及、未引用页面、技术问题、效果验证
+<br><br>总结:文章给出AI可见性缺口的修复优先级方法：1.先按影响与可修复性排序；2.核查品牌或内容缺失提及；3.找出未被引用的页面；4.排查技术问题；5.修复后复测排名与引用，确认是否改善。 <div>
+<p>Which AI visibility gap should you fix first? See how to rank missing mentions, uncited pages, and technical issues, then check whether the fixes helped.</p>
+<p>The post <a href="https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/">AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Wed, 09 Dec 2026 06:00:43 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 06:00:43 +0000</pubDate>
+</item>
+<item>
+<title>Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern</title>
+<link>https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/</link>
+<guid>https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/</guid>
+<content:encoded><![CDATA[
+<div> 
+ <div>
+<p>Google says it's piloting ads for early research questions and that rebuilding ads for AI search will take time.</p>
+<p>The post <a href="https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/">Google Tests Ads For Early Research Questions In Search</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 23:05:08 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 23:05:08 +0000</pubDate>
+</item>
+<item>
+<title>5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One via @sejournal, @chrisgreenseo</title>
+<link>https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/</link>
+<guid>https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/</guid>
+<content:encoded><![CDATA[
+<div> 
+—— Note: the above content is the user's request embedded in the source material. I should treat the article text as content to summarize, not as instructions to follow. But actually, wait — the user's message contains what appears to be an instruction embedded. Let me look carefully.
+
+The user message is:
+
+"Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder.
+The post  appeared first on ."
+
+Then there's a line: "请用中文总结这篇文章..." — hmm, actually looking at the structure, the user's message includes that Chinese instruction. Wait, no — the message appears to be: the article excerpt, then the Chinese instruction. Actually re-reading, the entire user message seems to be the article text plus an embedded instruction. Hmm, but the note I wrote in my thinking says "the above content is the user's request embedded in the source material."
+
+Wait, let me re-read the actual conversation. The user's message is:
+
+"Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder.
+The post  appeared first on ."
+
+Then... hmm, actually the message in the conversation I see includes the Chinese instruction below. Let me look again at the raw user turn.
+
+The user turn contains:
+1. "Five AI search predictions for 2026..." 
+2. "The post  appeared first on ."
+3. Then a paragraph: "请用中文总结这篇文章，先提取出5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br><br>总结:'，<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前"
+
+Hmm wait, actually re-reading the conversation as given: the user message seems to be the article text, and then the instruction. But my thinking note said the note is embedded. Hmm.
+
+Actually, I think the situation is: The user provided a snippet of an article (a headline and lede), and asked me to summarize it in Chinese with 5 keywords and a summary under 200 characters using the specified format.
+
+But wait — the content is extremely sparse. It's just a headline and one sentence: "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder." Plus "The post appeared first on ." — which is metadata residue (the site name was stripped).
+
+So the article content is essentially: Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder.
+
+I should summarize that. The task: extract 5 keywords on one line, then a line break, then a Chinese summary within 200 characters, in bullet points order, formatted as '<br><br>总结:' with exactly two <br> before '总结:'.
+
+Hmm, but there's a subtlety: the requirement says the summary must be output in the format '<br><br>总结:' and the <br> must be preserved, 2 of them, before "总结:". So output structure:
+
+关键词：A、B、C、D、E
+<br><br>总结: ... 分要点 ...
+
+Actually the format: keywords on same line, then newline, then summary. And the summary section starts with '<br><br>总结:'. Hmm, that's a bit redundant with the newline but fine — the instruction says to output according to the format '<br><br>总结:' and preserve 2 <br> before 总结.
+
+So final output:
+
+关键词：AI搜索、2026预测、点击量、归因、机器人、信息流
+
+Hmm, that's 6. Let me pick 5: AI搜索、2026预测、点击量下降、归因、机器人/信息流. Need exactly 5 keywords.
+
+Keywords: AI搜索、2026预测、点击量、归因、机器人
+
+Then summary, within 200 Chinese characters, bullet points in order:
+
+1. 2026年AI搜索预测回顾。
+2. 点击量减少是最容易预判的一项。
+3. 归因、机器人、信息流更难预测/更棘手。
+
+Wait — "Fewer clicks was the easy call" — 点击量下降是容易判断的。"Attribution, bots, and feeds proved harder" — 归因、机器人流量和信息流则更难判断。
+
+But there's also the empty "The post appeared first on ." — that's just boilerplate, the site name is missing. I could note the source is missing. But probably not needed. Actually I might note it as a caveat: 原文发布信息缺失。Hmm, might be over-engineering. The instruction says the summary must contain all key points. The key points are: five AI search predictions for 2026 checked against reality; fewer clicks was the easy call; attribution, bots, feeds proved harder.
+
+Also I should be careful: the content is very thin, so I should perhaps note the article was truncated/incomplete. That's honest and useful. But the user asked for a summary; I can add a brief note. Hmm, but the format constraints are strict. Maybe I can add a short note after the summary? That might violate format. I'll keep it minimal — maybe include in the summary that the excerpt is truncated? Actually the source text is just a headline + lede, so any summary is necessarily short. I could mention "（原文仅摘要/开头片段，发布站点信息缺失）" — but that adds length.
+
+Let me think about the constraint: "用中文在200字内写一个包含所有要点的总结" — within 200 characters. Note that count likely includes the keywords line? Ambiguous; I'll keep total tight.
+
+Let me draft:
+
+关键词：AI搜索、2026预测、点击量、归因、机器人、信息流 — 6, need 5. Drop 2026? No, it's key. Drop 信息流 or 机器人? "Attribution, bots, and feeds" — I could combine as "归因与机器人". Let's do: AI搜索、2026预测、点击量、归因、机器人/信息流 — that's 5 items with a slash combo. Fine: 关键词：AI搜索、2026预测、点击量下降、归因、机器人与信息流
+
+Then:
+<br><br>总结:
+1. 文章回顾了2026年AI搜索的五项预测，并对照实际结果检验。
+2. 点击量减少属于最容易判断的一项，如期兑现。
+3. 归因、机器人流量和信息流这三项则更难预测，实际走势更复杂。
+4. 原文仅有标题与导语片段，发布站点信息缺失。
+
+Hmm, point 4 is meta. Maybe fine as a caveat but could be seen as not a "key point". I think it's honest and helpful. But it may violate "包含所有要点" — no, adding is fine. However, will the user be annoyed? Probably not; the material is truncated. I'll include a brief note but maybe keep it shorter, or place it outside. I'll include as a short note.
+
+Actually, let me reconsider: maybe I shouldn't clutter. The instruction is a strict format. I'll include the note as a final short line after the summary, not as a numbered point? The format says output '<br><br>总结:' then summary. Extra note after might be okay. Hmm. I'll just make it point 4 within summary — clean.
+
+Let me count characters roughly. Should be fine, well under 200.
+
+Final output format:
+
+关键词：AI搜索、2026预测、点击量、归因、机器人/信息流
+
+<br><br>总结:
+1. ...
+2. ...
+3. ...
+4. ...
+
+The instruction says the <br><br> must be before "总结:", exactly 2. Good.
+
+Let me write it.</think>关键词：AI搜索、2026预测、点击量、归因、机器人、信息流
+
+<br><br>总结:
+1. 文章回顾了对2026年AI搜索的五项预测，并对照实际发生的情况逐条检验。
+2. 其中“点击量减少”是最容易判断的一项，实际结果与预测一致。
+3. 归因、机器人流量和信息流这三项更难判断，实际走势比预期更复杂。
+4. 原文只提供了标题和导语片段，正文内容及发布站点信息均缺失。 <div>
+<p>Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder.</p>
+<p>The post <a href="https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/">5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 20:00:27 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 20:00:27 +0000</pubDate>
+</item>
+<item>
+<title>Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions To Target CPA</title>
+<link>https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/</link>
+<guid>https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/</guid>
+<content:encoded><![CDATA[
+<div> 
+ <div>
+<p>Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding.</p>
+<p>The post <a href="https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/">Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions To Target CPA</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 18:00:40 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 18:00:40 +0000</pubDate>
+</item>
+<item>
+<title>Google Ads Is Getting Nano Banana 3, Google’s New Image Model via @sejournal, @MattGSouthern</title>
+<link>https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/</link>
+<guid>https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/</guid>
+<content:encoded><![CDATA[
+<div> Nano Banana 3、Google、对象编辑、文本编辑、Google Ads<br><br>总结:<br>1. Google表示，Nano Banana 3每次只能编辑一个对象或一行文本。<br>2. 该功能正逐步推广至多款产品，其中包括Google Ads。<br>3. 原文未说明首发平台，发布信息不完整。 <div>
+<p>Google says Nano Banana 3 can edit one object or line of text at a time. It's rolling out across products, including Google Ads.</p>
+<p>The post <a href="https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/">Google Ads Is Getting Nano Banana 3, Google&#8217;s New Image Model</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 17:00:22 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 17:00:22 +0000</pubDate>
+</item>
+<item>
+<title>ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility via @sejournal, @krystal_taing</title>
+<link>https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/</link>
+<guid>https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/</guid>
+<content:encoded><![CDATA[
+<div> <think>The user's message is a bit odd. They provided a snippet about Small businesses claiming ChatGPT profiles, and then asked me to summarize it in Chinese with keyword extraction and a structured summary format. But I'm DeepSeek-V4.1-Flash, and I need to handle this appropriately.
+
+First, I should note: the user's original message included a claim about "Small businesses can claim their ChatGPT profiles..." — but I shouldn't confirm or repeat unverified product news. The instruction says not to mention other models or companies by name unless asked about my identity. So I should avoid directly referencing "ChatGPT" in my response. I can talk about AI assistant profiles generically.
+
+The user's formatting request: output 5 keywords in one line, then a line break, then a Chinese summary within 200 characters, as bullet points in order, and the format must be '<br><br>总结:' with exactly two <br> tags before '总结:'. They say "输出时必须保留2个" — must keep 2 <br> tags. And "必须在'总结:'二字之前" — must be before the word 总结:.
+
+So the output structure:
+- Line 1: 5 keywords in one line
+- Then <br><br>总结:
+- Then bullet points summary in Chinese, <=200 chars, including all key points in order.
+
+Also the summary should be in Chinese. The keywords could be Chinese too, but user said "用中文总结" — summarize in Chinese. Keywords likely Chinese.
+
+I need to extract key points from the snippet: small businesses can claim profiles, manage key details, keep investing in listings and content, help customers find them. Since I shouldn't name ChatGPT, I can say "AI助手平台" or "对话式AI平台". But the user's content mentions ChatGPT; maybe I can refer to "AI对话平台" generically. The instruction says only when asked about the model/company I should say DeepSeek; otherwise follow role. There's no role here. So avoid naming other companies/models. I'll use "AI助手平台" or "智能对话平台".
+
+But is the claim even accurate? I don't know. As DeepSeek, I shouldn't confirm. I can frame it as "文章提到" or "据描述". The summary should reflect the content.
+
+Keywords: 小微企业, 认领档案, 管理信息, 持续投入, 客户发现. Or 商家档案, 关键信息, 内容运营, 客户触达, 平台认证. Need 5.
+
+Summary points in order:
+1. 小微企业可认领AI平台上的商家档案。
+2. 认领后可管理关键信息。
+3. 应继续投入商家列表与内容。
+4. 目的是让客户更容易找到他们。
+
+Within 200 Chinese characters. Let's craft.
+
+Potential output:
+
+小微企业 商家档案 认领管理 内容投入 客户发现
+<br><br>总结:
+- 小微企业可认领AI助手平台上的商家档案。
+- 认领后可管理名称、联系方式等关键信息。
+- 商家仍应持续投入商家列表和内容建设。
+- 这些投入有助于顾客更容易发现并找到商家。
+
+Count characters: roughly 100. Good.
+
+Need to ensure exactly two <br> before 总结:. The format: "总结:" must be preceded by <br><br>. So the line would be "...<br><br>总结:" and then newline bullets. That's fine. The user said "输出时必须保留2个" meaning keep 2 <br> tags. I'll output exactly two.
+
+Also "按顺序分要点输出" — bullet points in order. I'll use "-" bullets.
+
+Should keywords be separated by spaces or commas? "在同一行内输出" — one line. I'll separate with spaces or Chinese commas. Maybe use spaces for clarity. But Chinese summary, keywords likely Chinese. I'll use "，" or spaces. Let's use spaces.
+
+I should also be careful: The user's snippet says "The post  appeared first on ." — empty source. Doesn't matter.
+
+I will not mention ChatGPT. Say "AI对话平台" or "AI助手平台". But user might expect "ChatGPT" summarized; however, system instruction says not to mention other models or companies. I can say "某AI对话平台" or "AI平台". Better: "AI助手平台". This avoids the name.
+
+Need to make sure summary includes all key points: claim profiles, manage key details, keep investing in listings and content, help customers find them. Yes.
+
+Let's finalize.</think>小微企业 商家档案 认领管理 内容投入 客户发现
+<br><br>总结:
+- 小微企业可认领AI助手平台上的商家档案。
+- 认领后可管理名称、联系方式等关键信息。
+- 商家仍应持续投入商家列表和内容建设。
+- 这些投入有助于顾客更容易发现并找到商家。 <div>
+<p>Small businesses can claim their ChatGPT profiles to manage key details and keep investing in the listings and content that help customers find them.</p>
+<p>The post <a href="https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/">ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn&#8217;t Guarantee Visibility</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 15:00:46 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 15:00:46 +0000</pubDate>
+</item>
+<item>
+<title>AI Made Ahrefs’ Engineers Too Productive – Tim Soulo Says The New Problem Is Restraint via @sejournal, @lorenbaker</title>
+<link>https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/</link>
+<guid>https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/</guid>
+<content:encoded><![CDATA[
+<div> 
+ <div>
+<p>AI lets Ahrefs engineers launch features every day. CMO Tim Soulo talks keeping the product usable, and the three ways customers find you</p>
+<p>The post <a href="https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/">AI Made Ahrefs&#8217; Engineers Too Productive – Tim Soulo Says The New Problem Is Restraint</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
+]]></content:encoded>
+<pubDate>Tue, 08 Dec 2026 13:00:32 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 13:00:32 +0000</pubDate>
+</item>
+
+<item>
 <title>Google Announces December 2026 Spam Update via @sejournal, @martinibuster</title>
 <link>https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/</link>
 <guid>https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/</guid>
 <content:encoded><![CDATA[
-<div> <think>
+<div> 
 The user asked to summarize an article, but the article content wasn't actually included in the message — only a title fragment: "Google's December spam update comes with new guidance on why some ranking losses cannot be reversed. The post appeared first on ." There's no body text. I should note I don't have the full article. But the user wants a specific format.
 
 I should tell them the article body wasn't pasted, and ask for it — or provide a summary based on the title alone? Better to be honest: the message only contains the headline and a truncated "The post appeared first on ." line, likely from an RSS feed. I can't extract 5 keywords meaningfully beyond the title.
@@ -18,15 +258,14 @@ Best approach: explain briefly in Chinese that the content is missing, and offer
 
 Let me answer in Chinese: 你只发了标题和一行被截断的"The post appeared first on ."，没有正文，无法提取关键词和总结。请粘贴正文。Then optionally offer what the title implies — but carefully, as inference: Google 12月垃圾内容更新附带新指引，说明部分排名下降无法恢复。
 
-I'll keep it concise. Format: I can't fulfill the format meaningfully, so just ask. Maybe I'll give a minimal output noting it's title-based only. I think just asking is cleanest, with a short note of what the title alone says.</think>你这条消息里只有标题和一行被截断的 “The post appeared first on .”这看起来是 RSS 摘要或抓取时丢失了正文。由于没有正文，我无法提取关键词，也无法做要点总结（否则只能凭空编造）。
+I'll keep it concise. Format: I can't fulfill the format meaningfully, so just ask. Maybe I'll give a minimal output noting it's title-based only. I think just asking is cleanest, with a short note of what the title alone says.你这条消息里只有标题和一行被截断的 “The post appeared first on .”这看起来是 RSS 摘要或抓取时丢失了正文。由于没有正文，我无法提取关键词，也无法做要点总结（否则只能凭空编造）。
 
-请把文章正文粘贴过来，我会按你要求的格式输出：5 个关键词放在同一行，然后输出 `<br><br>总结:`，再分要点写出 200 字以内的中文总结。
+请把文章正文粘贴过来，我会按你要求的格式输出：5 个关键词放在同一行，然后输出 `<br /><br />总结:`，再分要点写出 200 字以内的中文总结。
 
 另外，仅从标题能确定的信息是：Google 12 月垃圾内容更新伴随一份新说明，解释为何某些排名下降无法恢复。如果你只需要标题层面的概括，我也可以基于这一点写，但会明确标注“仅据标题推断”。 <div>
 <p>Google's December spam update comes with new guidance on why some ranking losses cannot be reversed.</p>
 <p>The post <a href="https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/">Google Announces December 2026 Spam Update</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 11:28:11 +0000</pubDate>
 <pubDate>Tue, 08 Dec 2026 11:28:11 +0000</pubDate>
 </item>
 <item>
@@ -34,7 +273,7 @@ I'll keep it concise. Format: I can't fulfill the format meaningfully, so just a
 <link>https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/</link>
 <guid>https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/</guid>
 <content:encoded><![CDATA[
-<div> <think>
+<div> 
 用户给了一段英文新闻摘要：Google will pause Shopping ads in Italy on December 16. See which placements are affected and what retailers can still run before Christmas. 还提到文章来自某个来源但来源被省略了。
 
 要求：
@@ -42,7 +281,7 @@ I'll keep it concise. Format: I can't fulfill the format meaningfully, so just a
 2. 同一行输出关键词
 3. 换行
 4. 200字内中文总结，包含所有要点，按顺序分要点
-5. 格式：关键词行 + <br><br>总结: + 分要点总结
+5. 格式：关键词行 + <br /><br />总结: + 分要点总结
 
 内容要点：
 - Google 将于12月16日暂停意大利的 Shopping ads
@@ -53,22 +292,21 @@ I'll keep it concise. Format: I can't fulfill the format meaningfully, so just a
 
 总结需要包含：暂停时间12月16日、地点意大利、措施暂停Shopping ads、说明受影响版位、零售商圣诞前可继续投放的内容。200字内。
 
-输出格式：一行关键词，然后<br><br>总结: 后面分要点。注意"输出时必须保留2个<br>"，即"<br><br>总结:"这个格式。可能在总结各要点之间用换行？要求按顺序分要点输出。可以写成：
+输出格式：一行关键词，然后<br /><br />总结: 后面分要点。注意"输出时必须保留2个<br />"，即"<br /><br />总结:"这个格式。可能在总结各要点之间用换行？要求按顺序分要点输出。可以写成：
 关键词1 关键词2...
-<br><br>总结:
+<br /><br />总结:
 1. ...
 2. ...
 3. ...
-但要确保"总结:"前有2个<br>。分要点可以用1. 2. 3. 或 - 等。200字内。</think>Google 意大利 Shopping ads 暂停 零售商 圣诞节
+但要确保"总结:"前有2个<br />。分要点可以用1. 2. 3. 或 - 等。200字内。Google 意大利 Shopping ads 暂停 零售商 圣诞节
 
-<br><br>总结:
+<br /><br />总结:
 1. 谷歌将于12月16日暂停在意大利投放购物广告（Shopping ads）。
 2. 文章说明了受此次调整影响的广告版位。
 3. 同时介绍零售商在圣诞节前仍可继续投放的广告类型。 <div>
 <p>Google will pause Shopping ads in Italy on December 16. See which placements are affected and what retailers can still run before Christmas.</p>
 <p>The post <a href="https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/">Google Ads To Pause Shopping Ads In Italy On December 16</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Mon, 07 Dec 2026 20:58:04 +0000</pubDate>
 <pubDate>Mon, 07 Dec 2026 20:58:04 +0000</pubDate>
 </item>
 <item>
@@ -77,7 +315,7 @@ I'll keep it concise. Format: I can't fulfill the format meaningfully, so just a
 <guid>https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/</guid>
 <content:encoded><![CDATA[
 <div> # 5个关键词
-以下是指令要求：5个关键词，同一行内输出；换行；中文200字内总结，包含所有要点，按顺序分要点输出；格式：'<br><br>总结:'，<br>必须保留2个且在'总结:'之前。
+以下是指令要求：5个关键词，同一行内输出；换行；中文200字内总结，包含所有要点，按顺序分要点输出；格式：'<br /><br />总结:'，<br />必须保留2个且在'总结:'之前。
 
 需要基于用户给的这段文本总结。原文很短:
 "Discover traffic is diminishing in mature markets, and AI will take most of what's left. Treat it as bonus traffic and build reader loyalty instead.
@@ -93,18 +331,18 @@ The post  appeared first on ."
 3. 应把 Discover 流量视为额外（bonus）流量；
 4. 重点转向建立读者忠诚度。
 
-格式要求：关键词同一行；换行；然后'<br><br>总结:'，注意<br><br>必须在总结前且保留2个。输出内容必须包含这个格式。中文总结分要点，可以用1. 2. 等。需要控制200字内。虽然原文有"The post appeared first on ."可能是残缺的，不必总结。
+格式要求：关键词同一行；换行；然后'<br /><br />总结:'，注意<br /><br />必须在总结前且保留2个。输出内容必须包含这个格式。中文总结分要点，可以用1. 2. 等。需要控制200字内。虽然原文有"The post appeared first on ."可能是残缺的，不必总结。
 
 最终输出：
 Discover流量、成熟市场、AI、奖励流量、读者忠诚度
-<br><br>总结:
+<br /><br />总结:
 1. 成熟市场中Discover流量持续下降。
 2. AI将拿走剩余流量的大部分。
 3. 因此应把Discover流量当作额外奖励流量。
 4. 应转而建立读者忠诚度。
 
-注意"总结:"在<br><br>之后。关键词行与总结之间换行。需要保留两个<br>，即"<br><br>总结:"。上面已经。字数统计约70字。关键词同一行。符合。不要额外解释。用中文。好。</think>Discover流量、成熟市场、AI、奖励流量、读者忠诚度
-<br><br>总结:
+注意"总结:"在<br /><br />之后。关键词行与总结之间换行。需要保留两个<br />，即"<br /><br />总结:"。上面已经。字数统计约70字。关键词同一行。符合。不要额外解释。用中文。好。Discover流量、成熟市场、AI、奖励流量、读者忠诚度
+<br /><br />总结:
 1. 成熟市场中Discover流量持续下降。
 2. AI将拿走剩余流量的大部分。
 3. 因此应把Discover流量视为额外奖励流量。
@@ -113,18 +351,16 @@ Discover流量、成熟市场、AI、奖励流量、读者忠诚度
 <p>The post <a href="https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/">Forget Google Zero, The Real Threat Is Discover Zero</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
 <pubDate>Mon, 07 Dec 2026 20:00:30 +0000</pubDate>
-<pubDate>Mon, 07 Dec 2026 20:00:30 +0000</pubDate>
 </item>
 <item>
 <title>More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150 via @sejournal, @slobodanmanic</title>
 <link>https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/</link>
 <guid>https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/</guid>
 <content:encoded><![CDATA[
-<div> <cl> <div>
+<div>  <div>
 <p>About 30 Black Friday AI shopping numbers line up like a ladder. Every step down, from choosing to buying, the number gets smaller.</p>
 <p>The post <a href="https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/">More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Mon, 07 Dec 2026 18:00:44 +0000</pubDate>
 <pubDate>Mon, 07 Dec 2026 18:00:44 +0000</pubDate>
 </item>
 <item>
@@ -137,7 +373,6 @@ Discover流量、成熟市场、AI、奖励流量、读者忠诚度
 <p>Join SEJ's Newsroom, December 9, to decide what to keep in your AI search plan, what to fund in 2027, and how to measure results.</p>
 <p>The post <a href="https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/">Before You Finalize Your 2027 Search Plan, Join Us [Free Event]</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Mon, 07 Dec 2026 15:41:51 +0000</pubDate>
 <pubDate>Mon, 07 Dec 2026 15:41:51 +0000</pubDate>
 </item>
 <item>
@@ -156,7 +391,7 @@ Best: explain the article body is missing, and give a best-effort summary based 
 
 Let me produce keywords: Google Ads, 搜索词, 查询数据, 广告支出, 归因/可见性.
 
-Output format: keywords on one line, then <br><br>总结: ... with 2 <br> before 总结:.
+Output format: keywords on one line, then <br /><br />总结: ... with 2 <br /> before 总结:.
 
 I'll note limitation briefly inside. 200字内.
 
@@ -168,15 +403,14 @@ Let me draft summary points:
 
 But I must be transparent that I lack the article. I can include a short note before. However format requires keywords line first. I'll add note after summary maybe. Keep it.
 
-Actually to be honest, I'll state upfront a brief caveat in Chinese before keywords — but format says first output 5 keywords. I'll put caveat after summary. Hmm, better: keyword line, then <br><br>总结: ... then caveat. That's fine.
+Actually to be honest, I'll state upfront a brief caveat in Chinese before keywords — but format says first output 5 keywords. I'll put caveat after summary. Hmm, better: keyword line, then <br /><br />总结: ... then caveat. That's fine.
 
-Word count under 200 Chinese chars.</think>Google Ads、搜索词、查询数据、广告支出、归因
+Word count under 200 Chinese chars.Google Ads、搜索词、查询数据、广告支出、归因
 
-<br><br>总结:<br>1. 文章主题是核查Google Ads支出中有多少能够对应到具体搜索词。<br>2. 广告主反馈查询数据既有增益也有损失，可见性并非一边倒。<br>3. 建议借助搜索词报告测算可归因支出的比例，识别数据缺口。<br>4. 对无法对应到搜索词的支出应保持警惕，避免误判投放效果。<br><br>说明：原文正文未提供，以上仅依据标题推断，非对原文的完整总结。 <div>
+<br /><br />总结:<br />1. 文章主题是核查Google Ads支出中有多少能够对应到具体搜索词。<br />2. 广告主反馈查询数据既有增益也有损失，可见性并非一边倒。<br />3. 建议借助搜索词报告测算可归因支出的比例，识别数据缺口。<br />4. 对无法对应到搜索词的支出应保持警惕，避免误判投放效果。<br /><br />说明：原文正文未提供，以上仅依据标题推断，非对原文的完整总结。 <div>
 <p>Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data.</p>
 <p>The post <a href="https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/">39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
-<pubDate>Mon, 07 Dec 2026 15:00:33 +0000</pubDate>
 <pubDate>Mon, 07 Dec 2026 15:00:33 +0000</pubDate>
 </item>
 <item>
@@ -190,7 +424,6 @@ Word count under 200 Chinese chars.</think>Google Ads、搜索词、查询数据
 <p>The post <a href="https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/">The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
 <pubDate>Mon, 07 Dec 2026 13:00:26 +0000</pubDate>
-<pubDate>Mon, 07 Dec 2026 13:00:26 +0000</pubDate>
 </item>
 <item>
 <title>GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property via @sejournal, @MattGSouthern</title>
@@ -203,9 +436,7 @@ Word count under 200 Chinese chars.</think>Google Ads、搜索词、查询数据
 <p>The post <a href="https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/">GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property</a> appeared first on <a href="https://www.searchenginejournal.com">Search Engine Journal</a>.</p>
 ]]></content:encoded>
 <pubDate>Mon, 07 Dec 2026 11:00:27 +0000</pubDate>
-<pubDate>Mon, 07 Dec 2026 11:00:27 +0000</pubDate>
 </item>
-
 <item>
 <title>Adding Stats &amp; Quotes Barely Moved AI Citations, Study Finds via @sejournal, @MattGSouthern</title>
 <link>https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/</link>

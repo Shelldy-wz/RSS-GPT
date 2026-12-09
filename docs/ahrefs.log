@@ -100,3 +100,12 @@ Existing_entries: 10
 Fetching from https://ahrefs.com/blog/feed/
 append_entries: 0
 Finish: 2026-12-08 11:49:40.989097
+------------------------------------------------------
+Started: 2026-12-09 12:33:16.931860
+Existing_entries: 10
+Fetching from https://ahrefs.com/blog/feed/
+Token length: 235
+Summarized using deepseek-v4.1-flash-1017
+Append: [How to Get Cited by ChatGPT (Based on Our Data)](https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/)
+append_entries: 1
+Finish: 2026-12-09 12:33:27.856986

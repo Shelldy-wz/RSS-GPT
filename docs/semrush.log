@@ -149,3 +149,15 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [Google Search Console now reports AI search clicks](https://www.semrush.com/blog/google-search-console-reports-ai-search-clicks/)
 append_entries: 1
 Finish: 2026-12-08 11:50:39.389260
+------------------------------------------------------
+Started: 2026-12-09 12:33:27.873693
+Existing_entries: 33
+Fetching from https://www.semrush.com/blog/feed/
+Token length: 142
+Summarized using deepseek-v4.1-flash-1017
+Append: [What is keyword intent? How to identify and use it](https://www.semrush.com/blog/keyword-intent/)
+Token length: 134
+Summarized using deepseek-v4.1-flash-1017
+Append: [How to track changes in search demand with Semrush MCP](https://www.semrush.com/blog/track-changes-in-search-demand/)
+append_entries: 2
+Finish: 2026-12-09 12:33:47.718473

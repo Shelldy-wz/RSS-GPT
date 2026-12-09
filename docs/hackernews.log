@@ -548,3 +548,49 @@ Append: [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id
 Append: [Tesla and SpaceX end talks over merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2)
 append_entries: 20
 Finish: 2026-12-08 11:53:00.973636
+------------------------------------------------------
+Started: 2026-12-09 12:33:47.905235
+Existing_entries: 238
+Fetching from https://hnrss.org/frontpage
+Token length: 843
+Summarized using deepseek-v4.1-flash-1017
+Append: [Ask HN: What are the best resources/examples for writing well](https://news.ycombinator.com/item?id=50820868)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
+Token length: 55
+Summarized using deepseek-v4.1-flash-1017
+Append: [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/)
+Token length: 56
+Summarized using deepseek-v4.1-flash-1017
+Append: [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
+Token length: 55
+Summarized using deepseek-v4.1-flash-1017
+Append: [Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [On Czech Cubist architecture](https://newcriterion.com/article/czech-please/)
+Token length: 56
+Summarized using deepseek-v4.1-flash-1017
+Append: [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
+Append: [Vega](https://www.nianticspatial.com/blog/vega)
+Append: [I am curious about the anti-AI motivations](https://twitter.com/ID_AA_Carmack/status/2130364067005251907)
+Append: [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
+Append: [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+Append: [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
+Append: [The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance)
+Append: [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can)
+Append: [Plasma physics progress towards fusion energy](https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria)
+Append: [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
+Append: [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749)
+append_entries: 20
+Finish: 2026-12-09 12:34:58.012374

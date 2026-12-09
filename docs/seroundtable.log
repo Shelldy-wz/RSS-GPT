@@ -298,3 +298,33 @@ Append: [Google Updates Crawling Errors, Sitemaps, Multi-Regional/Lingual Sites]
 Append: [Google Added googsrc=ai-uk To UK Google Search AI Features On Dec 1](https://www.seroundtable.com/googsrc-ai-uk-42686.html)
 append_entries: 13
 Finish: 2026-12-08 11:49:40.862629
+------------------------------------------------------
+Started: 2026-12-09 12:32:12.912593
+Existing_entries: 86
+Fetching from https://www.seroundtable.com/index.rdf
+Token length: 290
+Summarized using deepseek-v4.1-flash-1017
+Append: [Nick Fox: Google Is Reinventing Its Search Ads Experience](https://www.seroundtable.com/google-reinventing-search-ads-42720.html)
+Token length: 319
+Summarized using deepseek-v4.1-flash-1017
+Append: [Nano Banana 3 Powering Google Search, AI Mode & Google Lens](https://www.seroundtable.com/nano-banana-3-google-search-42707.html)
+Token length: 238
+Summarized using deepseek-v4.1-flash-1017
+Append: [Daily Search Forum Recap: December 8, 2026](https://www.seroundtable.com/recap-12-08-2026-42710.html)
+Token length: 309
+Summarized using deepseek-v4.1-flash-1017
+Append: [OpenAI ChatGPT Ads Enable Agent Chats Adds Chat Button To Ads](https://www.seroundtable.com/openai-chatgpt-ads-enable-agent-chats-42703.html)
+Token length: 255
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Ads Lets You Dismiss All Recommendations For Time Period](https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html)
+Token length: 226
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google AI Mode Gets Recipe Carousels For Unbranded Queries](https://www.seroundtable.com/google-ai-mode-recipe-carousels-unbranded-queries-42694.html)
+Token length: 355
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google News GAI Features: Story Previews, Audio Briefings & Multimedia](https://www.seroundtable.com/google-news-gai-features-42691.html)
+Token length: 129
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Ads Suggested Reporting Columns](https://www.seroundtable.com/google-ads-suggested-columns-42693.html)
+append_entries: 8
+Finish: 2026-12-09 12:33:16.924399

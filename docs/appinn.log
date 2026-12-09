@@ -211,3 +211,18 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [TeamViewer 曝出 10 分漏洞，可远程执行代码，桌面版请更新到 15.84.7](https://www.appinn.com/teamviewer-cve-2026-125690/)
 append_entries: 3
 Finish: 2026-12-08 11:53:30.573540
+------------------------------------------------------
+Started: 2026-12-09 12:34:58.269967
+Existing_entries: 47
+Fetching from https://www.appinn.com/feed/
+Token length: 3979
+Summarized using deepseek-v4.1-flash-1017
+Append: [撑起互联网的人](https://www.appinn.com/holding-up-the-internet/)
+Token length: 2179
+Summarized using deepseek-v4.1-flash-1017
+Append: [2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566](https://www.appinn.com/windows-11-update-kb5135566/)
+Token length: 2130
+Summarized using deepseek-v4.1-flash-1017
+Append: [Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型](https://www.appinn.com/strata-0-2-29/)
+append_entries: 3
+Finish: 2026-12-09 12:36:44.445362
