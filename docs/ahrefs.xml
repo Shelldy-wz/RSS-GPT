@@ -5,6 +5,61 @@
 <link>https://ahrefs.com/blog/</link>
 
 <item>
+<title>Everything Old in SEO Is New Again</title>
+<link>https://ahrefs.com/blog/everything-old-in-seo-is-new-again/</link>
+<guid>https://ahrefs.com/blog/everything-old-in-seo-is-new-again/</guid>
+<content:encoded><![CDATA[
+<div> # 提取关键词并总结
+
+用户要求：用中文总结这篇文章，先提取5个关键词，同一行内输出，然后换行，用中文在200字内写总结，包含所有要点，按顺序分要点输出，格式：关键词行，然后<br><br>总结:，<br>保留2个。
+
+文章内容：关于权威评分1953年有正式先例。内容分块1956年进入认知心理学。1960年代引文索引追踪论文被引用情况。这是反向链接和品牌提及的学术前身。似乎被截断了"None of…Read more ›"。
+
+我需要基于现有内容写。关键词5个：权威评分、内容分块、认知心理学、引文索引、反向链接（或品牌提及）。总结200字内，分要点按顺序：1) 1953年权威评分有正式先例；2) 1956年内容分块进入认知心理学；3) 1960年代引文索引追踪论文被引用；4) 这是反向链接和品牌提及的学术前身。注意原文截断，只能总结已有内容。
+
+格式要求：关键词同一行输出，然后换行，然后<br><br>总结:，其中<br>必须保留2个且在总结前。所以输出类似：
+
+关键词：权威评分、内容分块、认知心理学、引文索引、反向链接
+<br><br>总结:
+1. ...
+2. ...
+
+注意"<br><br>总结:"必须在开头？用户说"按照以下格式输出'<br><br>总结:'，<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前。" 也就是输出中要有<br><br>总结:。关键词行之后换行，然后<br><br>总结:。那么关键词行和<br>之间可以有换行。确保<br>恰好2个连续。
+
+总结200字内，中文。要包含所有要点按顺序。我来写：
+
+总结：
+1. 1953年权威评分已有正式先例。
+2. 1956年内容分块进入认知心理学领域。
+3. 1960年代引文索引开始追踪论文被其他研究者持续引用的情况。
+4. 这些构成反向链接与品牌提及的学术前身。
+
+字数约80字。可以。
+
+关键词5个，同一行内。用顿号分隔。
+
+最终输出：
+
+权威评分、内容分块、认知心理学、引文索引、反向链接
+<br><br>总结:
+1. 1953年权威评分已有正式先例。
+2. 1956年内容分块进入认知心理学。
+3. 1960年代引文索引开始追踪论文被其他研究者持续引用的情况。
+4. 这被视为反向链接和品牌提及的学术前身。
+
+检查<br>保留2个，在总结前。关键词行后换行，然后<br><br>总结:。好。字数200内。但"总结:"后换行再列要点可以。用户说按顺序分要点输出。好。权威评分、内容分块、认知心理学、引文索引、反向链接
+<br><br>总结:
+1. 1953年，权威评分已有正式先例。
+2. 1956年，内容分块进入认知心理学领域。
+3. 1960年代，引文索引开始追踪论文被其他研究者持续引用的情况。
+4. 这被视为反向链接和品牌提及的学术前身。 <div>
+Authority scoring had a formal precedent by 1953. Content chunking entered cognitive psychology in 1956. And by the 1960s, citation indexes were tracking which papers other researchers kept referencing. That’s the academic predecessor to backlinks and brand mentions. None of<span class="ellipsis">&#8230;</span><div class="read-more">Read more &#8250;</div><!-- end of .read-more -->
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 11:02:55 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 11:02:55 +0000</pubDate>
+</item>
+
+<item>
 <title>How to Get Cited by ChatGPT (Based on Our Data)</title>
 <link>https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/</link>
 <guid>https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/</guid>
@@ -32,10 +87,10 @@
 1. 提取5个关键词，同一行内输出
 2. 换行
 3. 用中文在200字内写总结，包含所有要点，按顺序分要点输出
-4. 格式：'<br><br>总结:'，<br>是HTML换行符，必须保留2个，且必须在'总结:'二字之前
+4. 格式：'<br /><br />总结:'，<br />是HTML换行符，必须保留2个，且必须在'总结:'二字之前
 
 所以输出格式应该是：
-关键词1 关键词2 关键词3 关键词4 关键词5<br><br>总结:要点1...要点2...
+关键词1 关键词2 关键词3 关键词4 关键词5<br /><br />总结:要点1...要点2...
 
 让我写关键词和总结。基于这段文本的要点：
 1. 被ChatGPT引用像抽奖，因为ChatGPT是黑盒
@@ -61,13 +116,13 @@ ChatGPT引用机制不透明，被引用像抽奖。OpenAI Business Hub是类似
 
 需要200字内，可以更详细。但要求"包含所有要点，按顺序分要点输出"。我用分号或序号分要点。
 
-输出格式必须严格：关键词在同一行，然后<br><br>总结:...
+输出格式必须严格：关键词在同一行，然后<br /><br />总结:...
 
-注意<br>必须保留2个，且在"总结:"之前。所以是"关键词行<br><br>总结:..."
+注意<br />必须保留2个，且在"总结:"之前。所以是"关键词行<br /><br />总结:..."
 
 让我组织：
 
-ChatGPT 引用 黑盒 Business Hub 网站数据<br><br>总结:1. 被ChatGPT引用如同抽奖，具有随机性；2. 根源是ChatGPT为黑盒，机制不透明；3. OpenAI Business Hub是ChatGPT最接近Search Console的工具；4. 该工具仅显示整个网站的总计数据；5. 例如仅能看到被引用的频率等汇总指标，缺乏细分信息。
+ChatGPT 引用 黑盒 Business Hub 网站数据<br /><br />总结:1. 被ChatGPT引用如同抽奖，具有随机性；2. 根源是ChatGPT为黑盒，机制不透明；3. OpenAI Business Hub是ChatGPT最接近Search Console的工具；4. 该工具仅显示整个网站的总计数据；5. 例如仅能看到被引用的频率等汇总指标，缺乏细分信息。
 
 字数：约120字，符合200字内。
 
@@ -75,13 +130,11 @@ ChatGPT 引用 黑盒 Business Hub 网站数据<br><br>总结:1. 被ChatGPT引�
 
 但"Read more ›"说明文章被截断，我应基于现有内容。可以了。
 
-英文"Business Hub"算关键词，可以。或者用"商业中心"，但原文是专有名词，保留英文更好。</think>ChatGPT 引用 黑盒 Business Hub 网站数据<br><br>总结:1. 被ChatGPT引用如同抽奖，具有随机性；2. 根源在于ChatGPT是黑盒，机制不透明；3. OpenAI Business Hub是ChatGPT最接近Search Console的工具；4. 该工具仅显示整个网站的总计数据；5. 例如只能看到被引用的频率等汇总指标，缺乏细分信息。 <div>
+英文"Business Hub"算关键词，可以。或者用"商业中心"，但原文是专有名词，保留英文更好。ChatGPT 引用 黑盒 Business Hub 网站数据<br /><br />总结:1. 被ChatGPT引用如同抽奖，具有随机性；2. 根源在于ChatGPT是黑盒，机制不透明；3. OpenAI Business Hub是ChatGPT最接近Search Console的工具；4. 该工具仅显示整个网站的总计数据；5. 例如只能看到被引用的频率等汇总指标，缺乏细分信息。 <div>
 But getting cited can feel like a bit of a lottery, because ChatGPT is a black box. Even OpenAI’s Business Hub, the closest thing ChatGPT has to Search Console, only shows totals for your whole site: how often you’re cited,<span class="ellipsis">&#8230;</span><div class="read-more">Read more &#8250;</div><!-- end of .read-more -->
 ]]></content:encoded>
 <pubDate>Tue, 08 Dec 2026 19:30:55 +0000</pubDate>
-<pubDate>Tue, 08 Dec 2026 19:30:55 +0000</pubDate>
 </item>
-
 <item>
 <title>AI Overviews Cut CTR by −24.4% in France (3 Month Update)</title>
 <link>https://ahrefs.com/blog/ai-overviews-ctr-france/</link>

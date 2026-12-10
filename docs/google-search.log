@@ -112,3 +112,12 @@ Existing_entries: 12
 Fetching from https://developers.google.com/search/blog/feed.xml
 append_entries: 0
 Finish: 2026-12-09 12:30:17.794793
+------------------------------------------------------
+Started: 2026-12-10 15:11:49.319779
+Existing_entries: 12
+Fetching from https://developers.google.com/search/blog/feed.xml
+Token length: 5662
+Summarized using deepseek-v4.1-flash-1017
+Append: [Generative AI performance data and platform properties in the Search Console API](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)
+append_entries: 1
+Finish: 2026-12-10 15:12:01.912024

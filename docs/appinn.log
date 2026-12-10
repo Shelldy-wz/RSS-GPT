@@ -226,3 +226,18 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型](https://www.appinn.com/strata-0-2-29/)
 append_entries: 3
 Finish: 2026-12-09 12:36:44.445362
+------------------------------------------------------
+Started: 2026-12-10 15:18:33.645324
+Existing_entries: 50
+Fetching from https://www.appinn.com/feed/
+Token length: 582
+Summarized using deepseek-v4.1-flash-1017
+Append: [中国城市制霸：点亮你去过的中国城市](https://www.appinn.com/china-ex-city/)
+Token length: 3071
+Summarized using deepseek-v4.1-flash-1017
+Append: [Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速](https://www.appinn.com/reims-vgpu/)
+Token length: 2113
+Summarized using deepseek-v4.1-flash-1017
+Append: [密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法](https://www.appinn.com/chrome-post-quantum-signature-update/)
+append_entries: 3
+Finish: 2026-12-10 15:22:34.238114

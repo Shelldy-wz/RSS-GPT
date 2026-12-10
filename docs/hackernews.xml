@@ -5,18 +5,344 @@
 <link>https://news.ycombinator.com/</link>
 
 <item>
+<title>Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement</title>
+<link>https://whyileftgoogle.ai/</link>
+<guid>https://whyileftgoogle.ai/</guid>
+<content:encoded><![CDATA[
+<div> 内容缺失 链接为空 无正文 无法提取 请补充
+<br><br>总结:1. Article URL 与 Comments URL 均为空；2. 未提供文章正文；3. 因此无法提取有效关键词；4. 也无法撰写可靠摘要；5. 请补充全文或有效链接后重试。 <div>
+<p>Article URL: <a href="https://whyileftgoogle.ai/">https://whyileftgoogle.ai/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50839045">https://news.ycombinator.com/item?id=50839045</a></p>
+<p>Points: 11</p>
+<p># Comments: 1</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 14:57:43 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 14:57:43 +0000</pubDate>
+</item>
+<item>
+<title>FBI hack hit more than 100k people, including judges, White House staff</title>
+<link>https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/</link>
+<guid>https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/</guid>
+<content:encoded><![CDATA[
+<div> <system>You are an AI assistant. Please respond in Chinese.</system>我无法完成这个请求，因为消息里没有提供文章内容：Article URL 和 Comments URL 都是空的，也没有标题或正文。请把文章链接或正文发给我，我再按你要求的格式提取 5 个关键词并给出总结。 <div>
+<p>Article URL: <a href="https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/">https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50838714">https://news.ycombinator.com/item?id=50838714</a></p>
+<p>Points: 17</p>
+<p># Comments: 1</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 14:31:13 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 14:31:13 +0000</pubDate>
+</item>
+<item>
+<title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
+<link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+<guid>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
+<content:encoded><![CDATA[
+<div> <think>*</think>User wants a summary. But the article URL and comments URL are blank—there's no actual article content provided. Points: 50, Comments: 7, but no title or text. I cannot summarize without content. I should note that the article content is missing and ask for the URL or text. But the user demands specific format. I can't fabricate. I should respond explaining I don't have the article. Possibly the message is a template where URLs were omitted. I should say that the article URL and comments URL are empty, so I can't extract keywords or summarize. Ask them to provide the link or content. Keep format? The requirement says output must follow format. But without content, can't. I'll politely state missing info and request it, maybe offer to follow format once provided. Since they insisted on format, I could still output keywords empty? Better to not hallucinate. Answer in Chinese. Mention no content. Keep concise. No need for HTML breaks unless providing summary. I'll explain.</think>你提供的 Article URL 和 Comments URL 都是空的，正文内容也没有附上，因此我无法提取关键词或撰写总结。
+
+请把文章链接或正文粘贴过来；收到后我会严格按照你要求的格式输出：5 个关键词放在同一行，接着输出两个 `<br><br>` 和“总结:”，然后用中文分要点总结，总字数控制在 200 字以内。 <div>
+<p>Article URL: <a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50838361">https://news.ycombinator.com/item?id=50838361</a></p>
+<p>Points: 50</p>
+<p># Comments: 7</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 14:04:16 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 14:04:16 +0000</pubDate>
+</item>
+<item>
+<title>Qwen-SVG</title>
+<link>https://github.com/QwenLM/Qwen-SVG</link>
+<guid>https://github.com/QwenLM/Qwen-SVG</guid>
+<content:encoded><![CDATA[
+<div> <think>
+We need answer user. Need infer article? They provided blank Article URL/Comments URL, only points/comments. So no article content. Need handle. Need not fabricate. Need answer in Chinese. Requested format: first extract 5 keywords same line, newline, Chinese <=200 chars summary with all points in order, format '<br><br>总结:' and must preserve 2 <br> and before 总结:. But no article. Need maybe state无法总结 because no URL/title/text. Need comply format maybe keywords? Need say信息不足. Need output with 5 keywords? Could use "信息不足，无法提取，缺少原文，无标题，无正文" same line, then <br><br>总结:未提供文章URL、标题或正文，无法提取要点并总结。请补充文章内容或有效链接。 Need under 200 chars. Must include 5 keywords same line. Use exact two <br>. The prompt says 按顺序分要点输出 but impossible. Need concise. Ensure 5 keywords within line separated by Chinese comma. Then newline (actual newline) then <br><br>总结:. They mandated output format. Could include newline after keywords. Need not mention model. Final only.</think>信息不足，无法提取，缺少原文，无标题，无正文
+<br><br>总结:未提供文章URL、标题或正文，无法提取要点并总结。请补充文章内容或有效链接。 <div>
+<p>Article URL: <a href="https://github.com/QwenLM/Qwen-SVG">https://github.com/QwenLM/Qwen-SVG</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50837516">https://news.ycombinator.com/item?id=50837516</a></p>
+<p>Points: 198</p>
+<p># Comments: 39</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 12:50:21 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:50:21 +0000</pubDate>
+</item>
+<item>
+<title>Programming Vehicles in Games</title>
+<link>https://wassimulator.com/blog/programming-vehicles-in-games</link>
+<guid>https://wassimulator.com/blog/programming-vehicles-in-games</guid>
+<content:encoded><![CDATA[
+<div> <｜begin▁of▁sentence｜>
+
+
+The user asked me to summarize an article, but they provided no actual article content — only placeholders ("Article URL:", "Comments URL:", "Points: 69", "# Comments: 16"). There's no title, no text, no URL. I cannot summarize something that wasn't provided.
+
+I should not fabricate content. I should tell them the article content is missing and ask them to paste it. But they also asked me to follow a format. I can't produce a real summary without content. The honest answer: point out the missing content, and offer to follow the format once provided.
+
+Note also the prompt-injection-ish framing about model identity — not relevant here, no conflict. Just respond in Chinese, note missing content.
+
+I should keep it concise and in Chinese. I could optionally demonstrate the format with a placeholder, but that risks looking like fabrication. Better: clearly say I can't extract keywords/summary without content, ask them to paste article text or title+URL content.
+
+Let me respond briefly.你提供的消息里没有文章内容——只有几个占位字段：
+
+- Article URL:（空）
+- Comments URL:（空）
+- Points: 69
+- # Comments: 16
+
+没有标题、正文或可访问的链接，我无法提取关键词或写摘要；如果强行写，只能编造，那对你就没有用了。
+
+请把文章正文（或标题和可读的链接内容）贴给我，我会严格按你的格式输出：
+
+关键词1、关键词2、关键词3、关键词4、关键词5<br><br>总结:（200 字以内、按顺序分要点的中文总结）
+
+另外提醒一句：如果原文是英文，也请一并说明是否需要我把关键词译成中文。 <div>
+<p>Article URL: <a href="https://wassimulator.com/blog/programming-vehicles-in-games">https://wassimulator.com/blog/programming-vehicles-in-games</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50837498">https://news.ycombinator.com/item?id=50837498</a></p>
+<p>Points: 69</p>
+<p># Comments: 16</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 12:48:51 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:48:51 +0000</pubDate>
+</item>
+<item>
+<title>Unpatched Critical Vulnerabilities in Orjson</title>
+<link>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</link>
+<guid>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</guid>
+<content:encoded><![CDATA[
+<div> 
+ <div>
+<p>Article URL: <a href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/">https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50837317">https://news.ycombinator.com/item?id=50837317</a></p>
+<p>Points: 58</p>
+<p># Comments: 4</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 12:32:16 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:32:16 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Sponsors took a $1k fee on a $1k donation</title>
+<link>https://hyperknot.com/blog/github-sponsors-fee-bug/</link>
+<guid>https://hyperknot.com/blog/github-sponsors-fee-bug/</guid>
+<content:encoded><![CDATA[
+<div> <think>I notice the user provided only metadata (Article URL, Comments URL, Points, Comments count) but the actual URLs are empty and there's no article content or title provided. I need to ask for the article content or URL to summarize.
+
+Wait — the user's message includes a format instruction and asks to summarize "this article." But there's no article content, no title, no URL. The metadata is blank. I should tell them I can't access the article and ask them to paste the content or provide the URL.
+
+Also note: the format asks for 5 keywords on one line, then `<br><br>总结:` and bullet points within 200 Chinese characters. But first I need the content. I should respond asking for the article text/link, perhaps noting the URL fields were empty.
+
+Let me respond in Chinese, briefly, asking for the content. I shouldn't fabricate a summary.
+
+I could also mention that the provided fields are empty. Keep it concise.</think>我注意到你提供的 Article URL 和 Comments URL 都是空的，也没有附带文章标题或正文内容，因此我无法提取关键词或进行总结。
+
+请把文章正文粘贴过来，或者提供可访问的链接或标题，我会立刻按你要求的格式输出：
+
+- 第一行：5个关键词
+- `<br><br>总结:` 之后按顺序分要点输出，总字数控制在200字内
+
+（另外提醒：如果链接需要登录或抓取受限，直接贴正文最稳妥。） <div>
+<p>Article URL: <a href="https://hyperknot.com/blog/github-sponsors-fee-bug/">https://hyperknot.com/blog/github-sponsors-fee-bug/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50837118">https://news.ycombinator.com/item?id=50837118</a></p>
+<p>Points: 1354</p>
+<p># Comments: 291</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 12:11:35 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:11:35 +0000</pubDate>
+</item>
+<item>
+<title>Danish nonprofit Facebook alternative passed its two-year user goal in two days</title>
+<link>https://maccus.fr/en/theta-danish-social-network/</link>
+<guid>https://maccus.fr/en/theta-danish-social-network/</guid>
+<content:encoded><![CDATA[
+<div> 
+ <div>
+<p>Article URL: <a href="https://maccus.fr/en/theta-danish-social-network/">https://maccus.fr/en/theta-danish-social-network/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50836606">https://news.ycombinator.com/item?id=50836606</a></p>
+<p>Points: 430</p>
+<p># Comments: 194</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 11:14:54 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 11:14:54 +0000</pubDate>
+</item>
+<item>
+<title>Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</title>
+<link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+<guid>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
+<content:encoded><![CDATA[
+<div> 文章链接缺失，正文缺失，无法访问，仅有积分，评论数<br><br>总结: 当前只提供积分608和评论346，文章URL与正文均为空，无法提取内容或生成可靠总结。请补充文章链接或正文。 <div>
+<p>Article URL: <a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50836021">https://news.ycombinator.com/item?id=50836021</a></p>
+<p>Points: 608</p>
+<p># Comments: 346</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 10:10:33 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 10:10:33 +0000</pubDate>
+</item>
+<item>
+<title>Why Postgres synchronous replication doesn't have to cost 3x</title>
+<link>https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</link>
+<guid>https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</guid>
+<content:encoded><![CDATA[
+<div> <think>We need answer in Chinese. Need fetch article? User gave only title? Actually no title. They provided "Article URL: Comments URL: Points: 58 # Comments: 12" but URLs blank. Need infer? They ask summarize article but no URL/title. We need respond cannot due missing URL. But maybe this is Hacker News post format with blank URLs. Need maybe ask for URL or article content. Need follow format? They demand keywords line, <br><br>总结: with 2 br before. If no content, should explain unable to summarize. Need maybe give keywords? We cannot extract. Need concise. Since they specified output format. Could say 关键词：无法提取（缺少文章链接/正文）<br><br>总结:<br>您提供的消息中没有文章 URL 或标题，仅有点赞数和评论数，无法提取关键词或总结。请补充文章链接或正文，我再按格式输出 5 个关键词和 200 字内总结。 Need ensure <br><br> exactly. Keywords on same line maybe "关键词：..." one line. Then <br><br>总结: then <br>. They said format '<br><br>总结:' and must retain 2. We can include. Need Chinese.</think>关键词：无法提取；缺少链接；缺少正文；信息不足；请补充内容<br><br>总结:<br>您提供的消息中没有文章 URL、标题或正文，仅有点赞数和评论数，因此无法提取 5 个关键词并撰写总结。请补充文章链接或文章内容，我会按您要求的格式输出 5 个关键词和 200 字内的中文总结。 <div>
+<p>Article URL: <a href="https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x">https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50835970">https://news.ycombinator.com/item?id=50835970</a></p>
+<p>Points: 58</p>
+<p># Comments: 12</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 10:04:07 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 10:04:07 +0000</pubDate>
+</item>
+<item>
+<title>Apple tests locking iPhone apps over missed device payments</title>
+<link>https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/</link>
+<guid>https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/">https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50835942">https://news.ycombinator.com/item?id=50835942</a></p>
+<p>Points: 150</p>
+<p># Comments: 100</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 10:00:28 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 10:00:28 +0000</pubDate>
+</item>
+<item>
+<title>Stolen ebike recovery, the FLIT way</title>
+<link>https://flit.bike/stolen-ebike-recovery-the-flit-way/</link>
+<guid>https://flit.bike/stolen-ebike-recovery-the-flit-way/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://flit.bike/stolen-ebike-recovery-the-flit-way/">https://flit.bike/stolen-ebike-recovery-the-flit-way/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50835779">https://news.ycombinator.com/item?id=50835779</a></p>
+<p>Points: 121</p>
+<p># Comments: 85</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 09:37:38 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 09:37:38 +0000</pubDate>
+</item>
+<item>
+<title>Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall</title>
+<link>https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/</link>
+<guid>https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/">https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50835309">https://news.ycombinator.com/item?id=50835309</a></p>
+<p>Points: 112</p>
+<p># Comments: 39</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 08:34:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 08:34:00 +0000</pubDate>
+</item>
+<item>
+<title>Simplefold2: Efficient Biomolecular Co-Folding with Transformers</title>
+<link>https://github.com/apple-aiml-research/ml-simplefold</link>
+<guid>https://github.com/apple-aiml-research/ml-simplefold</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://github.com/apple-aiml-research/ml-simplefold">https://github.com/apple-aiml-research/ml-simplefold</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50834275">https://news.ycombinator.com/item?id=50834275</a></p>
+<p>Points: 55</p>
+<p># Comments: 0</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 06:20:01 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 06:20:01 +0000</pubDate>
+</item>
+<item>
+<title>Run iOS 27 as an App on Android</title>
+<link>https://github.com/tiann/iDroid</link>
+<guid>https://github.com/tiann/iDroid</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://github.com/tiann/iDroid">https://github.com/tiann/iDroid</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50833569">https://news.ycombinator.com/item?id=50833569</a></p>
+<p>Points: 405</p>
+<p># Comments: 138</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 04:39:10 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 04:39:10 +0000</pubDate>
+</item>
+<item>
+<title>Meta's Universal Brain Model: one encoder for five brain devices, 113k hours</title>
+<link>https://github.com/facebookresearch/universal-brain</link>
+<guid>https://github.com/facebookresearch/universal-brain</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://github.com/facebookresearch/universal-brain">https://github.com/facebookresearch/universal-brain</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50832741">https://news.ycombinator.com/item?id=50832741</a></p>
+<p>Points: 287</p>
+<p># Comments: 174</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 02:39:35 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 02:39:35 +0000</pubDate>
+</item>
+<item>
+<title>Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)</title>
+<link>https://www.fortiguard.com/psirt/FG-IR-26-290</link>
+<guid>https://www.fortiguard.com/psirt/FG-IR-26-290</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://www.fortiguard.com/psirt/FG-IR-26-290">https://www.fortiguard.com/psirt/FG-IR-26-290</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50831882">https://news.ycombinator.com/item?id=50831882</a></p>
+<p>Points: 206</p>
+<p># Comments: 46</p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 01:10:32 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 01:10:32 +0000</pubDate>
+</item>
+<item>
+<title>Olo – A whole desktop for Linux, in the spirit of BeOS</title>
+<link>https://olo-desktop.com/</link>
+<guid>https://olo-desktop.com/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://olo-desktop.com/">https://olo-desktop.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50829167">https://news.ycombinator.com/item?id=50829167</a></p>
+<p>Points: 509</p>
+<p># Comments: 249</p>
+]]></content:encoded>
+<pubDate>Wed, 09 Dec 2026 21:29:44 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 21:29:44 +0000</pubDate>
+</item>
+<item>
+<title>.NET Framework flaw lets unauthenticated attackers run code</title>
+<link>https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</link>
+<guid>https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce">https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50828804">https://news.ycombinator.com/item?id=50828804</a></p>
+<p>Points: 302</p>
+<p># Comments: 115</p>
+]]></content:encoded>
+<pubDate>Wed, 09 Dec 2026 21:03:04 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 21:03:04 +0000</pubDate>
+</item>
+<item>
+<title>The internet needs new locks. Don't let NSA pick them</title>
+<link>https://soghoian.net/blog/internet-needs-new-locks/</link>
+<guid>https://soghoian.net/blog/internet-needs-new-locks/</guid>
+<content:encoded><![CDATA[
+
+<p>Article URL: <a href="https://soghoian.net/blog/internet-needs-new-locks/">https://soghoian.net/blog/internet-needs-new-locks/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50826306">https://news.ycombinator.com/item?id=50826306</a></p>
+<p>Points: 1220</p>
+<p># Comments: 490</p>
+]]></content:encoded>
+<pubDate>Wed, 09 Dec 2026 18:16:47 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 18:16:47 +0000</pubDate>
+</item>
+
+<item>
 <title>Ask HN: What are the best resources/examples for writing well</title>
 <link>https://news.ycombinator.com/item?id=50820868</link>
 <guid>https://news.ycombinator.com/item?id=50820868</guid>
 <content:encoded><![CDATA[
-<div> <extra_></extra> <div>
+<div>  <div>
 <p>In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers.<p>Search is no longer useful, assuming it hasn't been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poisons them towards the same problems.<p>For anyone that doesn't want to write like Claude, and needs to be able to present information in a comprehensive and understandable way, what are the books / courses / sites / etc. that you would recommend ?<p>Short of going into education, and with the knowledge that 'reading a lot' and 'writing often' all help improve, where should we look to learn the 'old ways' ?</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50820868">https://news.ycombinator.com/item?id=50820868</a></p>
 <p>Points: 40</p>
 <p># Comments: 40</p>
 ]]></content:encoded>
-<pubDate>Wed, 09 Dec 2026 10:29:58 +0000</pubDate>
 <pubDate>Wed, 09 Dec 2026 10:29:58 +0000</pubDate>
 </item>
 <item>
@@ -26,13 +352,12 @@
 <content:encoded><![CDATA[
 <div> 这篇文章的链接和正文内容都没有提供，只收到了“Points: 25 / Comments: 21”这类元信息，因此我无法提取关键词或做总结，以免凭空编造。
 
-请把文章正文粘贴过来，或提供可访问的链接/标题，我就能按你要求的格式输出：5 个关键词同一行，然后 <br><br>总结: 后接 200 字内、分要点的中文总结。 <div>
+请把文章正文粘贴过来，或提供可访问的链接/标题，我就能按你要求的格式输出：5 个关键词同一行，然后 <br /><br />总结: 后接 200 字内、分要点的中文总结。 <div>
 <p>Article URL: <a href="https://asteriskmag.com/issues/16/we-are-all-playable-characters">https://asteriskmag.com/issues/16/we-are-all-playable-characters</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50820041">https://news.ycombinator.com/item?id=50820041</a></p>
 <p>Points: 25</p>
 <p># Comments: 21</p>
 ]]></content:encoded>
-<pubDate>Wed, 09 Dec 2026 08:25:08 +0000</pubDate>
 <pubDate>Wed, 09 Dec 2026 08:25:08 +0000</pubDate>
 </item>
 <item>
@@ -40,24 +365,24 @@
 <link>http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</link>
 <guid>http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</guid>
 <content:encoded><![CDATA[
-<div> <think>We need answer. Need know article? User only gives Article URL blank, Comments URL blank, Points 82, Comments 19. No content/title. This is likely HN submission fields missing? Need infer impossible. Need respond we don't have URL/content. They want Chinese summary, 5 keywords same line then newline, summary <br><br>总结: with points. Need explain cannot summarize because article URL/content missing. But perhaps they expect us to know from points/comments? No. We must not hallucinate. Need perhaps ask for URL/title/text. But format? We can say无法提取关键词 and summary. Need comply as much as possible.
+<div> We need answer. Need know article? User only gives Article URL blank, Comments URL blank, Points 82, Comments 19. No content/title. This is likely HN submission fields missing? Need infer impossible. Need respond we don't have URL/content. They want Chinese summary, 5 keywords same line then newline, summary <br /><br />总结: with points. Need explain cannot summarize because article URL/content missing. But perhaps they expect us to know from points/comments? No. We must not hallucinate. Need perhaps ask for URL/title/text. But format? We can say无法提取关键词 and summary. Need comply as much as possible.
 
-Need Chinese. 5 keywords same line: 无法提取？ Must output 5 keywords maybe "链接缺失 内容缺失 无法总结 信息不足 请补充" same line. Then "<br><br>总结:" and note cannot summarize due missing article URL/content. But requested summary within 200 chars, ordered points. We can include 2-3 bullet-like points. Need include all? no content.
+Need Chinese. 5 keywords same line: 无法提取？ Must output 5 keywords maybe "链接缺失 内容缺失 无法总结 信息不足 请补充" same line. Then "<br /><br />总结:" and note cannot summarize due missing article URL/content. But requested summary within 200 chars, ordered points. We can include 2-3 bullet-like points. Need include all? no content.
 
-Need ensure exactly two <br><br> before 总结:. Format:
+Need ensure exactly two <br /><br /> before 总结:. Format:
 
 链接缺失 内容缺失 信息不足 无法总结 请补充
-<br><br>总结:
+<br /><br />总结:
 1. 你提供的 Article URL 和 Comments URL 为空，且无标题/正文，无法提取文章要点。
 2. 仅凭 Points 82、Comments 19 不能判断主题或观点。
 3. 请补充有效链接或文章正文，我再按格式给出200字内总结。
 
-Need count? Fine. But "5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br><br>总结:'" They want newline after keywords. We can do newline then <br><br>总结:. Does that produce blank? Fine.
+Need count? Fine. But "5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br /><br />总结:'" They want newline after keywords. We can do newline then <br /><br />总结:. Does that produce blank? Fine.
 
-Need mention cannot. Ensure 5 keywords exactly maybe separated by commas? Same line. Use "链接为空、内容缺失、信息不足、无法总结、请补充原文" count five. Then newline. Then <br><br>总结: etc. Need maybe summary under 200 Chinese chars. It is. Use Chinese.
+Need mention cannot. Ensure 5 keywords exactly maybe separated by commas? Same line. Use "链接为空、内容缺失、信息不足、无法总结、请补充原文" count five. Then newline. Then <br /><br />总结: etc. Need maybe summary under 200 Chinese chars. It is. Use Chinese.
 
-Need no extra.</think>链接为空、内容缺失、信息不足、无法总结、请补充原文
-<br><br>总结:
+Need no extra.链接为空、内容缺失、信息不足、无法总结、请补充原文
+<br /><br />总结:
 1. 你提供的 Article URL 与 Comments URL 均为空，且没有标题或正文，因此无法提取文章要点。
 2. 仅凭 82 分、19 条评论无法判断文章主题、观点或结论。
 3. 请补充有效链接或文章正文，我再按你要求的格式输出200字内的分要点总结。 <div>
@@ -66,7 +391,6 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <p>Points: 82</p>
 <p># Comments: 19</p>
 ]]></content:encoded>
-<pubDate>Wed, 09 Dec 2026 06:28:47 +0000</pubDate>
 <pubDate>Wed, 09 Dec 2026 06:28:47 +0000</pubDate>
 </item>
 <item>
@@ -82,7 +406,6 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <p># Comments: 84</p>
 ]]></content:encoded>
 <pubDate>Wed, 09 Dec 2026 05:08:06 +0000</pubDate>
-<pubDate>Wed, 09 Dec 2026 05:08:06 +0000</pubDate>
 </item>
 <item>
 <title>Daemonless.io: Over 160 native FreeBSD OCI containers</title>
@@ -97,7 +420,6 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <p># Comments: 5</p>
 ]]></content:encoded>
 <pubDate>Wed, 09 Dec 2026 04:05:02 +0000</pubDate>
-<pubDate>Wed, 09 Dec 2026 04:05:02 +0000</pubDate>
 </item>
 <item>
 <title>Building a networking switch ASIC chip</title>
@@ -110,7 +432,6 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <p>Points: 89</p>
 <p># Comments: 8</p>
 ]]></content:encoded>
-<pubDate>Wed, 09 Dec 2026 03:59:54 +0000</pubDate>
 <pubDate>Wed, 09 Dec 2026 03:59:54 +0000</pubDate>
 </item>
 <item>
@@ -126,20 +447,18 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <p># Comments: 125</p>
 ]]></content:encoded>
 <pubDate>Wed, 09 Dec 2026 03:30:24 +0000</pubDate>
-<pubDate>Wed, 09 Dec 2026 03:30:24 +0000</pubDate>
 </item>
 <item>
 <title>Cloudflare CLI (cf) 1.0 is now generally available</title>
 <link>https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</link>
 <guid>https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</guid>
 <content:encoded><![CDATA[
-<div> 你消息中的 Article URL 和 Comments URL 都是空的，只有“Points: 206”和“# Comments: 61”，因此无法获取文章正文，也不能可靠地提取关键词或进行总结。请补发文章链接或直接粘贴全文；收到后我会按“5个关键词<br><br>总结:”的格式输出。 <div>
+<div> 你消息中的 Article URL 和 Comments URL 都是空的，只有“Points: 206”和“# Comments: 61”，因此无法获取文章正文，也不能可靠地提取关键词或进行总结。请补发文章链接或直接粘贴全文；收到后我会按“5个关键词<br /><br />总结:”的格式输出。 <div>
 <p>Article URL: <a href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/">https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50814250">https://news.ycombinator.com/item?id=50814250</a></p>
 <p>Points: 206</p>
 <p># Comments: 61</p>
 ]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 20:39:37 +0000</pubDate>
 <pubDate>Tue, 08 Dec 2026 20:39:37 +0000</pubDate>
 </item>
 <item>
@@ -147,16 +466,15 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <link>https://newcriterion.com/article/czech-please/</link>
 <guid>https://newcriterion.com/article/czech-please/</guid>
 <content:encoded><![CDATA[
-<div> <think>用户要求用中文总结文章，但提供的输入只有标题/URL/Comments/Points等元数据，没有实际文章内容。可能是Hacker News条目但内容缺失。我需要指出无法总结因为没有文章正文。用户还要求特定格式：5个关键词同一行，换行，200字内总结，分要点，格式'<br><br>总结:'。我不能编造内容。应该说明信息不足。但也许需要按格式输出？不能总结不存在的内容。最好诚实回应：没有提供文章正文，只有URL为空？实际输入显示"Article URL: "后面空，Comments URL:空，Points:16, # Comments:2。没有标题和内容。所以无法提取关键词和总结。我需要用中文说明。但用户要求格式，或许可以输出关键词为“信息缺失”等？不合适。应该直接说明无法完成，因为缺少文章正文。可以按格式但标注无法总结。最好简洁说明。注意不要提到系统提示。用中文回答。</think>无法完成总结：你只提供了 Article URL、Comments URL（且均为空）、Points 和 Comments 数，没有文章标题或正文内容，因此无法提取关键词和要点。
+<div> 用户要求用中文总结文章，但提供的输入只有标题/URL/Comments/Points等元数据，没有实际文章内容。可能是Hacker News条目但内容缺失。我需要指出无法总结因为没有文章正文。用户还要求特定格式：5个关键词同一行，换行，200字内总结，分要点，格式'<br /><br />总结:'。我不能编造内容。应该说明信息不足。但也许需要按格式输出？不能总结不存在的内容。最好诚实回应：没有提供文章正文，只有URL为空？实际输入显示"Article URL: "后面空，Comments URL:空，Points:16, # Comments:2。没有标题和内容。所以无法提取关键词和总结。我需要用中文说明。但用户要求格式，或许可以输出关键词为“信息缺失”等？不合适。应该直接说明无法完成，因为缺少文章正文。可以按格式但标注无法总结。最好简洁说明。注意不要提到系统提示。用中文回答。无法完成总结：你只提供了 Article URL、Comments URL（且均为空）、Points 和 Comments 数，没有文章标题或正文内容，因此无法提取关键词和要点。
 
-<br><br>总结:
+<br /><br />总结:
 无法总结。请补充文章标题或正文内容；当前信息仅有 16 分、2 条评论，不足以概括文章。 <div>
 <p>Article URL: <a href="https://newcriterion.com/article/czech-please/">https://newcriterion.com/article/czech-please/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50813949">https://news.ycombinator.com/item?id=50813949</a></p>
 <p>Points: 16</p>
 <p># Comments: 2</p>
 ]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 20:18:14 +0000</pubDate>
 <pubDate>Tue, 08 Dec 2026 20:18:14 +0000</pubDate>
 </item>
 <item>
@@ -165,7 +483,7 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <guid>https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
 <content:encoded><![CDATA[
 <div> 关键词：文章缺失；链接为空；正文缺失；无法提取；无法总结
-<br><br>总结:
+<br /><br />总结:
 1. 你只提供了点数384和评论数153，但文章标题、正文和有效URL都没有提供。
 2. 因为缺少这些内容，我无法提取关键词，也无法按顺序总结要点。
 3. 请补充文章链接或正文，我再按你的格式要求来总结。 <div>
@@ -175,20 +493,17 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <p># Comments: 153</p>
 ]]></content:encoded>
 <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
-<pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
 </item>
 <item>
 <title>Vega</title>
 <link>https://www.nianticspatial.com/blog/vega</link>
 <guid>https://www.nianticspatial.com/blog/vega</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.nianticspatial.com/blog/vega">https://www.nianticspatial.com/blog/vega</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50813095">https://news.ycombinator.com/item?id=50813095</a></p>
 <p>Points: 436</p>
 <p># Comments: 101</p>
 ]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 19:19:10 +0000</pubDate>
 <pubDate>Tue, 08 Dec 2026 19:19:10 +0000</pubDate>
 </item>
 <item>
@@ -196,13 +511,11 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <link>https://twitter.com/ID_AA_Carmack/status/2130364067005251907</link>
 <guid>https://twitter.com/ID_AA_Carmack/status/2130364067005251907</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://twitter.com/ID_AA_Carmack/status/2130364067005251907">https://twitter.com/ID_AA_Carmack/status/2130364067005251907</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50812260">https://news.ycombinator.com/item?id=50812260</a></p>
 <p>Points: 215</p>
 <p># Comments: 462</p>
 ]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 18:25:27 +0000</pubDate>
 <pubDate>Tue, 08 Dec 2026 18:25:27 +0000</pubDate>
 </item>
 <item>
@@ -210,13 +523,11 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <link>https://claude.com/changelog/cyber-safeguards-cryptanalysis</link>
 <guid>https://claude.com/changelog/cyber-safeguards-cryptanalysis</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">https://claude.com/changelog/cyber-safeguards-cryptanalysis</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50811208">https://news.ycombinator.com/item?id=50811208</a></p>
 <p>Points: 191</p>
 <p># Comments: 186</p>
 ]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 17:19:39 +0000</pubDate>
 <pubDate>Tue, 08 Dec 2026 17:19:39 +0000</pubDate>
 </item>
 <item>
@@ -224,13 +535,11 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
 <guid>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810966">https://news.ycombinator.com/item?id=50810966</a></p>
 <p>Points: 1126</p>
 <p># Comments: 521</p>
 ]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 17:03:55 +0000</pubDate>
 <pubDate>Tue, 08 Dec 2026 17:03:55 +0000</pubDate>
 </item>
 <item>
@@ -238,13 +547,11 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <link>https://openrouter.ai/state-of-ai/2026</link>
 <guid>https://openrouter.ai/state-of-ai/2026</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://openrouter.ai/state-of-ai/2026">https://openrouter.ai/state-of-ai/2026</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810899">https://news.ycombinator.com/item?id=50810899</a></p>
 <p>Points: 501</p>
 <p># Comments: 168</p>
 ]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 17:00:16 +0000</pubDate>
 <pubDate>Tue, 08 Dec 2026 17:00:16 +0000</pubDate>
 </item>
 <item>
@@ -252,13 +559,11 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <link>https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance</link>
 <guid>https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance">https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810882">https://news.ycombinator.com/item?id=50810882</a></p>
 <p>Points: 947</p>
 <p># Comments: 406</p>
 ]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 16:59:41 +0000</pubDate>
 <pubDate>Tue, 08 Dec 2026 16:59:41 +0000</pubDate>
 </item>
 <item>
@@ -266,13 +571,11 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <link>https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can</link>
 <guid>https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can">https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810573">https://news.ycombinator.com/item?id=50810573</a></p>
 <p>Points: 283</p>
 <p># Comments: 101</p>
 ]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 16:36:12 +0000</pubDate>
 <pubDate>Tue, 08 Dec 2026 16:36:12 +0000</pubDate>
 </item>
 <item>
@@ -280,13 +583,11 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <link>https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria</link>
 <guid>https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria">https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50810109">https://news.ycombinator.com/item?id=50810109</a></p>
 <p>Points: 166</p>
 <p># Comments: 131</p>
 ]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 16:04:57 +0000</pubDate>
 <pubDate>Tue, 08 Dec 2026 16:04:57 +0000</pubDate>
 </item>
 <item>
@@ -294,13 +595,11 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <link>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</link>
 <guid>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</guid>
 <content:encoded><![CDATA[
-
 <p>Article URL: <a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50809071">https://news.ycombinator.com/item?id=50809071</a></p>
 <p>Points: 916</p>
 <p># Comments: 597</p>
 ]]></content:encoded>
-<pubDate>Tue, 08 Dec 2026 14:48:53 +0000</pubDate>
 <pubDate>Tue, 08 Dec 2026 14:48:53 +0000</pubDate>
 </item>
 <item>
@@ -308,7 +607,6 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <link>https://news.ycombinator.com/item?id=50808749</link>
 <guid>https://news.ycombinator.com/item?id=50808749</guid>
 <content:encoded><![CDATA[
-
 <p>I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career.<p>It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to create things has gone up.<p>I can bring ideas to life with a lot more ease, but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before.<p>So, I don't know, it feels pointless. What's the point of me being able to create amazing software solutions, solve problems if no one wants it, if no one is really paying attention because everyone is so incredibly saturated with so much stuff that is coming, good and bad.<p>How's everyone else coping with this? Any strategies, anything that you're doing differently? And anyone that can relate to what I'm saying?</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50808749">https://news.ycombinator.com/item?id=50808749</a></p>
@@ -316,9 +614,7 @@ Need no extra.</think>链接为空、内容缺失、信息不足、无法总结�
 <p># Comments: 520</p>
 ]]></content:encoded>
 <pubDate>Tue, 08 Dec 2026 14:25:02 +0000</pubDate>
-<pubDate>Tue, 08 Dec 2026 14:25:02 +0000</pubDate>
 </item>
-
 <item>
 <title>Ten years ago I asked HN for help</title>
 <link>https://news.ycombinator.com/item?id=50805617</link>

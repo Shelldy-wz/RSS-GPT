@@ -594,3 +594,49 @@ Append: [On Donald Knuth’s lecture “Claude and The Art of Computer Programmi
 Append: [Ask HN: I'm burned out](https://news.ycombinator.com/item?id=50808749)
 append_entries: 20
 Finish: 2026-12-09 12:34:58.012374
+------------------------------------------------------
+Started: 2026-12-10 15:16:44.636355
+Existing_entries: 258
+Fetching from https://hnrss.org/frontpage
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement](https://whyileftgoogle.ai/)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [FBI hack hit more than 100k people, including judges, White House staff](https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
+Token length: 55
+Summarized using deepseek-v4.1-flash-1017
+Append: [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Programming Vehicles in Games](https://wassimulator.com/blog/programming-vehicles-in-games)
+Token length: 53
+Summarized using deepseek-v4.1-flash-1017
+Append: [Unpatched Critical Vulnerabilities in Orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
+Token length: 57
+Summarized using deepseek-v4.1-flash-1017
+Append: [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
+Token length: 56
+Summarized using deepseek-v4.1-flash-1017
+Append: [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)
+Token length: 56
+Summarized using deepseek-v4.1-flash-1017
+Append: [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
+Token length: 54
+Summarized using deepseek-v4.1-flash-1017
+Append: [Why Postgres synchronous replication doesn't have to cost 3x](https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x)
+Append: [Apple tests locking iPhone apps over missed device payments](https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/)
+Append: [Stolen ebike recovery, the FLIT way](https://flit.bike/stolen-ebike-recovery-the-flit-way/)
+Append: [Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall](https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/)
+Append: [Simplefold2: Efficient Biomolecular Co-Folding with Transformers](https://github.com/apple-aiml-research/ml-simplefold)
+Append: [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)
+Append: [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)
+Append: [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
+Append: [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
+Append: [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce)
+Append: [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)
+append_entries: 20
+Finish: 2026-12-10 15:18:33.454972

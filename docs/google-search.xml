@@ -4,6 +4,177 @@
 <title>Google Search Central Blog</title>
 <link>https://developers.google.com/search/blog/</link>
 
+<item>
+<title>Generative AI performance data and platform properties in the Search Console API</title>
+<link>https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms</link>
+<guid>https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms</guid>
+<content:encoded><![CDATA[
+<div> # 关键要点
+- Search Console API 新增生成式 AI 性能数据：通过可选参数 `scope: "generativeAi"` 可拉取 AI Overviews、AI Mode 及 Discover 中生成式 AI 功能的点击、曝光和 CTR，历史数据回溯至 2026 年 5 月 18 日。
+- 平台属性接入 Search Analytics API、Sites API 及批量导出：支持查询 Instagram、TikTok、X、YouTube 等内容在 Google 搜索中的表现。
+- 仅网站和域名属性支持添加和删除属性，平台属性暂不支持。
+
+<br><br>总结:
+1. Search Analytics API 新增 `scope` 参数，设为 `generativeAi` 后返回生成式 AI 功能的点击、曝光、CTR，能用 `web`、`web multimodal`、`discover` 类型，历史数据回溯至 2026 年 5 月 18 日，与 Search Console 报告一致，不含平均排名和查询级细分。
+2. 平台属性、网站属性和域名属性现均可通过 `sites.list`、`sites.get`、`searchanalytics.query` 使用，平台属性可用于拉取 Search、Discover、News 和生成式 AI 数据，返回含平台类型和账号名，历史数据回溯至验证日。
+3. 博客还给出了生成式 AI 请求示例，并提及 BigQuery 批量导出、自动报表、跨平台分析和反馈渠道。 <div>
+<p>
+  Today, we're bringing generative AI performance data and platform properties to the
+  <a href="https://developers.google.com/webmaster-tools">Search Console API</a>. Following
+  <a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">last week's Search Console reporting updates</a>,
+  this release brings two of the most requested capabilities from the Search ecosystem into the API
+  so developers, SEOs, and creators can work with this data programmatically.
+</p>
+<p>
+  As Google Search evolves, we're continuing to invest in the Search Console API to make performance
+  data more accessible and useful at scale. Whether you're building third-party tools, managing
+  dashboard pipelines, or tracking content across websites and social channels, these additions
+  bring new reporting capabilities directly into your existing integrations.
+</p>
+<h2>Generative AI performance data in the Search Analytics API</h2>
+<p>
+  You can now pull generative AI performance data directly from the
+  <a href="https://developers.google.com/webmaster-tools/v1/searchanalytics/query">Search Analytics API</a>
+  using a new optional <code>scope</code> parameter. Setting <code>scope</code> to
+  <code>generativeAi</code> returns clicks, impressions, and CTR from generative AI features (such
+  as AI Overviews and AI Mode in Search, or generative AI features in Discover) for the requested
+  search type, matching the
+  <a href="https://support.google.com/webmasters/answer/16984139">Search</a>
+  and
+  <a href="https://support.google.com/webmasters/answer/16983858">Discover</a>
+  generative AI performance reports in Search Console.
+</p>
+<p>
+  Your existing API integrations will keep working without any changes. Generative AI data is
+  available for Web text-based, Web multimodal, and Discover search types, with historical data
+  going back to May 18, 2026. As in Search Console, average position and query-level breakdowns
+  aren't included; supported dimensions and filters match the Search and Discover generative AI
+  reports (see the Help Center documentation linked previously for details).
+</p>
+<p>Here are three ways you can use generative AI data in the API:</p>
+<ul>
+<li>
+    <strong>Automate generative AI reporting at scale</strong>: Pull clicks, impressions, and CTR by
+    page, country, device, or date into your internal dashboards, or scheduled alerts without manual
+    exports.
+  </li>
+<li>
+    <strong>Compare generative AI performance across countries and site sections</strong>: Filter or
+    group by country and page to compare how different regional versions or content sections of your
+    site perform in generative AI features over time.
+  </li>
+<li>
+    <strong>Track performance across text, visual, and Discover AI experiences</strong>: Combine
+    generative AI with web, web multimodal, and discover to monitor how audiences discover your
+    content across different Search and Discover surfaces.
+  </li>
+</ul>
+<h3>Sample API request</h3>
+<p>
+  For example, this request pulls clicks, impressions, and CTR for your top pages in Search
+  generative AI features over a month:
+</p>
+<pre>{
+  "startDate": "2026-11-01",
+  "endDate": "2026-11-30",
+  "type": "web",
+  "scope": "generativeAi",
+  "dimensions": ["page"],
+  "rowLimit": 10
+}
+</pre>
+<h3>Sample API response</h3>
+<pre>{
+  "rows": [
+    {
+      "keys": ["https://example.com/guide"],
+      "clicks": 420,
+      "impressions": 12500,
+      "ctr": 0.0336
+    },
+    {
+      "keys": ["https://example.com/overview"],
+      "clicks": 185,
+      "impressions": 5000,
+      "ctr": 0.037
+    }
+  ],
+  "responseAggregationType": "byPage"
+}
+</pre>
+<p>
+  Just like with Discover and Google News, if a property has no generative AI impressions for the
+  requested period, the response won't include any rows.
+</p>
+<h2>Platform properties in the Search Analytics and Sites API</h2>
+<p>
+  Earlier this year, we introduced
+  <a href="https://developers.google.com/search/blog/2026/07/search-console-social-video-platforms">platform properties</a> so site
+  owners and creators can measure how their Instagram, TikTok, X, and YouTube content performs on
+  Google Search. Starting today, platform properties are supported in Search Console APIs and will
+  also be included in the
+  <a href="https://support.google.com/webmasters/answer/12917675">bulk data export to BigQuery</a>.
+</p>
+<p>
+  Platform properties work with the existing
+  <a href="https://developers.google.com/webmaster-tools/v1/sites">Sites API</a> and
+  <a href="https://developers.google.com/webmaster-tools/v1/searchanalytics/query">Search Analytics API</a>
+  methods. To query a platform property, pass the <code>siteUrl</code> returned by the Sites API
+  (which uses the <code>sc-creator-profile:</code> prefix) into <code>searchanalytics.query</code>,
+  just like you do for a website or domain property. Starting on day one, you can pull Search,
+  Discover, and News performance alongside the new generative AI performance data. Historical data
+  is available from the date the platform property was verified in Search Console.
+</p>
+<p>
+  In <code>sites.list</code> and <code>sites.get</code>, each platform property entry now includes
+  an optional <code>platformProperty</code> object with its <code>platform</code> (YouTube,
+  Instagram, TikTok, or X) and account <code>handle</code> (when available). This lets tools display
+  a recognizable name instead of an internal channel or profile ID. Website and domain entries
+  remain unchanged. Adding and deleting properties is currently not supported in Platform
+  properties.
+</p>
+<p>Here are three ways you can use platform properties with the API:</p>
+<ul>
+<li>
+    <strong>Discover properties and automate tracking at scale</strong>: Use <code>sites.list</code>
+    to automatically find all verified website and platform properties in an account (including each
+    platform name and handle), then schedule automated performance reporting across every property
+    you manage.
+  </li>
+<li>
+    <strong>Combine related website and social properties in one view</strong>: When a business or
+    creator has both a website and social channels, pull Search, Discover, and generative AI
+    performance across those properties into a single dashboard to see their combined Search
+    footprint.
+  </li>
+<li>
+    <strong>Run deeper content analysis in BigQuery</strong>: Enable bulk data export for platform
+    properties in Search Console settings to export daily performance data into BigQuery and join
+    Search metrics with your publishing calendar, content categories, or campaign data.
+  </li>
+</ul>
+<h2>Getting started and feedback</h2>
+<p>
+  For full parameter details, supported values, and examples, check the updated
+  <a href="https://developers.google.com/webmaster-tools/v1/searchanalytics/query">Search Analytics API</a>,
+  <a href="https://developers.google.com/webmaster-tools/v1/sites">Sites API</a>, and
+  <a href="https://support.google.com/webmasters/answer/17148418">platform properties</a>
+  documentation.
+</p>
+<p>
+  We hope these additions make it easier to automate your reporting and explore how audiences find
+  your content across Google Search. If you have questions or feedback, reach out to us on
+  <a href="https://www.linkedin.com/showcase/googlesearchcentral/">LinkedIn</a>
+  or post in the
+  <a href="https://support.google.com/webmasters/threads?thread_filter=(category:search_console)">Google Search Central Community</a>.
+</p>
+<p>
+  Posted by <a href="https://developers.google.com/search/blog/authors/daniel-waisberg">Daniel Waisberg</a>, Search Advocate
+</p>
+]]></content:encoded>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
 <title>How to be heard within the AI search conversation</title>

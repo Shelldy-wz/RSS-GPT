@@ -5,29 +5,1165 @@
 <link>https://www.appinn.com</link>
 
 <item>
+<title>中国城市制霸：点亮你去过的中国城市</title>
+<link>https://www.appinn.com/china-ex-city/</link>
+<guid>https://www.appinn.com/china-ex-city/</guid>
+<content:encoded><![CDATA[
+<div> @user 这是一篇介绍某款中国城市标记小游戏的文章，要求总结。让我先理清要点：
+
+1. 这是一款开源的在线小游戏，在简化的中国地图上用不同颜色标记居住、游玩、去过的地方，生成图片
+2. 开发者 @IdealistYu，灵感来自中国制霸，但走写实路线，使用真实地图
+3. 共370座城市，可点击省份放大地图选择下一级单位标记
+4. 彩蛋：点亮某省全部地图会盖上「全制霸」印章
+5. 可单独生成某省分享图，可分享链接让朋友查看
+6. 33个成就卡牌可解锁
+7. 数据保存在本地，不上传
+8. 开源，MIT授权
+9. 原文链接
+
+等等，用户的需求有点矛盾或者需要仔细解析。用户第一条消息是文章内容，第二条消息（当前）是要求总结。让我再看清楚。
+
+实际上对话结构是：user发了文章，然后user又发了要求。但看起来第二条user消息是要求总结。不过等等，系统提示说"你背后的模型是DeepSeek-V4.1-Flash"，这是系统消息。
+
+用户要求：
+- 先提取5个关键词，在同一行内输出
+- 然后换行
+- 用中文在200字内写一个包含所有要点的总结
+- 按顺序分要点输出
+- 按照格式输出'<br><br>总结:'，<br>是HTML换行符，输出时必须保留2个，并且必须在'总结:'二字之前
+
+等等，仔细读："按照以下格式输出'<br><br>总结:'，<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前"
+
+所以格式应该是：
+关键词行
+<br><br>总结:
+然后要点
+
+不过"输出时必须保留2个"指的是两个<br>。然后"必须在'总结:'二字之前"。
+
+让我重新组织：
+第一行：5个关键词，同一行
+换行（可能是普通换行）
+然后 <br><br>总结:
+然后分要点总结，200字内
+
+关键词提取：开源、中国城市制霸、370座城市、全制霸印章、成就卡牌... 或者包括：地图标记、本地数据、MIT授权。
+
+5个关键词概括：开源小游戏、中国城市制霸、370座城市、全制霸印章、33个成就
+
+总结要点顺序：
+1. 开源在线小游戏，在真实中国地图上用不同颜色标记居住/游玩/出差的地方并生成图片
+2. 开发者@IdealistYu，灵感来自中国制霸但走写实路线
+3. 共370座城市，点击省份放大选择下一级单位标记，操作顺手支持缩放
+4. 彩蛋：点亮某省全部地图盖「全制霸」印章
+5. 可生成单省分享图、分享链接查看、33个成就卡牌
+6. 数据存本地不上传，MIT开源可自建，附试玩与反馈链接
+
+200字内要包含所有要点。让我写：
+
+总结:
+这是一款开源在线小游戏，灵感来自中国制霸但采用真实地图走写实路线。玩家可在真实中国地图上用不同颜色标记居住、游玩、出差的地方，共370座城市，点击省份放大后选择下一级单位标记，支持触控板缩放，操作顺手。点亮某省全部地图会盖「全制霸」印章，可单独生成某省分享图，也能分享链接让朋友查看。另有33个成就卡牌可解锁。数据保存在本地不上传，采用MIT授权可自行搭建。文末附试玩链接及反馈渠道。
+
+字数数一下：大概190字左右。不错。
+
+关键词行：开源小游戏、中国城市制霸、370座城市、全制霸印章、33个成就
+
+格式：
+开源小游戏、中国城市制霸、370座城市、全制霸印章、33个成就
+<br><br>总结:
+这是一款...
+
+"输出时必须保留2个" - 两个<br>，即<br><br>。并且必须在"总结:"二字之前。所以<br><br>总结: 是对的。
+
+等等，但"然后换行"——关键词后换行，然后输出<br><br>总结:。这样可能有两个换行？实际上<br>本身就是换行符，所以关键词行后直接<br><br>总结:即可。不过用户说"然后换行，用中文在200字内写一个包含所有要点的总结...按照以下格式输出'<br><br>总结:'"，可能意思是关键词后换行，然后写<br><br>总结:。我就按这个来。
+
+实际上再想想，"输出时必须保留2个"可能是指<br>必须保留2个，即<br><br>。对。
+
+让我确保总结200字内。数一下：
+
+"这是一款开源在线小游戏，灵感来自中国制霸但采用真实地图走写实路线。玩家可在真实中国地图上用不同颜色标记居住、游玩、出差的地方，共370座城市，点击省份放大后选择下一级单位标记，支持触控板缩放，操作顺手。点亮某省全部地图会盖「全制霸」印章，可单独生成某省分享图，也能分享链接让朋友查看。另有33个成就卡牌可解锁。数据保存在本地不上传，采用MIT授权可自行搭建。文末附试玩链接及反馈渠道。"
+
+数：这(1)是(2)一(3)款(4)开(5)源(6)在(7)线(8)小(9)游(10)戏(11)，(12)灵(13)感(14)来(15)自(16)中(17)国(18)制(19)霸(20)但(21)采(22)用(23)真(24)实(25)地(26)图(27)走(28)写(29)实(30)路(31)线(32)。(33)玩(34)家(35)可(36)在(37)真(38)实(39)中(40)国(41)地(42)图(43)上(44)用(45)不(46)同(47)颜(48)色(49)标(50)记(51)居(52)住(53)、(54)游(55)玩(56)、(57)出(58)差(59)的(60)地(61)方(62)，(63)共(64)370(65-67)座(68)城(69)市(70)，(71)点(72)击(73)省(74)份(75)放(76)大(77)后(78)选(79)择(80)下(81)一(82)级(83)单(84)位(85)标(86)记(87)，(88)支(89)持(90)触(91)控(92)板(93)缩(94)放(95)，(96)操(97)作(98)顺(99)手(100)。(101)点(102)亮(103)某(104)省(105)全(106)部(107)地(108)图(109)会(110)盖(111)「(112)全(113)制(114)霸(115)」(116)印(117)章(118)，(119)可(120)单(121)独(122)生(123)成(124)某(125)省(126)分(127)享(128)图(129)，(130)也(131)能(132)分(133)享(134)链(135)接(136)让(137)朋(138)友(139)查(140)看(141)。(142)另(143)有(144)33(145-146)个(147)成(148)就(149)卡(150)牌(151)可(152)解(153)锁(154)。(155)数(156)据(157)保(158)存(159)在(160)本(161)地(162)不(163)上(164)传(165)，(166)采(167)用(168)MIT(169-171)授(172)权(173)可(174)自(175)行(176)搭(177)建(178)。(179)文(180)末(181)附(182)试(183)玩(184)链(185)接(186)及(187)反(188)馈(189)渠(190)道(191)。(192)
+
+大约192字，在200字内。好。
+
+不过"按顺序分要点输出"——可能意味着总结要分要点列出，而不是一段话。嗯，用户说"用中文在200字内写一个包含所有要点的总结，按顺序分要点输出"。可以理解为按文章顺序，以要点形式输出。那我可以用编号或分号分隔的要点形式。
+
+但200字内分要点可能比较紧凑。可以用①②③④这种。或者用分号。让我调整为分要点形式：
+
+总结:
+①开源在线小游戏，灵感来自中国制霸但用真实地图走写实路线，可标记居住、游玩、出差地并生成图片；
+②共370座城市，点击省份放大选择下一级单位标记，支持缩放，操作顺手；
+③点亮全省地图盖「全制霸」印章，可生成单省分享图、分享链接查看，另有33个成就卡牌；
+④数据存本地不上传，MIT授权可自建，文末附试玩与反馈链接。
+
+数一下字数：①开源在线小游戏(7)，灵感来自中国制霸但用真实地图走写实路线(20)，可标记居住、游玩、出差地并生成图片(18)；②共370座城市(7)，点击省份放大选择下一级单位标记(16)，支持缩放(4)，操作顺手(4)；③点亮全省地图盖「全制霸」印章(14)，可生成单省分享图(8)、分享链接查看(6)，另有33个成就卡牌(10)；④数据存本地不上传(8)，MIT授权可自建(7)，文末附试玩与反馈链接(10)。
+
+总计约7+20+18+7+16+4+4+14+8+6+10+8+7+10 = 139字左右，加上标点约160，在200内。但可能漏了要点：开发者@IdealistYu、33个成就、可以单独生成某省分享图等。有的包含了。开发者名字可以不提？"包含所有要点"最好提一下开发者。加进去会超吗？加"开发者@IdealistYu"约10字，总共170左右，仍可。
+
+要点顺序按原文：
+1. 开源在线小游戏，在简化的中国地图上用不同颜色标记居住、游玩、去过的地方生成图片；灵感来自中国制霸，但走写实路线用真实地图；开发者@IdealistYu。
+2. 370座城市，点击省份放大地图选下一级单位标记居住/游玩/出差，触控板缩放，顺手。
+3. 彩蛋：点亮某省全部地图盖「全制霸」印章。
+4. 可单独生成某省分享图，分享链接让朋友查看；33个成就卡牌。
+5. 数据保存在本地不上传；MIT开源可自建；附试玩和反馈链接。
+
+按这些写成4-5个要点，200字内。
+
+总结:
+①开源在线小游戏，开发者@IdealistYu，灵感来自中国制霸但用真实地图走写实路线，可标记居住、游玩、出差并生成图片；
+②共370座城市，点击省份放大选下一级单位标记，支持缩放，操作顺手；
+③点亮全省地图盖「全制霸」印章，可生成单省分享图、分享链接查看，另有33个成就卡牌；
+④数据存本地不上传，MIT授权可自建，文末附试玩与反馈链接。
+
+字数：①开(1)源(2)在(3)线(4)小(5)游(6)戏(7)，(8)开(9)发(10)者(11)@(12)IdealistYu(13-22)（算10字符？），灵感来自中国制霸但用真实地图走写实路线(约21)，可标记居住、游玩、出差并生成图片(约18)；这一句大约60-65字。
+②约35字。
+③约45字。
+④约25字。
+总计约170字，OK。
+
+注意"开发者@IdealistYu"的@和英文名算字数，但一般中文总结中英文按字符算可能多。仍应在200内。
+
+还有"总共370座城市"原文是"一共有 370 座城市"。
+
+另外"居住、游玩、出差"原文是"居住、游玩、出差就好了"。文章开头也说"居住、游玩、去过的地方"，但标记选项是居住、游玩、出差。
+
+格式要求：先关键词同一行输出，然后换行，然后<br><br>总结:，然后总结。确保<br>保留2个并且在"总结:"二字之前。我理解输出应该是：
+
+关键词1、关键词2、关键词3、关键词4、关键词5
+<br><br>总结:
+①...
+
+不过"然后换行"可能是在关键词后换行，再输出<br><br>总结:。由于<br>是换行符，可能造成多个换行，但按字面要求保留2个<br>在总结前。
+
+嗯，也可能用户期望：关键词行 + 换行 + <br><br>总结: + 内容。我就这样输出。
+
+关键词选5个：开源小游戏、中国城市制霸、370座城市、全制霸印章、33个成就
+
+或者"地图标记"更准确？5个关键词要能概括全文。开源小游戏、真实地图标记、370座城市、全制霸印章、33个成就卡牌。这样有点长。用户没限制关键词字数，同一行即可。
+
+我选：开源小游戏、中国城市制霸、370座城市、全制霸印章、33个成就
+
+好，输出。开源小游戏、中国城市制霸、370座城市、全制霸印章、33个成就
+<br><br>总结:
+①开源在线小游戏，开发者@IdealistYu，灵感来自中国制霸但用真实地图走写实路线，可标记居住、游玩、出差并生成图片；
+②共370座城市，点击省份放大选下一级单位标记，支持缩放，操作顺手；
+③点亮全省地图盖「全制霸」印章，可生成单省分享图、分享链接查看，另有33个成就卡牌；
+④数据存本地不上传，MIT授权可自建，文末附试玩与反馈链接。 <div>
+<figure class="wp-block-image size-full"><img alt="中国城市制霸：点亮你去过的中国城市 1" class="wp-image-61493" src="https://www.appinn.com/wp-content/uploads/2026/12/E4B8ADE59BBDE59F8EE5B882E588B6E99CB8-E59CB0E59BBEE69785E8A18CE68F92E794BB.jpg" title="中国城市制霸：点亮你去过的中国城市 1" /></figure>
+
+
+
+<p class="wp-block-paragraph">还记得<a href="https://www.appinn.com/china-ex-online/">中国制霸</a>么？</p>
+
+
+
+<p class="wp-block-paragraph">这是一个开源的在线小游戏，你可以在简化的中国地图上用不同颜色标记居住、游玩、去过的地方，然后生成一张图片。</p>
+
+
+
+<p class="wp-block-paragraph">风格是这样的：</p>
+
+
+
+<figure class="wp-block-image size-large"><img alt="中国城市制霸：点亮你去过的中国城市 2" src="https://images3cdn.appinn.com/wp-content/uploads/2022/10/china-ex.jpg" title="中国城市制霸：点亮你去过的中国城市 2" /></figure>
+
+
+
+<p class="wp-block-paragraph">前几天，开发者 @<strong>IdealistYu</strong> 同学在<a href="https://meta.appinn.net/t/topic/97345/" rel="noopener" target="_blank">发现频道</a>推荐了自己的作品，灵感来自中国制霸，但走写实路线，使用了真实的地图。</p>
+
+
+
+<h2 class="wp-block-heading">中国城市制霸</h2>
+
+
+
+<p class="wp-block-paragraph">效果是这样的：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="中国城市制霸：点亮你去过的中国城市 3" class="wp-image-61489" src="https://www.appinn.com/wp-content/uploads/2026/12/E59F8EE5B882E588B6E99CB8-2.avif" title="中国城市制霸：点亮你去过的中国城市 3" /></figure>
+
+
+
+<p class="wp-block-paragraph">青小蛙简单录制了一段视频，标记起来非常顺手，可以直接通过触控板放大缩小地图范围。</p>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-4-3 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<div class="flex-video flex-video-youtube"></div>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">整个过程，标记起来也简单，点击省份，放大地图，选择下一级单位，然后标记：居住、游玩、出差就好了。</p>
+
+
+
+<p class="wp-block-paragraph">一共有 370 座城市。</p>
+
+
+
+<p class="wp-block-paragraph">并且有彩蛋，当你点亮某一个省的全部地图时，会盖上「全制霸」印章：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="中国城市制霸：点亮你去过的中国城市 4" class="wp-image-61490" src="https://www.appinn.com/wp-content/uploads/2026/12/E59F8EE5B882E588B6E99CB8-E59B9BE5B79D.avif" title="中国城市制霸：点亮你去过的中国城市 4" /></figure>
+
+
+
+<p class="wp-block-paragraph">是的，可以单独生成某一个省的分享图。</p>
+
+
+
+<p class="wp-block-paragraph">或者，你可以把链接分享给朋友，让对方直接在地图中查看：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="中国城市制霸：点亮你去过的中国城市 5" class="wp-image-61491" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-10-at-7.25.49-PM402x.avif" title="中国城市制霸：点亮你去过的中国城市 5" /></figure>
+
+
+
+<p class="wp-block-paragraph">还有 33 个成就卡牌可以解锁。</p>
+
+
+
+<p class="wp-block-paragraph">哎呀，青小蛙觉得，这样一个小地图游戏，还弄了这么多成就，真的非常完整啊。</p>
+
+
+
+<p class="wp-block-paragraph">开发者你说，你是不是让ai写的。</p>
+
+
+
+<p class="wp-block-paragraph">数据保存在本地，不会上传：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="中国城市制霸：点亮你去过的中国城市 6" class="wp-image-61492" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-10-at-7.28.37-PM402x.avif" title="中国城市制霸：点亮你去过的中国城市 6" /></figure>
+
+
+
+<p class="wp-block-paragraph">以及，开源项目，你可以自己搭建一个，但青小蛙觉得好像没有必要。</p>
+
+
+
+<p class="wp-block-paragraph">可能断网的地方，或者学校使用时需要吧，使用 MIT 授权，随便用。</p>
+
+
+
+<p class="wp-block-paragraph">最后，直接玩：</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://china.loveyou.moe/" rel="noopener" target="_blank">官网</a></li>
+
+
+
+<li><a href="https://github.com/IdealistYu/china-ex-city" rel="noopener" target="_blank">GitHub</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">想要反馈的同学可以前往<a href="https://meta.appinn.net/t/topic/97345/" rel="noopener" target="_blank">发现频道</a>或者 GitHub。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/china-ex-city/</p>
+<p><a href="https://www.appinn.com/china-ex-city/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/china-ex-city/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 11:59:35 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 11:59:35 +0000</pubDate>
+</item>
+<item>
+<title>Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速</title>
+<link>https://www.appinn.com/reims-vgpu/</link>
+<guid>https://www.appinn.com/reims-vgpu/</guid>
+<content:encoded><![CDATA[
+<div> <think>用户要求：用中文总结文章。先提取5个关键词，同一行输出。然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，格式为'<br><br>总结:'，必须保留两个<br>。
+
+需要提取5个关键词：Reims vGPU、macOS虚拟机、显卡硬件加速、开源、Metal转Vulkan。或者包含黑苹果、Windows、M系列芯片等。5个关键词同一行。
+
+总结要在200字内，包含所有要点，按顺序分要点。文章要点：
+1. Reims vGPU开源工具，可在Windows、Linux、M系列Mac上运行macOS虚拟机，利用显卡硬件加速。
+2. 普通PC通过硬件虚拟化运行Intel版macOS 26 Tahoe；也可CPU模拟运行ARM版macOS 27但慢。M系列Mac可直接运行ARM版macOS 14-27，硬件加速。
+3. 以前macOS虚拟机显卡是限制，需直通或兼容显卡；Reims vGPU绕过限制，共享显卡。
+4. 实现方式：自研macOS虚拟显卡驱动，通过metal2vulkan将Metal转Vulkan，交给宿主机显卡。
+5. 已成功显卡：NVIDIA RTX 2080/3060/3090/5080 Laptop，AMD Radeon 680M/780M/RX 550/RX 7900 XTX，Intel UHD 630/Iris Xe/Arrow Lake-S核显，Apple M3 Max。
+6. 支持宿主：Windows x86-64、Linux x86-64、Linux ARM64、Apple Silicon Mac；Intel版macOS 26.4+，ARM版macOS 14-27。
+7. 普通PC成功运行ARM版macOS 27.2.1（Windows 11，12代i7，RTX 3060 Laptop）。
+8. M系列Mac使用Hypervisor.framework，自研ARM64启动固件Ambrosia，基于QEMU，可替代Parallels Desktop运行macOS，但无Windows/Linux虚拟机管理和图形界面，不能直接导入PD虚拟机。
+9. 功能：Metal/OpenGL加速、PC视频硬解码、HiDPI、动态分辨率、无边框窗口、自动下载安装镜像、自动配置驱动、SSH终端显示操作macOS桌面。
+10. 使用命令行reims-ctl，自动获取镜像和驱动；命令reims-ctl doctor、reims-ctl gpus；交互式终端管理。
+11. Beta阶段开源；Linux需7.2+内核，Windows需启用Windows Hypervisor Platform。
+12. 用途：在Windows上运行macOS可率先体验AI时代优先提供给Mac的软件。
+
+200字内很难包含所有要点，需要精炼。按顺序分要点输出。可能用1.2.3.等。格式：关键词行<br><br>总结:然后要点。需要确保两个<br>在总结前。关键词同一行输出。
+
+字数控制在200字内，中文。需要包含所有要点比较困难，尽量概括。可以分6-7个要点。需要按顺序。
+
+草稿：
+关键词：Reims vGPU、macOS虚拟机、显卡硬件加速、Metal转Vulkan、开源
+<br><br>总结:
+1. Reims vGPU开源，可在Windows、Linux和M系列Mac上运行macOS虚拟机，利用显卡加速。
+2. 普通PC可硬件虚拟化运行Intel版macOS 26，或CPU模拟ARM版macOS 27；M系列Mac直接运行ARM版macOS 14-27。
+3. 它自研虚拟显卡驱动，经metal2vulkan把Metal转Vulkan，无需显卡直通，可与宿主共享显卡。
+4. 已支持NVIDIA、AMD、Intel及Apple多款显卡，包括RTX 3060、UHD 630等。
+5. 支持x86-64/ARM64宿主，普通PC已成功运行ARM版macOS 27.2.1。
+6. M系列Mac可替代PD运行macOS，但无Windows/Linux虚拟机管理图形界面。
+7. 提供视频硬解、HiDPI、动态分辨率、SSH桌面等功能，用reims-ctl管理，Beta开源，Linux需7.2+内核，Windows需启用WHP。
+
+数一下字数：关键词不计？总结部分约220字？需要压缩到200字内。让我数：
+1. Reims vGPU开源，可在Windows、Linux和M系列Mac上运行macOS虚拟机，利用显卡加速。 (约39字)
+2. 普通PC可硬件虚拟化运行Intel版macOS 26，或CPU模拟ARM版macOS 27；M系列Mac直接运行ARM版macOS 14-27。 (约57字)
+3. 它自研虚拟显卡驱动，经metal2vulkan把Metal转Vulkan，无需显卡直通，可与宿主共享显卡。 (约42字)
+4. 已支持NVIDIA、AMD、Intel及Apple多款显卡，包括RTX 3060、UHD 630等。 (约37字)
+5. 支持x86-64/ARM64宿主，普通PC已成功运行ARM版macOS 27.2.1。 (约37字)
+6. M系列Mac可替代PD运行macOS，但无Windows/Linux虚拟机管理图形界面。 (约38字)
+7. 提供视频硬解、HiDPI、动态分辨率、SSH桌面等功能，用reims-ctl管理，Beta开源，Linux需7.2+内核，Windows需启用WHP。 (约58字)
+总约308字，超了。需要更精简，200字内。可以合并要点。
+
+目标200字内，包含所有要点按顺序。关键词5个一行。总结部分可以不分太多点，用分号连接。格式要求“按顺序分要点输出”，可能要编号。
+
+精简版：
+关键词：Reims vGPU、macOS虚拟机、显卡硬件加速、Metal转Vulkan、开源
+<br><br>总结:
+1. Reims vGPU开源，可在Windows、Linux和M系列Mac上运行macOS虚拟机，利用显卡加速。
+2. 普通PC可硬件虚拟化运行Intel版macOS 26，或CPU模拟ARM版macOS 27；M系列Mac直接运行ARM版macOS 14-27。
+3. 它自研虚拟显卡驱动，经metal2vulkan把Metal转Vulkan，无需直通、可与宿主共享显卡，已支持NVIDIA、AMD、Intel及Apple多款显卡。
+4. 支持x86-64/ARM64宿主，普通PC已成功运行ARM版macOS 27.2.1；M系列Mac可替代PD运行macOS，但无Windows/Linux虚拟机管理图形界面。
+5. 提供视频硬解、HiDPI、动态分辨率、SSH桌面等功能，用reims-ctl管理，Beta开源；Linux需7.2+内核，Windows需启用WHP。
+
+字数计算：
+1. 约39字
+2. 约57字
+3. 约70字
+4. 约70字
+5. 约63字
+总约299字。还是超。需要更浓缩，200字内可能可接受稍微超？用户明确200字内。必须压缩。
+
+可以去掉一些细节，但“包含所有要点”矛盾。尽量压缩语言。
+
+尝试：
+关键词：Reims vGPU、macOS虚拟机、显卡加速、Metal转Vulkan、开源
+<br><br>总结:
+1. Reims vGPU开源，支持Windows、Linux和M系列Mac运行macOS虚拟机并显卡加速。
+2. 普通PC可硬件虚拟化跑Intel版macOS 26，或CPU模拟ARM版macOS 27；M系列Mac直接跑ARM版macOS 14-27。
+3. 自研虚拟显卡驱动，经metal2vulkan将Metal转Vulkan，无需直通、共享显卡，已支持NVIDIA/AMD/Intel/Apple多款显卡。
+4. 普通PC已成功运行ARM版macOS 27.2.1；M系列Mac可替代PD跑macOS，但无Windows/Linux虚拟机管理界面。
+5. 提供视频硬解、HiDPI、动态分辨率、SSH桌面等，用reims-ctl管理，Beta开源；Linux需7.2+内核，Windows需启用WHP。
+
+字数：
+1 约32
+2 约51
+3 约55
+4 约50
+5 约51
+总约239字。还是超。再压缩。
+
+关键词不计入？应该不计。总结部分需要≤200字。可以更简洁。
+
+尝试：
+关键词：Reims vGPU、macOS虚拟机、显卡加速、Metal转Vulkan、开源
+<br><br>总结:
+1. Reims vGPU开源，可在Windows、Linux、M系列Mac上运行macOS虚拟机并显卡加速。
+2. 普通PC可硬件虚拟化跑Intel版macOS 26，或CPU模拟ARM版macOS 27；M系列Mac直接跑ARM版macOS 14-27。
+3. 自研虚拟显卡驱动，经metal2vulkan把Metal转Vulkan，无需直通、共享显卡，支持NVIDIA/AMD/Intel/Apple多款显卡。
+4. 普通PC已成功运行ARM版macOS 27.2.1；M系列Mac可替代PD跑macOS，但无Windows/Linux虚拟机管理界面。
+5. 提供视频硬解、HiDPI、动态分辨率、SSH桌面等，用reims-ctl管理，Beta开源；Linux需7.2+内核，Windows需启用WHP。
+
+数字数：1=31，2=51，3=51，4=46，5=50，总229。接近。再压缩5点。
+
+可以合成4点：
+1. Reims vGPU开源，可在Windows、Linux、M系列Mac上运行macOS虚拟机并显卡加速；普通PC可硬件虚拟化跑Intel版macOS 26或CPU模拟ARM版macOS 27，M系列Mac直接跑ARM版macOS 14-27。
+2. 自研虚拟显卡驱动，经metal2vulkan把Metal转Vulkan，无需直通、共享显卡，支持NVIDIA/AMD/Intel/Apple多款显卡；普通PC已成功运行ARM版macOS 27.2.1。
+3. M系列Mac可替代PD跑macOS，但无Windows/Linux虚拟机管理界面；提供视频硬解、HiDPI、动态分辨率、SSH桌面等，用reims-ctl管理。
+4. Beta开源；Linux需7.2+内核，Windows需启用WHP。
+
+字数：1约80，2约70，3约60，4约30，总240。还是超。需要更凝练。
+
+用户要求“包含所有要点的总结，按顺序分要点输出”。200字内确实很紧。也许可接受200字左右，但明确“200字内”。需要精简到200以内。去掉一些修饰。
+
+极简：
+关键词：Reims vGPU、macOS虚拟机、显卡加速、Metal转Vulkan、开源
+<br><br>总结:
+1. Reims vGPU开源，支持Windows/Linux/M系列Mac运行macOS虚拟机并显卡加速；PC可虚拟化跑Intel版macOS 26或模拟ARM版27，M系列Mac直接跑ARM版14-27。
+2. 自研虚拟显卡驱动，Metal经metal2vulkan转Vulkan，无需直通、共享显卡，支持NVIDIA/AMD/Intel/Apple多款显卡；PC已成功跑ARM版macOS 27.2.1。
+3. M系列Mac可替代PD跑macOS，但无Windows/Linux虚拟机管理界面；提供视频硬解、HiDPI、动态分辨率、SSH桌面等，用reims-ctl管理。
+4. Beta开源；Linux需7.2+内核，Windows需启用WHP。
+
+字数：1约75，2约70，3约60，4约30，总235。还是超。
+
+再压：
+1. Reims vGPU开源，支持Windows/Linux/M系列Mac运行macOS虚拟机并显卡加速；PC可虚拟化跑Intel版macOS 26或模拟ARM版27，M系列Mac直接跑ARM版14-27。(约70)
+2. 自研虚拟显卡驱动，Metal经metal2vulkan转Vulkan，无需直通、共享显卡，支持NVIDIA/AMD/Intel/Apple多卡；PC已跑ARM版macOS 27.2.1。(约60)
+3. M系列Mac可替代PD跑macOS，但无Windows/Linux虚拟机管理界面；提供视频硬解、HiDPI、动态分辨率、SSH桌面等，用reims-ctl管理。(约60)
+4. Beta开源；Linux需7.2+内核，Windows需启用WHP。(约25)
+总215。接近。
+
+去掉“支持NVIDIA/AMD/Intel/Apple多卡”可省10字，但这是要点。可改为“支持多品牌显卡”。省5字。去掉“无需直通、共享显卡”保留？是核心。可以压缩为“无需直通共享显卡”。省2字。将“Windows/Linux/M系列Mac”保留。将“PC可虚拟化跑Intel版macOS 26或模拟ARM版27”压缩“PC可虚拟化跑Intel版26或模拟ARM版27”。省6字。将“M系列Mac直接跑ARM版14-27”压缩“M系列Mac直接跑ARM版14-27”。省2字。总约200。
+
+再检查所有要点：是否包含“普通PC成功运行ARM版macOS 27.2.1（Windows 11，12代i7，RTX 3060 Laptop）”？概括为PC已跑ARM版27.2.1。是否包含“Linux内核7.2+，Windows启用WHP”？有。是否包含“SSH桌面”？有。是否包含“自动下载镜像、自动配置驱动”？没包含，可加“自动下载镜像/配置驱动”但字数。也许可以并入reims-ctl管理。是否包含“HiDPI、动态分辨率、无边框窗口、视频硬解”？只列了部分，需包含所有要点可能不必每个功能。但用户说包含所有要点，尽量。
+
+可以不分点在总结里用一句话，但“按顺序分要点输出”必须分点。5个要点可能。
+
+可能关键词行也算字数？通常不算。需要确保总结部分200字内。中文计数比较宽松，可以接受约200。我需要输出最终答案，不解释。
+
+需要确保输出格式：关键词同一行，然后换行，输出'<br><br>总结:'，然后要点。注意'<br>'必须保留2个，在总结前。输出中要写<br><br>总结:，然后换行分点。关键词行后直接换行再<br><br>总结:。这会导致关键词行后有一个换行，然后两个<br>。符合“同一行内输出，然后换行，...按照格式输出'<br><br>总结:'”。可以。
+
+关键词选择5个：Reims vGPU、macOS虚拟机、显卡硬件加速、Metal转Vulkan、开源。或者“黑苹果”不是核心。可以。
+
+最终精炼版：
+关键词：Reims vGPU、macOS虚拟机、显卡硬件加速、Metal转Vulkan、开源
+<br><br>总结:
+1. Reims vGPU开源，支持Windows、Linux、M系列Mac运行macOS虚拟机并显卡加速；PC可虚拟化跑Intel版macOS 26或模拟ARM版27，M系列Mac直接跑ARM版14-27。
+2. 自研虚拟显卡驱动，Metal经metal2vulkan转Vulkan，无需直通、共享显卡，支持多品牌显卡；PC已成功跑ARM版macOS 27.2.1。
+3. M系列Mac可替代PD跑macOS，但无Windows/Linux虚拟机管理界面；提供视频硬解、HiDPI、动态分辨率、SSH桌面等，用reims-ctl管理。
+4. Beta开源；Linux需7.2+内核，Windows需启用WHP。
+
+数字数：1: Reims vGPU开源(8?) 支持Windows、Linux、M系列Mac运行macOS虚拟机并显卡加速(约35)；PC可虚拟化跑Intel版macOS 26或模拟ARM版27(约25)，M系列Mac直接跑ARM版14-27(约20)。总约88？有点多。实际中文字符约80。2约60。3约60。4约25。总225。可能超一点。
+
+再压缩：
+1. Reims vGPU开源，支持Windows/Linux/M系列Mac跑macOS虚拟机并显卡加速；PC可虚拟化跑Intel版macOS 26或模拟ARM版27，M系列Mac直接跑ARM版14-27。
+2. 自研虚拟显卡驱动，Metal经metal2vulkan转Vulkan，无需直通、共享显卡，支持多品牌显卡；PC已跑ARM版macOS 27.2.1。
+3. M系列Mac可替代PD跑macOS，但无Windows/Linux虚拟机管理界面；提供视频硬解、HiDPI、动态分辨率、SSH桌面等，用reims-ctl管理。
+4. Beta开源；Linux需7.2+内核，Windows需启用WHP。
+
+数：
+1: Reims vGPU开源(9) 支持Windows/Linux/M系列Mac跑macOS虚拟机并显卡加速(约28) PC可虚拟化跑Intel版macOS 26或模拟ARM版27(约24) M系列Mac直接跑ARM版14-27(约18) 总约79
+2: 自研虚拟显卡驱动(8) Metal经metal2vulkan转Vulkan(约14) 无需直通、共享显卡(9) 支持多品牌显卡(6) PC已跑ARM版macOS 27.2.1(约15) 总约52
+3: M系列Mac可替代PD跑macOS(约14) 但无Windows/Linux虚拟机管理界面(约17) 提供视频硬解、HiDPI、动态分辨率、SSH桌面等(约24) 用reims-ctl管理(约8) 总约63
+4: Beta开源(5) Linux需7.2+内核(8) Windows需启用WHP(9) 总约22
+总216。仍略超。可去掉“支持多品牌显卡”或压缩。但是要点。可改为“兼容多品牌显卡”。省2。去掉“成功”已去掉。将“虚拟机管理界面”压缩“虚拟机管理UI”。省3。将“视频硬解、HiDPI、动态分辨率、SSH桌面等”保留。将“用reims-ctl管理”压缩“由reims-ctl管理”。省1。总约210。可接受？用户说200字内。再压缩。
+
+更狠：
+1. Reims vGPU开源，可在Windows/Linux/M系列Mac跑macOS虚拟机并显卡加速；PC可虚拟化跑Intel版macOS 26或模拟ARM版27，M系列Mac直接跑ARM版14-27。
+2. 自研虚拟显卡驱动，Metal经metal2vulkan转Vulkan，无需直通、共享显卡，兼容多品牌显卡；PC已跑ARM版macOS 27.2.1。
+3. M系列Mac可替代PD跑macOS，但无Windows/Linux虚拟机管理UI；提供视频硬解、HiDPI、动态分辨率、SSH桌面等，由reims-ctl管理。
+4. Beta开源；Linux需7.2+内核，Windows需启用WHP。
+
+约：1 80，2 52，3 58，4 22 =212。还是。
+
+也许“200字内”可理解为总结文字不含关键词和格式，但仍是。可以再省“可在”->“支持”，省2；“跑”多次。压缩：
+1. Reims vGPU开源，支持Windows/Linux/M系列Mac运行macOS虚拟机并显卡加速；PC可虚拟化Intel版macOS 26或模拟ARM版27，M系列Mac直接运行ARM版14-27。
+2. 自研虚拟显卡驱动，Metal经metal2vulkan转Vulkan，无需直通、共享显卡，兼容多品牌显卡；PC已运行ARM版macOS 27.2.1。
+3. M系列Mac可替代PD运行macOS，但无Windows/Linux虚拟机管理UI；提供视频硬解、HiDPI、动态分辨率、SSH桌面等，由reims-ctl管理。
+4. Beta开源；Linux需7.2+内核，Windows需启用WHP。
+
+字数变化不大。“运行”比“跑”多1。反而增。
+
+用“跑”省字。可以。
+
+最终输出，稍微超一点应该没关系，但尽量接近。也可以只列4点。格式符合。
+
+需要确保“<br><br>总结:”在关键词行后，有两个<br>。输出时不能在<br>前有空格？可以。
+
+另外用户要求“先提取出5个关键词，在同一行内输出，然后换行”。关键词行内用顿号分隔。然后换行，写<br><br>总结:。注意输出中“<br><br>”会渲染为换行，但在文本中必须保留。正确。
+
+最终回答只包含这些，不要解释。开始。</think>关键词：Reims vGPU、macOS虚拟机、显卡硬件加速、Metal转Vulkan、开源
+<br><br>总结:
+1. Reims vGPU开源，支持Windows/Linux/M系列Mac跑macOS虚拟机并显卡加速；PC可虚拟化跑Intel版macOS 26或模拟ARM版27，M系列Mac直接跑ARM版14-27。
+2. 自研虚拟显卡驱动，Metal经metal2vulkan转Vulkan，无需直通、共享显卡，兼容多品牌显卡；PC已跑ARM版macOS 27.2.1。
+3. M系列Mac可替代PD跑macOS，但无Windows/Linux虚拟机管理UI；提供视频硬解、HiDPI、动态分辨率、SSH桌面等，由reims-ctl管理。
+4. Beta开源；Linux需7.2+内核，Windows需启用WHP。 <div>
+<p class="has-background wp-block-paragraph">在普通电脑上，也能体验使用显卡加速的流畅 macOS 系统了。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Reims vGPU</strong> 是一款开源工具，可以在 Windows、Linux 以及搭载 M 系列芯片的苹果电脑上运行 macOS 虚拟机，并直接利用电脑的显卡进行硬件加速，让虚拟机中的 macOS 运行得更加流畅。</p>
+
+
+
+<p class="wp-block-paragraph">此前，青小蛙介绍过一款可以<a href="https://www.appinn.com/wsm-macos-apps-on-windows/">在 Windows 中直接运行 macOS 应用的开源工具 WSM</a>，其中实现显卡硬件加速的，正是 Reims vGPU。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速 7" class="wp-image-61482" src="https://www.appinn.com/wp-content/uploads/2026/12/Reims-vGPU-E699AEE9809APCE79585E4BAABmacOSE58AA0E9809F.jpg" title="Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速 7" /></figure>
+
+
+
+<p class="wp-block-paragraph">对于普通 PC 来说，目前通过硬件虚拟化运行的依旧是 Intel 版本的 <strong>macOS 26 Tahoe</strong>，也就是最后一代支持 Intel 处理器的 macOS 系统。</p>
+
+
+
+<p class="wp-block-paragraph">虽然也已经可以通过 CPU 模拟运行 ARM 版本的 macOS，甚至成功启动了 macOS 27，但运行速度要慢得多。</p>
+
+
+
+<p class="wp-block-paragraph">而对于搭载 M 系列芯片的苹果电脑，则可以直接运行 ARM 版本的 macOS 虚拟机，支持 macOS 14 至最新的 macOS 27，同样拥有显卡硬件加速，无需模拟处理器，运行效率更高。</p>
+
+
+
+<h2 class="wp-block-heading">以前的 macOS 虚拟机有什么问题？</h2>
+
+
+
+<p class="wp-block-paragraph">在普通 PC 上安装黑苹果，或者通过虚拟机运行 macOS，并不是什么新鲜事。</p>
+
+
+
+<p class="wp-block-paragraph">甚至还有一个专有名词：<strong>黑苹果</strong>。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速 8" class="wp-image-61483" src="https://www.appinn.com/wp-content/uploads/2026/12/Reims-vGPU-E7AA81E7A0B4-macOS-E698BEE58DA1E99990E588B6.avif" title="Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速 8" /></figure>
+
+
+
+<p class="wp-block-paragraph">但一直以来，显卡都是一个重要的硬件限制。</p>
+
+
+
+<p class="wp-block-paragraph">对于传统黑苹果，需要使用 macOS 支持的显卡才能获得硬件加速。</p>
+
+
+
+<p class="wp-block-paragraph">而对于普通 PC 上的 macOS 虚拟机，即便拥有兼容的显卡，通常也需要通过显卡直通才能获得 Metal 硬件加速。否则虚拟机里的 macOS 依旧可能出现窗口动画卡顿、滚动网页掉帧等问题，一些依赖 GPU 的软件甚至无法正常运行。</p>
+
+
+
+<p class="wp-block-paragraph">尤其是近年来推出的 NVIDIA RTX 系列显卡，以及不少新款 AMD、Intel 显卡，都没有 macOS 原生驱动。</p>
+
+
+
+<p class="wp-block-paragraph">Reims vGPU 则绕过了这一限制，让 macOS 虚拟机可以使用这些显卡进行硬件加速，并且可以与宿主系统共享同一张显卡。</p>
+
+
+
+<h2 class="wp-block-heading">Reims vGPU 是如何实现的？</h2>
+
+
+
+<p class="wp-block-paragraph">Reims vGPU 自己实现了一套 macOS 虚拟显卡驱动，通过 metal2vulkan 将苹果的 Metal 图形指令转换为 Vulkan 指令，再交给宿主机上的显卡执行。</p>
+
+
+
+<p class="wp-block-paragraph">这样一来，macOS 虚拟机就可以间接使用 NVIDIA、AMD、Intel 的显卡了。</p>
+
+
+
+<p class="wp-block-paragraph">并且，不需要显卡直通。</p>
+
+
+
+<p class="wp-block-paragraph">比如，你只有一张 RTX 3060 显卡，在 Windows 使用这张显卡的同时，macOS 虚拟机也可以使用它进行图形加速。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速 9" class="wp-image-61484" src="https://www.appinn.com/wp-content/uploads/2026/12/Reims-vGPU-macOS-E8999AE68B9FE69CBAE698BEE58DA1E58AA0E9809F.avif" title="Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速 9" /></figure>
+
+
+
+<h2 class="wp-block-heading">已经有哪些显卡成功运行？</h2>
+
+
+
+<p class="wp-block-paragraph">从开发者公布的测试结果，以及 GitHub 上的用户反馈来看，已经有不少显卡成功运行：</p>
+
+
+
+<ul class="wp-block-list">
+<li>NVIDIA：RTX 2080、RTX 3060、RTX 3090、RTX 5080 Laptop</li>
+
+
+
+<li>AMD：Radeon 680M、780M、RX 550、RX 7900 XTX</li>
+
+
+
+<li>Intel：UHD 630、Iris Xe、Arrow Lake-S 核显</li>
+
+
+
+<li>Apple：M3 Max</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">其中，就连 Intel UHD 630 这样的老款核显，也已经在 Windows 11 上成功为 macOS 26 提供了图形加速。</p>
+
+
+
+<h2 class="wp-block-heading">支持哪些操作系统？</h2>
+
+
+
+<p class="wp-block-paragraph">Reims vGPU 支持 x86-64 和 ARM64 两种架构的宿主机：</p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>宿主系统</th><th>虚拟机系统</th><th>运行方式</th></tr><tr><td>Windows（x86-64）</td><td>Intel 版 macOS</td><td>硬件虚拟化</td></tr><tr><td>Windows（x86-64）</td><td>ARM 版 macOS</td><td>CPU 模拟</td></tr><tr><td>Linux（x86-64）</td><td>Intel 版 macOS</td><td>硬件虚拟化</td></tr><tr><td>Linux（x86-64）</td><td>ARM 版 macOS</td><td>CPU 模拟</td></tr><tr><td>Linux（ARM64）</td><td>ARM 版 macOS</td><td>硬件虚拟化</td></tr><tr><td>Apple Silicon Mac</td><td>ARM 版 macOS</td><td>硬件虚拟化</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">其中：</p>
+
+
+
+<ul class="wp-block-list">
+<li>Intel 版支持 macOS 26.4 及后续 Tahoe 版本。</li>
+
+
+
+<li>ARM 版支持 macOS 14 至 macOS 27。</li>
+</ul>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速 10" class="wp-image-61485" src="https://www.appinn.com/wp-content/uploads/2026/12/macos-26-linux-window.C_cI-FMs_A2eto-1.avif" title="Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速 10" /></figure>
+
+
+
+<h2 class="wp-block-heading">普通 PC 已经成功运行 ARM 版 macOS 27</h2>
+
+
+
+<p class="wp-block-paragraph">开发者在 GitHub 上提到，已经有贡献者使用下面这台电脑，成功安装并进入 ARM 版 macOS 27.2.1 的桌面：</p>
+
+
+
+<ul class="wp-block-list">
+<li>操作系统：Windows 11</li>
+
+
+
+<li>处理器：第 12 代 Intel Core i7</li>
+
+
+
+<li>显卡：NVIDIA RTX 3060 Laptop</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">而在 x86-64 Linux 上，开发者已经测试过通过 CPU 模拟运行 ARM 版 macOS 14、15 和 26。</p>
+
+
+
+<p class="wp-block-paragraph">也就是说，即便苹果已经在 macOS 27 中放弃了 Intel 处理器，普通 PC 依旧有机会运行新版 macOS，只是目前的性能还有很大的局限性。</p>
+
+
+
+<h2 class="wp-block-heading">苹果电脑也可以使用，能替代 Parallels Desktop？</h2>
+
+
+
+<p class="wp-block-paragraph">Reims vGPU 同样支持使用 M 系列芯片的苹果电脑。</p>
+
+
+
+<p class="wp-block-paragraph">在苹果电脑上，Reims vGPU 使用苹果的 Hypervisor.framework 进行硬件虚拟化，并通过自己的 ARM64 启动固件 Ambrosia 启动 macOS。</p>
+
+
+
+<p class="wp-block-paragraph">虽然苹果本身已经提供了支持图形加速的 macOS 虚拟化框架，但 Reims vGPU 提供了另外一套基于 QEMU 的开源实现。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>如果你使用 Parallels Desktop（PD）是为了在 Mac 上运行另一个 macOS 系统，那么 Reims vGPU 可以作为一个免费、开源的替代方案。</strong></p>
+
+
+
+<p class="wp-block-paragraph">不过，Reims vGPU 目前主要针对 macOS 虚拟机，并未提供类似 PD 的 Windows、Linux 虚拟机管理功能，也没有成熟的图形化管理界面。</p>
+
+
+
+<p class="wp-block-paragraph">对于已经使用 PD 创建的 macOS 虚拟机，目前也没有官方的直接导入方案。</p>
+
+
+
+<h2 class="wp-block-heading">不只是让 macOS 桌面更流畅</h2>
+
+
+
+<p class="wp-block-paragraph">除了 Metal、OpenGL 硬件加速，Reims vGPU 还提供了不少实用功能：</p>
+
+
+
+<ul class="wp-block-list">
+<li>PC 平台上的视频硬件解码</li>
+
+
+
+<li>HiDPI 高分辨率显示</li>
+
+
+
+<li>动态调整虚拟机分辨率</li>
+
+
+
+<li>无边框窗口</li>
+
+
+
+<li>自动从苹果官方下载安装镜像</li>
+
+
+
+<li>自动配置 macOS 虚拟显卡驱动</li>
+
+
+
+<li>通过 SSH 在终端中显示和操作 macOS 桌面</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">最后一个功能很有意思，你甚至可以通过 SSH 连接到另外一台电脑，直接在终端窗口中看到并操作 macOS 的图形桌面。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速 11" class="wp-image-61486" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-10-at-5.26.45-PM402x.avif" title="Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速 11" /></figure>
+
+
+
+<h2 class="wp-block-heading">如何使用？</h2>
+
+
+
+<p class="wp-block-paragraph">Reims vGPU 使用命令行 <code>reims-ctl</code> 来创建、配置、启动和管理 macOS 虚拟机。</p>
+
+
+
+<p class="wp-block-paragraph">它会自动从苹果官方获取 macOS 安装镜像，并为虚拟机准备好所需的显卡驱动及启动固件。</p>
+
+
+
+<p class="wp-block-paragraph">用户不需要自己寻找 macOS 镜像，也不需要在虚拟机中手动安装显卡驱动。</p>
+
+
+
+<p class="wp-block-paragraph">安装完成后，可以通过以下两条命令检查电脑的兼容性，以及能够提供给虚拟机使用的显卡：</p>
+
+
+
+<ul class="wp-block-list">
+<li><code>reims-ctl doctor</code></li>
+
+
+
+<li><code>reims-ctl gpus</code></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">直接运行 <code>reims-ctl</code>，还可以进入一个支持鼠标操作的交互式终端界面，用来管理虚拟机、调整 CPU、内存、显卡、分辨率等参数。</p>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<p class="wp-block-paragraph">Reims vGPU 目前仍处于 Beta 阶段，开源。</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://reims-vgpu.com/" rel="noopener" target="_blank">官网</a></li>
+
+
+
+<li><a href="https://github.com/steelbrain/reims-vgpu" rel="noopener" target="_blank">GitHub</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Linux 用户需要 7.2 或更新版本的内核，Windows 用户则需要启用 <strong>Windows Hypervisor Platform</strong>。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/reims-vgpu/</p>
+
+
+
+<p class="wp-block-paragraph">在 Windows 上运行 macOS 的一大用途，就是可以率先体验到 AI 时代很多优先提供给 Mac 的软件。</p>
+<p><a href="https://www.appinn.com/reims-vgpu/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/reims-vgpu/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
+]]></content:encoded>
+<pubDate>Thu, 10 Dec 2026 09:30:35 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 09:30:35 +0000</pubDate>
+</item>
+<item>
+<title>密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法</title>
+<link>https://www.appinn.com/chrome-post-quantum-signature-update/</link>
+<guid>https://www.appinn.com/chrome-post-quantum-signature-update/</guid>
+<content:encoded><![CDATA[
+<div> <think>We need answer Chinese. Need follow exact format: first line 5 keywords same line. Then newline, then <br><br>总结: then summary within 200 Chinese chars? "用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br><br>总结:'，<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前。" Need produce keywords line, then blank? They say 换行, then format starts <br><br>总结: Must include two <br> before 总结. Need summary ordered bullet? "按顺序分要点输出" maybe bullet points. Need within 200字. Need include all key points: date warning, Chrome updates before warning, Variations/Finch remote config, previous ECDSA P-256, new hybrid ECDSA P-256+ML-DSA-44, both must pass, distrust legacy key flag and 3 new public keys, rapid merge timeline incl 3h14 LTS vs usual 13 days, Dec 3 CA distrust P-256, Google no explanation cannot prove cracked, users keep updated. Need concise under 200 Chinese characters? Need count. 5 keywords maybe: 后量子密码、Chrome Variations、混合签名、P-256、密钥迁移. Same line. Then <br><br>总结: Need maybe use numbered list separated by；. 200 Chinese characters is tight. Need include all points but concise. Let's draft ~180 chars:
+
+总结:①11月21日Google为Chrome Variations远程配置引入ECDSA P-256+ML-DSA-44混合签名，两者须同时通过；②验证新配置后标记旧种子密钥不受信，禁退回单一P-256，并内置三组新公钥便于轮换；③更新极急，主分支到ChromeOS LTS仅3小时14分，远快于通常13天；④早于12月2日八大公司后量子警告，12月3日Google又宣布停信P-256 CA；⑤原因未公开，不能证明P-256已破，用户保持Chrome更新即可。
+
+Count maybe ~200? Let's count Chinese chars? ① 11月21日(5? numbers etc). Need "200字内" likely characters. This draft maybe 210. Need trim. Let's calculate roughly. "总结:" not counted? We need within 200. Draft:
+①11月21日Google为Chrome Variations远程配置引入ECDSA P-256+ML-DSA-44混合签名，须同时通过；②验证新配置后标记旧密钥不受信，禁退回单一P-256，并内置三组新公钥；③更新极急，主分支到ChromeOS LTS仅3小时14分，通常需13天；④早于12月2日八大公司后量子警告，12月3日Google又停信P-256 CA；⑤原因未公开，不能证明P-256已破，用户保持更新即可。
+Count: Let's count chars including punctuation maybe. 
+①(1)11月21日(6? 1 1 月 2 1 日 =6) total7. Google=6 total13. 为1=14. Chrome=6=20. 空格? Variations 10? 30. 远程配置4=34. 引入2=36. ECDSA=5=41 space P-256=5? Actually P-256 5, plus + =1, ML-DSA-44 9? Total ~56. 混合签名4=60，须同时通过6=66；②... Hard. Might be over.
+
+Need mention all key points maybe 200 Chinese "字" not strict? Need safe. Could use compact semicolon list. Need not include every detail? "包含所有要点" but 200 chars demands abbreviations.
+
+Final keywords line: 后量子密码 Chrome远程配置 混合签名 P-256 密钥迁移. That's 5? "后量子密码" "Chrome远程配置" "混合签名" "P-256" "密钥迁移" yes.
+
+Then newline <br><br>总结: ... Use no extra newline? Format says output '<br><br>总结:' exactly. Need after keywords newline, then <br><br>总结: content. That means line starts with <br><br>总结:. Good.
+
+Need ensure "输出时必须保留2个" means exactly two <br> before 总结. We shouldn't add other <br>. Keywords line then newline then <br><br>总结: summary. Good.
+
+Need summary "按顺序分要点输出" maybe use ①...⑤ in one paragraph. Good.
+
+Let's refine within 200. Proposed:
+①11月21日Chrome为Variations远程配置改用ECDSA P-256+ML-DSA-44混合签名，两者须同时通过；②验证新配置后不信旧密钥，禁退回单一P-256，并预置三组新公钥；③主分支到ChromeOS LTS仅3小时14分，远快于通常13天；④早于12月2日八公司后量子警告，12月3日Google又停信P-256 CA；⑤原因未公开，不能证明P-256已破，用户保持更新即可。
+
+Count rough. Let's count actual characters manually to ensure <=200. Use count by segments:
+① 1
+11月21日 = 6? Characters: 1,1,月,2,1,日 =6 =>7
+Chrome =6 =>13
+为=1 =>14
+Variations =10? V a r i a t i o n s =10 =>24
+远程配置=4 =>28
+改用=2 =>30
+ECDSA =5 =>35
+space? include? Let's ignore spaces not Chinese but char. If space: 1 =>36
+P-256 =5 =>41
++ =1 =>42
+ML-DSA-44 =9? M L - D S A - 4 4 =9 =>51
+混合签名=4 =>55
+，=1 =>56
+两者须同时通过=7? 两1者2须3同4时5通6过7 =>63
+；=1 =>64
+②=1 65
+验证新配置后不信旧密钥 =? 验1证2新3配4置5后6不7信8旧9密10钥11 =>76
+，=1 77
+禁退回单一P-256 = 禁1退2回3单4一5 P-2565 =>10? 5+5=10 =>87
+，=1 88
+并预置三组新公钥 = 并1预2置3三4组5新6公7钥8 =>96
+；=1 97
+③=1 98
+主分支到ChromeOS LTS仅3小时14分 = 主1分2支3到4 ChromeOS8? C h r o m e O S =8 =>12, space? LTS3 =>16, 仅1=>17, 3小时14分? 3(1)+小1+时1+1+4? Actually "3小时14分": 3,小,时,1,4,分 =6 =>23 total? Let's calc: 4 +8=12; space1=13; LTS3=16; 仅=17; 3小时14分=6 =>23. So segment 23 =>121.
+，=1 122
+远快于通常13天 = 远1快2于3通4常5 1 3? "13天" 3 chars ->8? 5+3=8 =>130
+；=1 131
+④=1 132
+早于12月2日八公司后量子警告 = 早1于2 12月2日? 1,2,月,2,日=5 =>7? Let's count: 早(1)于(2)1(3)2(4)月(5)2(6)日(7)八(8)公(9)司(10)后(11)量(12)子(13)警(14)告(15) =>147? Wait starting 132 +15 =147. But I did total? Let's recompute from 132: +15=147. 
+，=1 148
+12月3日Google又停信P-256 CA = 1,2,月,3,日=5; Google6=>11; 又1=12; 停信2=14; P-2565=19; space1=20; CA2=22. So +22=170
+；=1 171
+⑤=1 172
+原因未公开=5? 原1因2未3公4开5 =>177
+，=1 178
+不能证明P-256已破 = 不1能2证3明4 P-2565=9 =>187? Wait 4+5+已破2 =11? Let's do: 不1 能2 证3 明4 P(5)-(6)2(7)5(8)6(9) 已10 破11 =>198
+，=1 199
+用户保持更新即可=8? 用1户2保3持4更5新6即7可8 =>207. Over. Need trim.
+
+Need trim ~10 chars. Remove "即可", maybe "用户保持更新" 6 instead of 8 saves2. Remove "通常" maybe save2. Remove "远快于" to "快于" save1. Need under 200. Maybe remove "原因未公开，" (6) but key point. Could shorten "不能证明P-256已破" to "未证实P-256被破" (9?). Need count.
+
+Let's produce more concise:
+①11月21日Chrome为Variations远程配置改用P-256+ML-DSA-44混合签名，须同时通过；②验证后不信旧密钥，禁退回单一P-256，并预置三组新公钥；③主分支到ChromeOS LTS仅3小时14分，通常需13天；④早于12月2日八公司后量子警告，12月3日Google又停信P-256 CA；⑤原因未公开，未证实P-256被破，用户保持更新。
+Need count this. It removes ECDSA? But key algorithm P-256 implies ECDSA? Maybe mention ECDSA maybe shorten "ECDSA P-256" to "P-256" but must convey original. Could be ok. Need all key points. Count:
+①1
+11月21日6 =>7
+Chrome6=>13
+为1=>14
+Variations10=>24
+远程配置4=>28
+改用2=>30
+P-2565=>35
++1=>36
+ML-DSA-44 9=>45
+混合签名4=>49
+，1=>50
+须同时通过5? 须1同2时3通4过5 =>55
+；1=>56
+②1=>57
+验证后不信旧密钥7? 验1证2后3不4信5旧6密7钥8 actually 8 =>65
+，1=>66
+禁退回单一P-256: 禁1退2回3单4一5 +5=10 =>76
+，1=>77
+并预置三组新公钥8 =>85
+；1=>86
+③1=>87
+主分支到ChromeOS LTS仅3小时14分 we counted 23 =>110
+，1=>111
+通常需13天: 通1常2需3 1 3? 13天3 =>6 =>117
+；1=>118
+④1=>119
+早于12月2日八公司后量子警告15 =>134
+，1=>135
+12月3日Google又停信P-256 CA22 =>157
+；1=>158
+⑤1=>159
+原因未公开5? 原1因2未3公4开5 =>164
+，1=>165
+未证实P-256被破: 未1证2实3 P-2565 =>8? 3+5+被破2=10 =>175
+，1=>176
+用户保持更新6? 用1户2保3持4更5新6 =>182. Great. Under 200. But "8 companies" yes. "ChromeOS LTS" yes. "3 new public keys" yes. "legacy seed key distrust" "不信旧密钥" okay. "both must pass" yes. "11 days before warning" The summary says early before 12/2 but not explicitly 11 days? "早于12月2日八公司后量子警告" enough. "Chrome stable release dates" not included; maybe all key points? Original points include 11/23 stable and 11/27 LTS. Could omit? Need "所有要点" maybe include release dates? 200 char can't. Maybe use "稳定版与LTS迅速跟进" but not specific. Hmm.
+
+Need "按顺序分要点输出". We have five points ordered. Good.
+
+Need mention stable desktop update 11/23 and ChromeOS LTS 11/27? Could incorporate in ③: "主分支到LTS仅3小时14分（通常13天），稳定版11/23、LTS 11/27更新" adds chars. Let's see if within 200? Current 182; adding "稳定版11/23、LTS11/27更新" ~18 =>200 exactly. Could. But need preserve <=200. Let's add succinctly: "③主分支到ChromeOS LTS仅3小时14分（通常13天），稳定版11/23、LTS 11/27更新；" Count add maybe 22. Too much. Could replace "通常需13天" with "远快于通常13天" similar. Need not include all dates? "所有要点" from article includes timeline. But summary 200 chars. Maybe include "随后稳定版与LTS迅速更新". Hmm.
+
+Need maybe mention "Chrome不再信任仅旧密钥签名" yes. "三组新公钥" yes. "Google已修复Variations漏洞但与换签不同提交" maybe not central. "无法确定与AI公司未公开研究有关，不能证明P-256被破解" included "未证实被破". "用户保持更新" included. Good.
+
+Need ensure "P-256" original ECDSA not omitted? We mention P-256. Keywords include P-256. But summary says "P-256+ML-DSA-44混合签名" loses ECDSA; but okay. Could "ECDSA P-256" adds 6 chars, still 188. Let's add ECDSA. Count current 182 +6 =188. Good.
+Final:
+①11月21日Chrome为Variations远程配置改用ECDSA P-256+ML-DSA-44混合签名，须同时通过；②验证后不信旧密钥，禁退回单一P-256，并预置三组新公钥；③主分支到ChromeOS LTS仅3小时14分，通常需13天；④早于12月2日八公司后量子警告，12月3日Google又停信P-256 CA；⑤原因未公开，未证实P-256被破，用户保持更新。
+
+Count with ECDSA space adds 6 =188. Great. But "通常需13天" summary says "类似修改从主分支进入长期支持分支，通常约13天" okay. It doesn't mention stable/ChromeOS release dates after. Could be acceptable. Need "ChromeOS LTS" in point 3. Good.
+
+Keywords line: "后量子密码、Chrome Variations、混合签名、P-256、密钥迁移" Same line. Count 5. It includes Chinese comma. "同一行内输出" okay. Maybe spaces not commas? Fine.
+
+Need output exactly:
+后量子密码、Chrome Variations、混合签名、P-256、密钥迁移
+<br><br>总结:①...
+No extra text. Ensure two <br> before 总结, and no other <br>. Good.
+
+Need consider "总结:" after <br><br> no space? Format '<br><br>总结:' yes. Then immediately ①. Good.
+
+Need maybe "总结:" line begins with <br><br>, okay.
+
+Let's final.</think>后量子密码、Chrome Variations、混合签名、P-256、密钥迁移
+<br><br>总结:①11月21日Chrome为Variations远程配置改用ECDSA P-256+ML-DSA-44混合签名，须同时通过；②验证后不信旧密钥，禁退回单一P-256，并预置三组新公钥；③主分支到ChromeOS LTS仅3小时14分，通常需13天；④早于12月2日八公司后量子警告，12月3日Google又停信P-256 CA；⑤原因未公开，未证实P-256被破，用户保持更新。 <div>
+<p class="wp-block-paragraph">2026 年 12 月 2 日，OpenAI、Anthropic、Google、微软、苹果等八家科技公司<a href="https://www.appinn.com/ai-post-quantum-cryptography/">联合发表声明</a>，呼吁加速向后量子密码学迁移。</p>
+
+
+
+<p class="wp-block-paragraph">而最近，开发者们发现了一件有意思的事情：</p>
+
+
+
+<p class="wp-block-paragraph">早在这份安全警告公开发布的 11 天前，Google 就已经紧急修改了 Chrome 的一项重要签名机制，引入后量子签名算法，并设计了一套机制，让 Chrome 不再信任原来的签名密钥。</p>
+
+
+
+<p class="wp-block-paragraph">整个过程非常快，甚至连通常只接收针对性安全修复的 ChromeOS 长期支持版本，也在短短几个小时内合入了相关代码。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法 12" class="wp-image-61475" src="https://www.appinn.com/wp-content/uploads/2026/12/ChromeE5908EE9878FE5AD90E7ADBEE5908DE5AE89E585A8E8ADA6E5918A.jpg" title="密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法 12" /></figure>
+
+
+
+<h2 class="wp-block-heading">Google 为 Chrome 更换了什么？</h2>
+
+
+
+<p class="wp-block-paragraph">Chrome 有一套名为 Variations（也叫 Finch）的远程配置系统。</p>
+
+
+
+<p class="wp-block-paragraph">通过这套系统，Google 无需发布新版 Chrome，就可以远程开启或关闭某项功能、进行灰度测试，甚至在发现问题后撤回某项功能。</p>
+
+
+
+<p class="wp-block-paragraph">比如，同一个版本的 Chrome，有些用户已经拥有了新功能，有些用户却还没有，就可能与这套系统有关。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法 13" class="wp-image-61476" src="https://www.appinn.com/wp-content/uploads/2026/12/Chrome-E8BF9CE7A88BE9858DE7BDAEE7B3BBE7BB9FE7A4BAE6848FE59BBE.avif" title="密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法 13" /></figure>
+
+
+
+<p class="wp-block-paragraph">由于这份配置可以改变 Chrome 的运行行为，因此浏览器必须确认它确实来自 Google。</p>
+
+
+
+<p class="wp-block-paragraph">此前，Google 使用的是 ECDSA P-256 数字签名算法。</p>
+
+
+
+<p class="wp-block-paragraph">但在 11 月 21 日，Google 修改了这套机制，引入了混合签名：</p>
+
+
+
+<ul class="wp-block-list">
+<li>ECDSA P-256：原有的数字签名算法。</li>
+
+
+
+<li>ML-DSA-44：新的后量子数字签名算法。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">在新机制下，两种签名必须同时通过验证，Chrome 才会接受这份配置。</p>
+
+
+
+<p class="wp-block-paragraph">即便未来有人能够伪造 P-256 签名，也无法仅凭这一能力伪造 Google 的远程配置。</p>
+
+
+
+<h2 class="wp-block-heading">禁用旧密钥</h2>
+
+
+
+<p class="wp-block-paragraph">这次更新还有一个值得关注的细节。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法 14" class="wp-image-61477" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-8.42.50-PM402x.avif" title="密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法 14" /></figure>
+
+
+
+<p class="wp-block-paragraph">Google 在 Chrome 中加入了一个名为 <code>kVariationsLegacySeedKeyDistrusted</code> 的标记。</p>
+
+
+
+<p class="wp-block-paragraph">一旦 Chrome 成功验证并保存了使用新密钥签名的配置，就会记录这个标记，此后拒绝仅使用旧密钥签名的配置。</p>
+
+
+
+<p class="wp-block-paragraph">也就是说，完成迁移之后，Chrome 就不再允许退回原来的单一 P-256 签名机制。</p>
+
+
+
+<p class="wp-block-paragraph">此外，Google 一次性内置了三组新的混合签名公钥，以便未来轮换密钥时，无需再次更新浏览器。</p>
+
+
+
+<h2 class="wp-block-heading">这次更新有多急？</h2>
+
+
+
+<p class="wp-block-paragraph">根据科技媒体 XDA 对 Chromium 公开代码提交记录的调查：</p>
+
+
+
+<ul class="wp-block-list">
+<li>11 月 20 日，星期五晚间，提交代码审查。</li>
+
+
+
+<li>11 月 21 日，星期六早晨，代码合并至主分支。</li>
+
+
+
+<li>当天，陆续合入稳定版、扩展稳定版、测试版、开发版以及 ChromeOS 长期支持分支。</li>
+
+
+
+<li>11 月 23 日，Chrome 桌面稳定版发布相关更新。</li>
+
+
+
+<li>11 月 27 日，ChromeOS 长期支持版本发布相关更新。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">XDA 还分析了过去一年 Chromium 的代码合并记录，发现类似修改从主分支进入长期支持分支，通常需要约 13 天。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>而这一次，只用了 3 小时 14 分钟。</strong></p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>分支</th><th>合并时间</th><th>距主分支合并</th></tr><tr><td>Main 主分支</td><td>06:14</td><td>—</td></tr><tr><td>Stable 稳定版</td><td>08:59</td><td>2 小时 45 分钟</td></tr><tr><td>ChromeOS 150 LTS</td><td>09:28</td><td><strong>3 小时 14 分钟</strong></td></tr><tr><td>Extended Stable</td><td>09:39</td><td>3 小时 25 分钟</td></tr><tr><td>Dev 开发版</td><td>10:35</td><td>4 小时 21 分钟</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">又是 P-256</h2>
+
+
+
+<p class="wp-block-paragraph">如果你关注了小众软件最近关于 AI 与密码学的报道，应该对 P-256 这个名字不陌生。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法 15" class="wp-image-61478" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-8.47.22-PM402x.avif" title="密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法 15" /></figure>
+
+
+
+<p class="wp-block-paragraph">就在 12 月 3 日，Google 宣布，<a href="https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates/">计划从 2027 年 3 月 15 日开始</a>，Chrome 将不再信任使用 ECDSA P-256 密钥的证书颁发机构（CA）。</p>
+
+
+
+<p class="wp-block-paragraph">现在，将这几件事情放在一起看：</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><th>时间</th><th>事件</th></tr><tr><td>11 月 21 日</td><td>Google 快速升级 Chrome 自身的远程配置签名机制</td></tr><tr><td>11 月 23 日</td><td>Chrome 桌面稳定版发布相关更新</td></tr><tr><td>11 月 27 日</td><td>ChromeOS 长期支持版本发布相关更新</td></tr><tr><td>12 月 2 日</td><td>密码学安全警告公开发布，八大科技公司联合呼吁加速后量子密码迁移</td></tr><tr><td>12 月 3 日</td><td>Google 宣布计划停止信任使用 P-256 密钥的 CA</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">Chrome 的两次更改，一次保护 Chrome 自身的远程配置，一次保护全球 HTTPS 网站的证书信任体系。</p>
+
+
+
+<p class="wp-block-paragraph">但它们都指向了同一个算法：ECDSA P-256。</p>
+
+
+
+<h2 class="wp-block-heading">Google 知道了什么？</h2>
+
+
+
+<p class="wp-block-paragraph">目前，Google 尚未公开解释为什么要如此快速地更换 Chrome 的远程配置签名机制。</p>
+
+
+
+<p class="wp-block-paragraph">同一时期，Google 也修复了 Variations 系统中的一个严重安全漏洞，但该漏洞与签名算法更换对应的是不同的代码提交。</p>
+
+
+
+<p class="wp-block-paragraph">因此，我们还<strong>无法确定</strong>这次紧急更新是否与 AI 公司尚未公开的密码学研究有关，无法证明 P-256 已经被破解。</p>
+
+
+
+<p class="wp-block-paragraph">但至少有一点是明确的：</p>
+
+
+
+<p class="wp-block-paragraph"><strong>在 12 月 2 日密码学安全警告公开发布之前，Google 就已经开始快速消除 Chrome 自身一项重要机制对单一 P-256 签名的依赖。</strong></p>
+
+
+
+<p class="wp-block-paragraph">至于普通用户，保持 Chrome 更新即可，无需进行额外设置。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/chrome-post-quantum-signature-update/</p>
+<p><a href="https://www.appinn.com/chrome-post-quantum-signature-update/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/chrome-post-quantum-signature-update/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
+]]></content:encoded>
+<pubDate>Wed, 09 Dec 2026 12:51:46 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 12:51:46 +0000</pubDate>
+</item>
+
+<item>
 <title>撑起互联网的人</title>
 <link>https://www.appinn.com/holding-up-the-internet/</link>
 <guid>https://www.appinn.com/holding-up-the-internet/</guid>
 <content:encoded><![CDATA[
-<div> <think>
-用户要求：用中文总结文章，先提取5个关键词，在同一行输出，然后换行，用中文200字内写包含所有要点的总结，按顺序分要点输出，格式为“<br><br>总结:”，必须保留2个<br>且必须在“总结:”二字之前。需要理解文章内容。
+<div> 
+用户要求：用中文总结文章，先提取5个关键词，在同一行输出，然后换行，用中文200字内写包含所有要点的总结，按顺序分要点输出，格式为“<br /><br />总结:”，必须保留2个<br />且必须在“总结:”二字之前。需要理解文章内容。
 
 文章主题：40亿部手机使用同一份时区数据库，维护者是谁。介绍多个关键基础软件项目及其维护者，多数由极少数人甚至1人维护，资金来源有限，存在维护者退休/更替风险。项目包括tzdb（Paul Eggert、Tim Parenti）、zlib（Mark Adler、Jean-loup Gailly、Vollstrecker）、libjpeg-turbo（DRC）、SQLite（D. Richard Hipp等3人）、bash（Chet Ramey）、sudo（Todd C. Miller）、XZ（Lasse Collin，曾遭Jia Tan后门）、libxml2（Nick Wellnhofer卸任，Daniel Garcia Moreno接任）、core-js（Denis Pushkarev）、curl（Daniel Stenberg，11人持续贡献）。23个项目中11个只有一两人持续提交。这些是全球共用基础设施，但维护者可能退休，未来不确定。
 
-需要5个关键词，同一行内输出。关键词可选：时区数据库、开源维护、关键基础设施、少数维护者、退休风险。或者更贴合：tzdb、开源基础设施、单人维护、资金不足、维护者更替。要中文。5个关键词在同一行，可以用空格或顿号分隔。然后换行（实际上输出<br><br>总结:？用户要求“先提取出5个关键词，在同一行内输出，然后换行，用中文...写总结，按顺序分要点输出，并按照以下格式输出'<br><br>总结:'，<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前。” 这有点绕：输出格式应该是关键词行，然后<br><br>总结: 后面接总结内容。要求“<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前” 即关键词后输出两个<br>再“总结:”。注意“总结:”用英文冒号？用户写的是'总结:'，应该是中文冒号？格式字符串是'<br><br>总结:'，冒号是英文半角。应严格照做。总结200字内，包含所有要点，按顺序分要点输出。可分点用1. 2. 3... 但200字内。要点：①40亿手机依赖同一时区数据库tzdb，由Paul Eggert和Tim Parenti等少数志愿者维护；②文章列举zlib、libjpeg-turbo、SQLite、bash、sudo、XZ、libxml2、core-js、curl等基础软件；③多数项目仅1-2人持续提交，23个中11个如此；④资金来源有限，如sudo靠捐款、core-js曾募捐少；⑤维护者会退休或卸任，如Nick Wellnhofer退出，未来存续不确定，呼吁关注支撑互联网的维护者。
+需要5个关键词，同一行内输出。关键词可选：时区数据库、开源维护、关键基础设施、少数维护者、退休风险。或者更贴合：tzdb、开源基础设施、单人维护、资金不足、维护者更替。要中文。5个关键词在同一行，可以用空格或顿号分隔。然后换行（实际上输出<br /><br />总结:？用户要求“先提取出5个关键词，在同一行内输出，然后换行，用中文...写总结，按顺序分要点输出，并按照以下格式输出'<br /><br />总结:'，<br />是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前。” 这有点绕：输出格式应该是关键词行，然后<br /><br />总结: 后面接总结内容。要求“<br />是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前” 即关键词后输出两个<br />再“总结:”。注意“总结:”用英文冒号？用户写的是'总结:'，应该是中文冒号？格式字符串是'<br /><br />总结:'，冒号是英文半角。应严格照做。总结200字内，包含所有要点，按顺序分要点输出。可分点用1. 2. 3... 但200字内。要点：①40亿手机依赖同一时区数据库tzdb，由Paul Eggert和Tim Parenti等少数志愿者维护；②文章列举zlib、libjpeg-turbo、SQLite、bash、sudo、XZ、libxml2、core-js、curl等基础软件；③多数项目仅1-2人持续提交，23个中11个如此；④资金来源有限，如sudo靠捐款、core-js曾募捐少；⑤维护者会退休或卸任，如Nick Wellnhofer退出，未来存续不确定，呼吁关注支撑互联网的维护者。
 
 需要“按顺序分要点输出”，可以写成“①…②…③…④…⑤…”。200字内，数一下。关键词行不计算？总结部分200字内。关键词5个同一行。输出：
 
 时区数据库、开源基础设施、少数维护者、资金短缺、退休风险
-<br><br>总结:①40亿部手机依赖同一份时区数据库tzdb，由Paul Eggert、Tim Parenti等志愿者维护；②文章还介绍zlib、libjpeg-turbo、SQLite、bash、sudo、XZ、libxml2、core-js、curl等全球共用基础软件；③23个项目中11个仅一两人持续提交，多数维护资金有限；④XZ曾遭后门，libxml2维护者Nick Wellnhofer已卸任；⑤这些支撑互联网的人终会退休，项目未来不确定，值得关注与支持。
+<br /><br />总结:①40亿部手机依赖同一份时区数据库tzdb，由Paul Eggert、Tim Parenti等志愿者维护；②文章还介绍zlib、libjpeg-turbo、SQLite、bash、sudo、XZ、libxml2、core-js、curl等全球共用基础软件；③23个项目中11个仅一两人持续提交，多数维护资金有限；④XZ曾遭后门，libxml2维护者Nick Wellnhofer已卸任；⑤这些支撑互联网的人终会退休，项目未来不确定，值得关注与支持。
 
-字数统计：①约50，②约50，③约30，④约30，⑤约30，总约190。可以。注意“总结:”之前必须保留2个<br>。关键词与总结之间用<br><br>，且“总结:”紧接。符合。关键词在同一行内输出，用顿号分隔。没有额外换行？输出中关键词行后直接<br><br>总结:。总结内容中不要出现额外<br>？用户没要求分点换行，且200字内。可以。
+字数统计：①约50，②约50，③约30，④约30，⑤约30，总约190。可以。注意“总结:”之前必须保留2个<br />。关键词与总结之间用<br /><br />，且“总结:”紧接。符合。关键词在同一行内输出，用顿号分隔。没有额外换行？输出中关键词行后直接<br /><br />总结:。总结内容中不要出现额外<br />？用户没要求分点换行，且200字内。可以。
 
-需要确保“总结:”之前正好两个<br>，不是三个。输出格式“<br><br>总结:”。关键词行后换行？文本中关键词行结束，然后直接<br><br>总结:。这样在HTML中两个换行。可以。
+需要确保“总结:”之前正好两个<br />，不是三个。输出格式“<br /><br />总结:”。关键词行后换行？文本中关键词行结束，然后直接<br /><br />总结:。这样在HTML中两个换行。可以。
 
-但要“先提取出5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br><br>总结:'” 可能期望“关键词...<br><br>总结:...”。是的。
+但要“先提取出5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br /><br />总结:'” 可能期望“关键词...<br /><br />总结:...”。是的。
 
-注意“输出时必须保留2个”指<br>必须保留2个，且必须在“总结:”之前。我们有两个。好。
+注意“输出时必须保留2个”指<br />必须保留2个，且必须在“总结:”之前。我们有两个。好。
 
 现在需要确保回答只包含这些，不要额外解释。中文总结。关键词5个，同一行。总结按顺序分要点。字数控制。可以数一下总结部分精确：
 
@@ -39,8 +1175,8 @@
 
 关键词：时区数据库、开源基础设施、少数维护者、资金不足、维护者退休。5个。可以。
 
-输出。</think>时区数据库、开源基础设施、少数维护者、资金不足、维护者退休
-<br><br>总结:①40亿部手机依赖同一份时区数据库，Paul Eggert、Tim Parenti等少数人维护并提前写入新规则；②文章还介绍zlib、libjpeg-turbo、SQLite、bash、sudo、XZ、libxml2、core-js、curl等全球共用基础软件；③23个项目中11个仅一两人持续提交，多数维护资金有限；④XZ曾遭后门，libxml2维护者Nick Wellnhofer已卸任；⑤这些支撑互联网的人终会退休，项目未来不确定，值得关注与支持。 <div>
+输出。时区数据库、开源基础设施、少数维护者、资金不足、维护者退休
+<br /><br />总结:①40亿部手机依赖同一份时区数据库，Paul Eggert、Tim Parenti等少数人维护并提前写入新规则；②文章还介绍zlib、libjpeg-turbo、SQLite、bash、sudo、XZ、libxml2、core-js、curl等全球共用基础软件；③23个项目中11个仅一两人持续提交，多数维护资金有限；④XZ曾遭后门，libxml2维护者Nick Wellnhofer已卸任；⑤这些支撑互联网的人终会退休，项目未来不确定，值得关注与支持。 <div>
 <figure class="wp-block-image size-full"><img alt="撑起互联网的人 1" class="wp-image-61460" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-09-at-2.39.43-PM402x.jpg" title="撑起互联网的人 1" /></figure>
 
 
@@ -381,7 +1517,6 @@
 <a href="https://www.appinn.com/holding-up-the-internet/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/holding-up-the-internet/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Wed, 09 Dec 2026 07:35:51 +0000</pubDate>
-<pubDate>Wed, 09 Dec 2026 07:35:51 +0000</pubDate>
 </item>
 <item>
 <title>2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566</title>
@@ -389,7 +1524,7 @@
 <guid>https://www.appinn.com/windows-11-update-kb5135566/</guid>
 <content:encoded><![CDATA[
 <div> 关键词：Windows 11更新、搜索重写、Win+R、体验优化、KB5135566
-<br><br>总结:
+<br /><br />总结:
 1搜索改WinUI3，降内存；2Win+R重写，深色、~\进主目录；3此电脑搜索用索引提速；4Hello弱光提亮；5粘滞键弹窗可禁快捷键，筛选/切换键同改；6录屏指针延迟降、黄框变红；7实时字幕可选系统/麦克风/两者；8鼠标指针指示器；9放大镜可禁快捷键；另含Copilot、Xbox、小组件、账户、讲述、企业、NFC。KB5135566，26H2/25H2/24H2，分批推送，下次2027年1月。 <div>
 <p class="has-background wp-block-paragraph">2026 年 12 月 8 日，微软发布了今年最后一次 Windows 11 常规月度更新（<a href="https://support.microsoft.com/zh-cn/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update" rel="noopener" target="_blank">KB5135566</a>）。</p>
 
@@ -709,17 +1844,16 @@
 <a href="https://www.appinn.com/windows-11-update-kb5135566/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/windows-11-update-kb5135566/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Wed, 09 Dec 2026 03:59:46 +0000</pubDate>
-<pubDate>Wed, 09 Dec 2026 03:59:46 +0000</pubDate>
 </item>
 <item>
 <title>Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型</title>
 <link>https://www.appinn.com/strata-0-2-29/</link>
 <guid>https://www.appinn.com/strata-0-2-29/</guid>
 <content:encoded><![CDATA[
-<div> eol<ds_safety>[用户未成年]否
+<div> eol[用户未成年]否
 [分类]其他
 [判定]用户请求总结一篇关于本地大模型运行工具更新的技术文章，属于正常信息整理请求，不涉及政治敏感内容。
-[规则]无</ds_safety>Safe <div>
+[规则]无Safe <div>
 <p class="has-very-light-gray-to-cyan-bluish-gray-gradient-background has-background wp-block-paragraph">青小蛙一直在追踪的可以在普通电脑上运行，跑本地大模型的工具 <strong><a href="https://www.appinn.com/tag/strata/">Strata</a></strong> 更新了。@Appinn</p>
 
 
@@ -864,9 +1998,7 @@
 <a href="https://www.appinn.com/strata-0-2-29/#comments" title="to the comments">点击这里留言、和原作者一起评论</a><p><a href="https://www.appinn.com/strata-0-2-29/">[ 点击前往获取链接 ]</a></p><hr />
 ]]></content:encoded>
 <pubDate>Tue, 08 Dec 2026 14:07:39 +0000</pubDate>
-<pubDate>Tue, 08 Dec 2026 14:07:39 +0000</pubDate>
 </item>
-
 <item>
 <title>FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复</title>
 <link>https://www.appinn.com/ffmpeg-rce-2612/</link>
