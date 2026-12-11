@@ -241,3 +241,21 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法](https://www.appinn.com/chrome-post-quantum-signature-update/)
 append_entries: 3
 Finish: 2026-12-10 15:22:34.238114
+------------------------------------------------------
+Started: 2026-12-11 16:18:11.698564
+Existing_entries: 53
+Fetching from https://www.appinn.com/feed/
+Token length: 2526
+Summarized using deepseek-v4.1-flash-1017
+Append: [26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版](https://www.appinn.com/videoproc-26/)
+Token length: 1646
+Summarized using deepseek-v4.1-flash-1017
+Append: [iDroid：在安卓手机上打开 App，就是 iOS](https://www.appinn.com/idroid-run/)
+Token length: 2424
+Summarized using deepseek-v4.1-flash-1017
+Append: [Romacs – 用 Rust 重写 Emacs：提速 180 倍，还内置了浏览器和 AI Agent](https://www.appinn.com/romacs-rust-emacs/)
+Token length: 553
+Summarized using deepseek-v4.1-flash-1017
+Append: [赛博领鸡蛋：1年免费 .cv 顶级域名](https://www.appinn.com/eggs-1year-cv-domain/)
+append_entries: 4
+Finish: 2026-12-11 16:20:20.407598

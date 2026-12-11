@@ -4,6 +4,7 @@
 <title>Google Search Central Blog</title>
 <link>https://developers.google.com/search/blog/</link>
 
+
 <item>
 <title>Generative AI performance data and platform properties in the Search Console API</title>
 <link>https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms</link>
@@ -14,7 +15,7 @@
 - 平台属性接入 Search Analytics API、Sites API 及批量导出：支持查询 Instagram、TikTok、X、YouTube 等内容在 Google 搜索中的表现。
 - 仅网站和域名属性支持添加和删除属性，平台属性暂不支持。
 
-<br><br>总结:
+<br /><br />总结:
 1. Search Analytics API 新增 `scope` 参数，设为 `generativeAi` 后返回生成式 AI 功能的点击、曝光、CTR，能用 `web`、`web multimodal`、`discover` 类型，历史数据回溯至 2026 年 5 月 18 日，与 Search Console 报告一致，不含平均排名和查询级细分。
 2. 平台属性、网站属性和域名属性现均可通过 `sites.list`、`sites.get`、`searchanalytics.query` 使用，平台属性可用于拉取 Search、Discover、News 和生成式 AI 数据，返回含平台类型和账号名，历史数据回溯至验证日。
 3. 博客还给出了生成式 AI 请求示例，并提及 BigQuery 批量导出、自动报表、跨平台分析和反馈渠道。 <div>
@@ -173,9 +174,7 @@
 </p>
 ]]></content:encoded>
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 </item>
-
 <item>
 <title>How to be heard within the AI search conversation</title>
 <link>https://developers.google.com/search/blog/2026/12/the-ai-search-conversation</link>

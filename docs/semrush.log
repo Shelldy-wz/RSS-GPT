@@ -167,3 +167,15 @@ Existing_entries: 35
 Fetching from https://www.semrush.com/blog/feed/
 append_entries: 0
 Finish: 2026-12-10 15:16:44.495289
+------------------------------------------------------
+Started: 2026-12-11 16:16:26.424235
+Existing_entries: 35
+Fetching from https://www.semrush.com/blog/feed/
+Token length: 104
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Search Console API adds AI performance data](https://www.semrush.com/blog/search-console-api-ai-performance-data/)
+Token length: 113
+Summarized using deepseek-v4.1-flash-1017
+Append: [5 ways to increase your website authority](https://www.semrush.com/blog/how-to-build-website-authority/)
+append_entries: 2
+Finish: 2026-12-11 16:17:04.006618

@@ -4,6 +4,7 @@
 <title>SEO Blog by Ahrefs</title>
 <link>https://ahrefs.com/blog/</link>
 
+
 <item>
 <title>Everything Old in SEO Is New Again</title>
 <link>https://ahrefs.com/blog/everything-old-in-seo-is-new-again/</link>
@@ -11,20 +12,20 @@
 <content:encoded><![CDATA[
 <div> # 提取关键词并总结
 
-用户要求：用中文总结这篇文章，先提取5个关键词，同一行内输出，然后换行，用中文在200字内写总结，包含所有要点，按顺序分要点输出，格式：关键词行，然后<br><br>总结:，<br>保留2个。
+用户要求：用中文总结这篇文章，先提取5个关键词，同一行内输出，然后换行，用中文在200字内写总结，包含所有要点，按顺序分要点输出，格式：关键词行，然后<br /><br />总结:，<br />保留2个。
 
 文章内容：关于权威评分1953年有正式先例。内容分块1956年进入认知心理学。1960年代引文索引追踪论文被引用情况。这是反向链接和品牌提及的学术前身。似乎被截断了"None of…Read more ›"。
 
 我需要基于现有内容写。关键词5个：权威评分、内容分块、认知心理学、引文索引、反向链接（或品牌提及）。总结200字内，分要点按顺序：1) 1953年权威评分有正式先例；2) 1956年内容分块进入认知心理学；3) 1960年代引文索引追踪论文被引用；4) 这是反向链接和品牌提及的学术前身。注意原文截断，只能总结已有内容。
 
-格式要求：关键词同一行输出，然后换行，然后<br><br>总结:，其中<br>必须保留2个且在总结前。所以输出类似：
+格式要求：关键词同一行输出，然后换行，然后<br /><br />总结:，其中<br />必须保留2个且在总结前。所以输出类似：
 
 关键词：权威评分、内容分块、认知心理学、引文索引、反向链接
-<br><br>总结:
+<br /><br />总结:
 1. ...
 2. ...
 
-注意"<br><br>总结:"必须在开头？用户说"按照以下格式输出'<br><br>总结:'，<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前。" 也就是输出中要有<br><br>总结:。关键词行之后换行，然后<br><br>总结:。那么关键词行和<br>之间可以有换行。确保<br>恰好2个连续。
+注意"<br /><br />总结:"必须在开头？用户说"按照以下格式输出'<br /><br />总结:'，<br />是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前。" 也就是输出中要有<br /><br />总结:。关键词行之后换行，然后<br /><br />总结:。那么关键词行和<br />之间可以有换行。确保<br />恰好2个连续。
 
 总结200字内，中文。要包含所有要点按顺序。我来写：
 
@@ -41,14 +42,14 @@
 最终输出：
 
 权威评分、内容分块、认知心理学、引文索引、反向链接
-<br><br>总结:
+<br /><br />总结:
 1. 1953年权威评分已有正式先例。
 2. 1956年内容分块进入认知心理学。
 3. 1960年代引文索引开始追踪论文被其他研究者持续引用的情况。
 4. 这被视为反向链接和品牌提及的学术前身。
 
-检查<br>保留2个，在总结前。关键词行后换行，然后<br><br>总结:。好。字数200内。但"总结:"后换行再列要点可以。用户说按顺序分要点输出。好。权威评分、内容分块、认知心理学、引文索引、反向链接
-<br><br>总结:
+检查<br />保留2个，在总结前。关键词行后换行，然后<br /><br />总结:。好。字数200内。但"总结:"后换行再列要点可以。用户说按顺序分要点输出。好。权威评分、内容分块、认知心理学、引文索引、反向链接
+<br /><br />总结:
 1. 1953年，权威评分已有正式先例。
 2. 1956年，内容分块进入认知心理学领域。
 3. 1960年代，引文索引开始追踪论文被其他研究者持续引用的情况。
@@ -56,9 +57,7 @@
 Authority scoring had a formal precedent by 1953. Content chunking entered cognitive psychology in 1956. And by the 1960s, citation indexes were tracking which papers other researchers kept referencing. That’s the academic predecessor to backlinks and brand mentions. None of<span class="ellipsis">&#8230;</span><div class="read-more">Read more &#8250;</div><!-- end of .read-more -->
 ]]></content:encoded>
 <pubDate>Thu, 10 Dec 2026 11:02:55 +0000</pubDate>
-<pubDate>Thu, 10 Dec 2026 11:02:55 +0000</pubDate>
 </item>
-
 <item>
 <title>How to Get Cited by ChatGPT (Based on Our Data)</title>
 <link>https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/</link>

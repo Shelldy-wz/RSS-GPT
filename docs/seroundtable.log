@@ -369,3 +369,42 @@ Append: [ChatGPT Business Hub Disables Updating Logo](https://www.seroundtable.c
 Append: [Google: Blocking Crawling Of Explicit Videos May Demote All Explicit Pages, Not Just Videos](https://www.seroundtable.com/google-explicit-video-demotion-42722.html)
 append_entries: 15
 Finish: 2026-12-10 15:16:25.761188
+------------------------------------------------------
+Started: 2026-12-11 16:15:15.499560
+Existing_entries: 109
+Fetching from https://www.seroundtable.com/index.rdf
+Token length: 62
+Summarized using deepseek-v4.1-flash-1017
+Append: [Daily Search Forum Recap: December 11, 2026](https://www.seroundtable.com/recap-12-11-2026-42745.html)
+Token length: 253
+Summarized using deepseek-v4.1-flash-1017
+Append: [Search News Buzz Video Recap: Google December 2026 Spam Update Review, Search Console AI API, Google Search Is Iterating & Ads Are Reinventing](https://www.seroundtable.com/video-12-11-2026-42735.html)
+Token length: 312
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Pre-Core Update Search Volatility Hits Hard](https://www.seroundtable.com/google-pre-core-update-volatility-42744.html)
+Token length: 267
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google AI Overviews External Links Drops To 15% After Reaching 70%](https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html)
+Token length: 195
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google AI Mode Where To Learn More Cards](https://www.seroundtable.com/google-ai-mode-where-learn-more-42736.html)
+Token length: 201
+Summarized using deepseek-v4.1-flash-1017
+Append: [ChatGPT Business Hub Open To More With New Verification Methods](https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html)
+Token length: 246
+Summarized using deepseek-v4.1-flash-1017
+Append: [ChatGPT Business Hub Insights Gets Custom Date Range Selector](https://www.seroundtable.com/chatgpt-business-hub-insights-custom-dates-42738.html)
+Token length: 286
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Ads: Smart Bidding Continuously Learns In The Background](https://www.seroundtable.com/google-ads-smart-bidding-continuously-learns-42733.html)
+Token length: 306
+Summarized using deepseek-v4.1-flash-1017
+Append: [ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates](https://www.seroundtable.com/chatgpt-ads-updates-42742.html)
+Token length: 292
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Analytics Now Has Search Console Generative AI Metrics](https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html)
+Append: [Google Ads API Version 26.3 Now Out Available](https://www.seroundtable.com/google-ads-api-version-262-42739.html)
+Append: [Google Search Quality Raters Guidelines Updated After Almost 15 Months](https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html)
+Append: [Daily Search Forum Recap: December 10, 2026](https://www.seroundtable.com/recap-12-10-2026-42732.html)
+append_entries: 13
+Finish: 2026-12-11 16:16:26.274352

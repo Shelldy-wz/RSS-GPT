@@ -121,3 +121,9 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [Generative AI performance data and platform properties in the Search Console API](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)
 append_entries: 1
 Finish: 2026-12-10 15:12:01.912024
+------------------------------------------------------
+Started: 2026-12-11 16:14:01.018831
+Existing_entries: 13
+Fetching from https://developers.google.com/search/blog/feed.xml
+append_entries: 0
+Finish: 2026-12-11 16:14:01.468741
