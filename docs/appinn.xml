@@ -5,6 +5,478 @@
 <link>https://www.appinn.com</link>
 
 <item>
+<title>Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力</title>
+<link>https://www.appinn.com/portable-markdown/</link>
+<guid>https://www.appinn.com/portable-markdown/</guid>
+<content:encoded><![CDATA[
+<div> 关键词：Portable Markdown、纯文本、排版、AI、开源
+<br><br>总结: 1. PMD是UTF-8纯文本格式，可存正文、图片、字体、样式、布局、表单、公式和签名。2. 针对Markdown图片易丢、显示不一、难精确排版，以及PDF难编辑、Word复杂。3. 它纯文本可改、内嵌资源、固定排版、支持表单公式和Git。4. 适合AI生成结构化文档，人类修改后导出PDF，AI读取无需还原结构。5. 已有规范、Rust实现pmd-rs（MIT）、转换导出、校验、表单计算、WASM阅读器及示例；但处早期，规范未1.0、中文字体需配置、缺成熟编辑器，用户规模待验证，未来可期。 <div>
+<p class="has-background wp-block-paragraph">Portable Markdown（简称 PMD）是一种新的开放文档格式，它试图将 Markdown 的简单易读、PDF 的精确排版，以及 Word 文档的可编辑性融为一体。@Appinn</p>
+
+
+
+<p class="wp-block-paragraph">这是一个 <code>.pmd</code> 文件，它本身就是一个 UTF-8 纯文本文件，里面可以同时保存正文、图片、字体、样式、页面布局，甚至是可填写的表单、可计算的表格以及数字签名。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力 1" class="wp-image-61562" src="https://www.appinn.com/wp-content/uploads/2026/12/Portable-Markdown-E8BF9EE68EA5-PDF-E4B88E-Word.jpg" title="Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力 1" /></figure>
+
+
+
+<h2 class="wp-block-heading">Markdown 的问题</h2>
+
+
+
+<p class="wp-block-paragraph">Markdown 是目前最受程序员和 AI 欢迎的文档格式了。简单、轻量，随便找一个文本编辑器就能打开。</p>
+
+
+
+<p class="wp-block-paragraph">但 Markdown 也有一些天然的局限性：</p>
+
+
+
+<ul class="wp-block-list">
+<li>插入的本地图片需要单独保存，移动文档时容易丢失。</li>
+
+
+
+<li>同一份文档，在不同的软件中可能有完全不同的显示效果。</li>
+
+
+
+<li>无法精确控制字体、页边距、分页和页面布局。</li>
+
+
+
+<li>很难直接用于合同、发票、正式报告等需要固定排版的场景。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">而 PDF 虽然解决了排版问题，却不方便二次编辑。Word 文档功能丰富，但其文件结构又远比 Markdown 复杂。</p>
+
+
+
+<p class="wp-block-paragraph">Portable Markdown 想要解决的，就是这些问题。</p>
+
+
+
+<h2 class="wp-block-heading">一个文件，保存所有内容</h2>
+
+
+
+<p class="wp-block-paragraph">PMD 可以将以下内容保存在同一个纯文本文件中：</p>
+
+
+
+<ul class="wp-block-list">
+<li>正文：使用类似 Markdown 的语法。</li>
+
+
+
+<li>样式：定义字体、字号、颜色、间距等。</li>
+
+
+
+<li>资源：内嵌图片和字体。</li>
+
+
+
+<li>布局：记录文档的分页及排版结果。</li>
+
+
+
+<li>表单：支持填写文本、选择选项等。</li>
+
+
+
+<li>公式：支持表格中的数据计算。</li>
+
+
+
+<li>签名：支持数字签名。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">这样一来，一份 PMD 文档既可以像 Markdown 一样使用文本编辑器修改，也可以像 PDF 一样拥有明确的页面排版。</p>
+
+
+
+<p class="wp-block-paragraph">接收者不需要额外下载本地图片和字体，也不需要安装 Word。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力 2" class="wp-image-61563" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-12-at-10.23.20-PM402x.avif" title="Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力 2" /></figure>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力 3" class="wp-image-61564" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-12-at-10.23.41-PM402x.avif" title="Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力 3" /></figure>
+
+
+
+<h2 class="wp-block-heading">与其他文档格式的区别</h2>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>功能</th><th>Markdown</th><th>PDF</th><th>Word</th><th>PMD</th></tr><tr><td>纯文本文件</td><td>是</td><td>否</td><td>否</td><td>是</td></tr><tr><td>文本编辑器直接修改</td><td>支持</td><td>不便</td><td>不便</td><td>支持</td></tr><tr><td>内嵌图片和字体</td><td>非标准功能</td><td>支持</td><td>支持</td><td>支持</td></tr><tr><td>固定页面排版</td><td>不支持</td><td>支持</td><td>支持</td><td>支持</td></tr><tr><td>可填写表单</td><td>不支持</td><td>支持</td><td>支持</td><td>支持</td></tr><tr><td>表格公式</td><td>不支持</td><td>部分支持</td><td>支持</td><td>支持</td></tr><tr><td>Git 版本管理</td><td>方便</td><td>不便</td><td>不便</td><td>方便</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">一种非常适合 AI 的文档格式</h2>
+
+
+
+<p class="wp-block-paragraph">青小蛙觉得，Portable Markdown 在 AI 时代有一个非常有意思的应用场景。</p>
+
+
+
+<p class="wp-block-paragraph">现在，AI 生成 Markdown 文档已经非常容易了。但如果你需要一份排版精美、带有图片、页眉页脚、固定分页的正式文档，往往还需要借助其他工具。</p>
+
+
+
+<p class="wp-block-paragraph">而 PMD 提供了一种新的可能性：AI 直接生成包含正文、图片、样式及页面布局的结构化纯文本文档，人类可以继续修改，最终导出为 PDF。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>是的，鉴于当前互联网中 PDF 的江湖地位，最终导出 PDF 文档依旧是一个短期乃至长期最佳解决方案 <img alt="😂" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png" style="height: 1em;" /></strong></p>
+
+
+
+<p class="wp-block-paragraph">反过来，AI 读取 PMD 文档时，也不需要像读取 PDF 那样，额外进行文本提取和文档结构还原。</p>
+
+
+
+<h2 class="wp-block-heading">已经可以使用了</h2>
+
+
+
+<p class="wp-block-paragraph">Portable Markdown 已经有了公开的格式规范，以及使用 Rust 编写的参考实现 pmd-rs，采用 MIT 开源许可证。</p>
+
+
+
+<p class="wp-block-paragraph">目前已经实现了：</p>
+
+
+
+<ul class="wp-block-list">
+<li>将 Markdown 转换为 PMD。</li>
+
+
+
+<li>将 PMD 导出为 PDF、SVG。</li>
+
+
+
+<li>将文档结构导出为 JSON。</li>
+
+
+
+<li>验证文档格式与页面布局。</li>
+
+
+
+<li>填写表单、重新计算表格公式。</li>
+
+
+
+<li>通过 WebAssembly 在浏览器中显示 PMD 文档。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">甚至已经有了文章、报告、发票、表单等示例文档。</p>
+
+
+
+<p class="wp-block-paragraph">不过，Portable Markdown 仍处于早期阶段，格式规范尚未达到 1.0，默认字体也仅覆盖拉丁字符，使用中文需要额外配置字体。目前也没有像 Word 那样成熟的可视化编辑器。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>以及最重要的，能不能找到1万个用户去使用它，可能是更需要解决的问题。</strong></p>
+
+
+
+<p class="wp-block-paragraph">不过，未来可期。</p>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<ul class="wp-block-list">
+<li>官网：<a href="https://portablemarkdown.com/" rel="noopener" target="_blank">https://portablemarkdown.com/</a></li>
+
+
+
+<li>格式规范：<a href="https://github.com/portable-markdown/spec" rel="noopener" target="_blank">https://github.com/portable-markdown/spec</a></li>
+
+
+
+<li>Rust 实现：<a href="https://github.com/portable-markdown/pmd-rs" rel="noopener" target="_blank">https://github.com/portable-markdown/pmd-rs</a></li>
+
+
+
+<li>网页阅读器：<a href="https://github.com/portable-markdown/pmd-web" rel="noopener" target="_blank">https://github.com/portable-markdown/pmd-web</a></li>
+</ul>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/portable-markdown/</p>
+<p><a href="https://www.appinn.com/portable-markdown/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/portable-markdown/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
+]]></content:encoded>
+<pubDate>Sat, 12 Dec 2026 14:28:26 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 14:28:26 +0000</pubDate>
+</item>
+<item>
+<title>腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起</title>
+<link>https://www.appinn.com/tencent-cloud-261212/</link>
+<guid>https://www.appinn.com/tencent-cloud-261212/</guid>
+<content:encoded><![CDATA[
+<div> 腾讯云12.12、.xyz域名免费、轻量服务器58元/年、同价续费、蹲点抢购<br><br>总结: 1.腾讯云12.12秒杀狂欢，链接有返利，截止2026-12-31 23:59:59。2..xyz首年免费，适合年抛；6～9位纯数字10年不足100元，自定义需正价。3.轻量服务器58元/年起，可建站、Docker、RSS、定时任务、学Linux、内网穿透；4核8G12M 298元/年值得抢。4.部分需蹲点，多数可直接买，对象存储等按需。5.新购限1次且7配置选1；同价续费限1次，需未到期实例，自动续费/调配置不享。 <div>
+<p class="wp-block-paragraph">腾讯云开启了 12.12 秒杀狂欢活动，价格给力，<strong>.xyz 域名免费、轻量应用服务器 58 元/年起</strong>。部分产品需要蹲点抢购，大多数可以直接购买。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起 4" class="wp-image-61558" src="https://www.appinn.com/wp-content/uploads/2026/12/E885BEE8AEAFE4BA91E58F8CE58D81E4BA8CE7A792E69D80E78B82E6ACA2.jpg" title="腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起 4" /></figure>
+
+
+
+<h2 class="wp-block-heading">活动地址</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://curl.qcloud.com/Pry8R8qp" rel="noopener" target="_blank">腾讯云 12.12 秒杀狂欢</a></li>
+
+
+
+<li>应该有返利，链接来自腾讯云后台生成</li>
+
+
+
+<li>截止 2026年12月31日 23:59:59</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">.xyz 域名免费</h2>
+
+
+
+<p class="wp-block-paragraph">.xyz 本身也不贵，更有 6～9 位纯数字域名，10年套餐只需要不到100元，不过想要自定义域名，还是得正价购买。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起 5" class="wp-image-61555" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-12-at-4.40.26-PM402x.avif" title="腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起 5" /></figure>
+
+
+
+<p class="wp-block-paragraph">本次是首年免费，和前几天的《<a href="https://www.appinn.com/eggs-1year-cv-domain/">1年免费 .cv 顶级域名</a>》同属于年抛，随意选择吧，毕竟不要钱。</p>
+
+
+
+<h2 class="wp-block-heading">轻量应用服务器 58 元/年起</h2>
+
+
+
+<p class="wp-block-paragraph">一年 58 元，平均每个月不到 5 元，就能拥有一台属于自己的云服务器。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起 6" class="wp-image-61557" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-12-at-4.43.03-PM402x.avif" title="腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起 6" /></figure>
+
+
+
+<p class="wp-block-paragraph">可以用来做什么呢？</p>
+
+
+
+<ul class="wp-block-list">
+<li>搭建个人博客、网站</li>
+
+
+
+<li>部署 Docker 和各种轻量级开源应用</li>
+
+
+
+<li>搭建 RSS 阅读器</li>
+
+
+
+<li>运行定时任务、自动化脚本</li>
+
+
+
+<li>学习 Linux、尝试服务器运维</li>
+
+
+
+<li>内网穿透</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">是的，可以运行一个高性价比的完全自托管内网穿透节点，不过需要自己动手，也可以交给AI。</p>
+
+
+
+<p class="wp-block-paragraph">另外还有一台轻量应用服务器 4核8G12M 价格不错 298/年，值得抢购，但也不好抢。</p>
+
+
+
+<p class="wp-block-paragraph">其他还有对象存储等特价，按需购买吧。</p>
+
+
+
+<h2 class="wp-block-heading">续费说明</h2>
+
+
+
+<p class="wp-block-paragraph">可以同价续费一次，也就是说能用两年：</p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>使用时间</th><th>价格</th></tr><tr><td>第一年</td><td>58 元</td></tr><tr><td>第二年</td><td>58 元</td></tr><tr><td>第三年及以后</td><td>届时的续费价格</td></tr></tbody></table></figure>
+
+
+
+<ul class="wp-block-list">
+<li>新购优惠：每个用户限 1 次，7 个活动配置只能任选其一。</li>
+
+
+
+<li>同价续费：每个用户限 1 次，且必须是符合活动要求的未到期实例。</li>
+
+
+
+<li>自动续费：已开启自动续费的实例不能参与本次优惠续费。</li>
+
+
+
+<li>调整配置：调整配置后，将不再享受同价续费优惠。</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">最后，购买地址：</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://curl.qcloud.com/Pry8R8qp" rel="noopener" target="_blank">https://curl.qcloud.com/Pry8R8qp</a></li>
+</ul>
+<p><a href="https://www.appinn.com/tencent-cloud-261212/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/tencent-cloud-261212/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
+]]></content:encoded>
+<pubDate>Sat, 12 Dec 2026 08:54:27 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 08:54:27 +0000</pubDate>
+</item>
+<item>
+<title>本周赛博领鸡蛋（12.11~12.17）：《碧海黑帆》《Horn》｜锁区</title>
+<link>https://www.appinn.com/eggs-261211/</link>
+<guid>https://www.appinn.com/eggs-261211/</guid>
+<content:encoded><![CDATA[
+<div> Epic喜加一、碧海黑帆、Horn、锁区、Steam评价<br><br>总结: 1.本周Epic送2款：电脑端《碧海黑帆》豪华版，手机端《Horn》。2.均锁区：前者锁区，后者iOS版锁区。3.碧海黑帆是印度洋开放世界海盗动作RPG，可驾船配装海战、走位开火、组队世界事件；Steam总评褒贬不一（526篇54%），近期多半好评（43篇72%），2024-2-16电脑版，支持中文。4.Horn是触屏手势第三人称动作冒险，铁匠学徒Horn用剑、弩、号角打怪解谜；2012-8-16 iOS版，附Android与iOS锁区链接。5.赛博鸡蛋一般般，主要领不到。 <div>
+<p class="wp-block-paragraph">本周<a href="https://www.appinn.com/tag/%e8%b5%9b%e5%8d%9a%e9%a2%86%e9%b8%a1%e8%9b%8b/">赛博领鸡蛋</a> Epic 送出 2 款游戏：电脑端可领取《碧海黑帆 / Skull and Bones Deluxe Edition》；手机端可领取《Horn》。</p>
+
+
+
+<p class="wp-block-paragraph">注意：碧海黑帆锁区，Horn 的 iOS 版本锁区。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="本周赛博领鸡蛋（12.11~12.17）：《碧海黑帆》《Horn》｜锁区 7" class="wp-image-61550" src="https://www.appinn.com/wp-content/uploads/2026/12/E69CACE591A8E8B59BE58D9AE9A286E9B8A1E89B8B-E6B5B7E79B97E4B88EE5A587E5B9BBE58692E999A9.jpg" title="本周赛博领鸡蛋（12.11~12.17）：《碧海黑帆》《Horn》｜锁区 7" /></figure>
+
+
+
+<h2 class="wp-block-heading">《碧海黑帆 / Skull and Bones Deluxe Edition》｜锁区</h2>
+
+
+
+<p class="wp-block-paragraph">这是一款以印度洋为舞台的开放世界海盗动作角色扮演游戏。玩家可以驾驶不同类型的船只，搭配武器和装备，在海战中利用走位与开火时机对付敌船和海怪，也能与其他玩家组队挑战世界事件。</p>
+
+
+
+<p class="wp-block-paragraph">想和朋友一起开船打海战，可以看看这款。</p>
+
+
+
+<p class="wp-block-paragraph">Steam 评价：</p>
+
+
+
+<ul class="wp-block-list">
+<li>总体评价：褒贬不一（526 篇，54% 好评）</li>
+
+
+
+<li>最近评价：多半好评（43 篇，72% 好评）</li>
+</ul>
+
+
+
+<ul class="wp-block-list">
+<li>发行日期：2024 年 2 月 16 日（电脑版）</li>
+
+
+
+<li>是否支持中文：是</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">限免地址：<a href="https://store.epicgames.com/zh-CN/p/skull-and-bones--deluxe-edition" rel="noopener" target="_blank">https://store.epicgames.com/zh-CN/p/skull-and-bones&#8211;deluxe-edition</a></p>
+
+
+
+<h2 class="wp-block-heading">《Horn》</h2>
+
+
+
+<p class="wp-block-paragraph">这是一款以触屏手势操作的第三人称动作冒险游戏。玩家扮演铁匠学徒 Horn，为解除把村民和动物变成怪物的诅咒，带着一颗会说话的怪物脑袋出发，使用剑、弩和号角探索各地、与敌人战斗并解开谜题。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="本周赛博领鸡蛋（12.11~12.17）：《碧海黑帆》《Horn》｜锁区 8" class="wp-image-61551" src="https://www.appinn.com/wp-content/uploads/2026/12/horn-18dct-1.avif" title="本周赛博领鸡蛋（12.11~12.17）：《碧海黑帆》《Horn》｜锁区 8" /></figure>
+
+
+
+<p class="wp-block-paragraph">想在手机上玩点既打怪又解谜的冒险，可以看看这款：</p>
+
+
+
+<ul class="wp-block-list">
+<li>发行日期：2012 年 8 月 16 日（iOS 版）</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Android 版：<a href="https://store.epicgames.com/zh-CN/p/horn-android-5df7e3" rel="noopener" target="_blank">https://store.epicgames.com/zh-CN/p/horn-android-5df7e3</a></p>
+
+
+
+<p class="wp-block-paragraph">iOS 版（锁区）：<a href="https://store.epicgames.com/zh-CN/p/horn-ios-30b5a4" rel="noopener" target="_blank">https://store.epicgames.com/zh-CN/p/horn-ios-30b5a4</a></p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">本周赛博鸡蛋一般般，主要是领不到。</p>
+<p><a href="https://www.appinn.com/eggs-261211/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/eggs-261211/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
+]]></content:encoded>
+<pubDate>Sat, 12 Dec 2026 08:33:26 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 08:33:26 +0000</pubDate>
+</item>
+
+<item>
 <title>26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版</title>
 <link>https://www.appinn.com/videoproc-26/</link>
 <guid>https://www.appinn.com/videoproc-26/</guid>
@@ -206,7 +678,6 @@
 <p><a href="https://www.appinn.com/videoproc-26/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/videoproc-26/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
 ]]></content:encoded>
 <pubDate>Fri, 11 Dec 2026 09:31:38 +0000</pubDate>
-<pubDate>Fri, 11 Dec 2026 09:31:38 +0000</pubDate>
 </item>
 <item>
 <title>iDroid：在安卓手机上打开 App，就是 iOS</title>
@@ -214,7 +685,7 @@
 <guid>https://www.appinn.com/idroid-run/</guid>
 <content:encoded><![CDATA[
 <div> iDroid iOS Android 开源 固件
-<br><br>总结:1. iDroid开源，安卓装APK运行iOS 27.2.1，免刷机/Root/解锁，可后台切换。2. 用iPhone 14固件，需50GB；ARM64直跑，ikernel供内核接口，Metal转Vulkan，Adreno达120FPS。3. 可进主屏、用设置/Safari、联网、触控手势声音，不能跑App Store应用。4. 需ARM64 LSE、Android 12+、Linux 5.13+、8GB内存、50GB存储；Adreno硬加速，Mali/PowerVR用CPU渲染。5. 手机端下载约11GB固件，占20多GB，卸载即删；免费开源、迭代快，GitHub取新版；另有独立App运行Android及网页项目。 <div>
+<br /><br />总结:1. iDroid开源，安卓装APK运行iOS 27.2.1，免刷机/Root/解锁，可后台切换。2. 用iPhone 14固件，需50GB；ARM64直跑，ikernel供内核接口，Metal转Vulkan，Adreno达120FPS。3. 可进主屏、用设置/Safari、联网、触控手势声音，不能跑App Store应用。4. 需ARM64 LSE、Android 12+、Linux 5.13+、8GB内存、50GB存储；Adreno硬加速，Mali/PowerVR用CPU渲染。5. 手机端下载约11GB固件，占20多GB，卸载即删；免费开源、迭代快，GitHub取新版；另有独立App运行Android及网页项目。 <div>
 <p class="has-background wp-block-paragraph">是的，你没看错。就是在安卓手机上运行 iPhone 的操作系统 iOS，以 App 的形式。</p>
 
 
@@ -431,7 +902,6 @@
 <p><a href="https://www.appinn.com/idroid-run/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/idroid-run/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
 ]]></content:encoded>
 <pubDate>Fri, 11 Dec 2026 09:29:51 +0000</pubDate>
-<pubDate>Fri, 11 Dec 2026 09:29:51 +0000</pubDate>
 </item>
 <item>
 <title>Romacs – 用 Rust 重写 Emacs：提速 180 倍，还内置了浏览器和 AI Agent</title>
@@ -441,13 +911,13 @@
 <div> # 关键词
 Emacs, Romacs, Rust, 多线程/GPU加速, AI Agent
 
-<br><br>总结:
-<br>1. Emacs 是 1976 年诞生的经典可扩展文本编辑器，如今功能已远超编辑范畴。
-<br>2. 开发者 Thanos Apollo 用 Rust 重写了 Emacs，项目名为 Romacs，引入多线程与 GPU 加速以解决卡顿。
-<br>3. 性能测试显示，在语法分析、打开大文件、模糊搜索等场景中提速达 15 至 181 倍。
-<br>4. Romacs 内置 Chromium 浏览器、PDF 阅读器、终端和邮件客户端，并支持 Claude Code、Codex 等 AI Agent 通过 MCP 交互。
-<br>5. 其特色是 AI 可修改 Romacs 自身源码、重新编译并重启，同时保留正在运行的会话。
-<br>6. 目前处于 0.1.0 早期阶段，采用 GPL-3.0 许可，仅支持 x86_64 Linux，需 Vulkan 显卡。 <div>
+<br /><br />总结:
+<br />1. Emacs 是 1976 年诞生的经典可扩展文本编辑器，如今功能已远超编辑范畴。
+<br />2. 开发者 Thanos Apollo 用 Rust 重写了 Emacs，项目名为 Romacs，引入多线程与 GPU 加速以解决卡顿。
+<br />3. 性能测试显示，在语法分析、打开大文件、模糊搜索等场景中提速达 15 至 181 倍。
+<br />4. Romacs 内置 Chromium 浏览器、PDF 阅读器、终端和邮件客户端，并支持 Claude Code、Codex 等 AI Agent 通过 MCP 交互。
+<br />5. 其特色是 AI 可修改 Romacs 自身源码、重新编译并重启，同时保留正在运行的会话。
+<br />6. 目前处于 0.1.0 早期阶段，采用 GPL-3.0 许可，仅支持 x86_64 Linux，需 Vulkan 显卡。 <div>
 <p class="wp-block-paragraph">Emacs 是一款拥有几十年历史的经典文本编辑器。由于拥有极高的可扩展性，很多开发者甚至将它当作操作系统来使用。</p>
 
 
@@ -754,23 +1224,22 @@ Emacs, Romacs, Rust, 多线程/GPU加速, AI Agent
 <p><a href="https://www.appinn.com/romacs-rust-emacs/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/romacs-rust-emacs/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
 ]]></content:encoded>
 <pubDate>Fri, 11 Dec 2026 06:11:31 +0000</pubDate>
-<pubDate>Fri, 11 Dec 2026 06:11:31 +0000</pubDate>
 </item>
 <item>
 <title>赛博领鸡蛋：1年免费 .cv 顶级域名</title>
 <link>https://www.appinn.com/eggs-1year-cv-domain/</link>
 <guid>https://www.appinn.com/eggs-1year-cv-domain/</guid>
 <content:encoded><![CDATA[
-<div> <think>我们需要回答用户。用户给了一篇文章，要求中文总结：先提取5个关键词，同一行内输出，然后换行，用中文200字内包含所有要点，按顺序分要点输出，并按照格式输出'<br><br>总结:'，<br>必须保留2个且必须在总结二字之前。需要注意输出格式。需要理解文章内容。文章关于 .cv 域名注册商 ola.cv 优惠码 HAXIN26，首年减$10，标准域名原价$10，7位以上用码免费，仅首年续费$10/年，长度≥7位，6位及以下溢价不免费。全程一个邮箱，不绑卡不实名，支持改NS托管到Cloudflare，挂Workers、Pages、个人简历、临时反代。作者青小蛙昨晚手机注册卡住，网络卡/注册人数多服务器撑不住，电脑成功，今天收到消息；唯一问题一年后舍不舍得扔；论坛交流分享域名；注意该域名可以让你拿下? 原文标题 eggs-1year-cv-domain? 可能"注意：该域名可以让你拿下 的准入门槛"缺失。需要总结要点按顺序。关键词5个同一行内输出：.cv域名、ola.cv、优惠码HAXIN26、免费首年、域名长度≥7位。或 Cloudflare? 5个关键词。需要一行输出，然后换行？用户说“先提取出5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br><br>总结:'，<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前。” 这里需要输出格式：关键词行，然后换行，然后 '<br><br>总结:' 然后总结？ 注意"输出时必须保留2个，并且必须在'总结:'二字之前" 即必须在总结二字之前有<br><br>。需要最终回答包含关键词行，换行，然后<br><br>总结: 后面分要点。需要在200字内。要包含所有要点：论坛爆料；ola.cv优惠码HAXIN26首年减$10；原价$10，7位以上标准域名用码$0，仅首年，续费$10/年；硬性要求长度≥7位，6位及以下溢价几十到上千刀，用券不免费；只需邮箱，不绑卡不实名，支持改NS托管Cloudflare，适合Workers、Pages、简历站、临时反代；作者手机注册卡住因网络卡/注册人数多服务器撑不住，电脑成功并收到消息；一年后舍不舍得扔；可去论坛交流心得分享域名；注意该域名可以让你拿下? 原文“注意，该域名可以让你拿下 的准入门槛。”可能缺失词。最好不添加不确定。总结按顺序分要点输出。200字内。需要可能用分号/编号。要控制字数。关键词同一行：.cv域名、ola.cv、HAXIN26、免费首年、≥7位。然后换行。然后<br><br>总结: 1. 论坛爆料ola.cv放码HAXIN26，首年减$10；2. 7位以上标准域名原价$10，用码$0，仅首年，续费$10/年，6位及以下溢价不免费；3. 一个邮箱即可，不绑卡不实名，可改NS到Cloudflare，适合Workers、Pages、简历站、临时反代；4. 青小蛙手机注册卡住，疑网络卡/人多服务器撑不住，电脑成功并收到消息；5. 需考虑一年后是否舍得扔，可去论坛交流分享；6. 注意该域名可降低准入门槛（？）。 字数约200。需要包含所有要点。注意“按顺序分要点输出”可能不要编号？可以编号。需要输出关键词行然后换行。用户要求“先提取出5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br><br>总结:'” 输出应:
+<div> 我们需要回答用户。用户给了一篇文章，要求中文总结：先提取5个关键词，同一行内输出，然后换行，用中文200字内包含所有要点，按顺序分要点输出，并按照格式输出'<br /><br />总结:'，<br />必须保留2个且必须在总结二字之前。需要注意输出格式。需要理解文章内容。文章关于 .cv 域名注册商 ola.cv 优惠码 HAXIN26，首年减$10，标准域名原价$10，7位以上用码免费，仅首年续费$10/年，长度≥7位，6位及以下溢价不免费。全程一个邮箱，不绑卡不实名，支持改NS托管到Cloudflare，挂Workers、Pages、个人简历、临时反代。作者青小蛙昨晚手机注册卡住，网络卡/注册人数多服务器撑不住，电脑成功，今天收到消息；唯一问题一年后舍不舍得扔；论坛交流分享域名；注意该域名可以让你拿下? 原文标题 eggs-1year-cv-domain? 可能"注意：该域名可以让你拿下 的准入门槛"缺失。需要总结要点按顺序。关键词5个同一行内输出：.cv域名、ola.cv、优惠码HAXIN26、免费首年、域名长度≥7位。或 Cloudflare? 5个关键词。需要一行输出，然后换行？用户说“先提取出5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br /><br />总结:'，<br />是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前。” 这里需要输出格式：关键词行，然后换行，然后 '<br /><br />总结:' 然后总结？ 注意"输出时必须保留2个，并且必须在'总结:'二字之前" 即必须在总结二字之前有<br /><br />。需要最终回答包含关键词行，换行，然后<br /><br />总结: 后面分要点。需要在200字内。要包含所有要点：论坛爆料；ola.cv优惠码HAXIN26首年减$10；原价$10，7位以上标准域名用码$0，仅首年，续费$10/年；硬性要求长度≥7位，6位及以下溢价几十到上千刀，用券不免费；只需邮箱，不绑卡不实名，支持改NS托管Cloudflare，适合Workers、Pages、简历站、临时反代；作者手机注册卡住因网络卡/注册人数多服务器撑不住，电脑成功并收到消息；一年后舍不舍得扔；可去论坛交流心得分享域名；注意该域名可以让你拿下? 原文“注意，该域名可以让你拿下 的准入门槛。”可能缺失词。最好不添加不确定。总结按顺序分要点输出。200字内。需要可能用分号/编号。要控制字数。关键词同一行：.cv域名、ola.cv、HAXIN26、免费首年、≥7位。然后换行。然后<br /><br />总结: 1. 论坛爆料ola.cv放码HAXIN26，首年减$10；2. 7位以上标准域名原价$10，用码$0，仅首年，续费$10/年，6位及以下溢价不免费；3. 一个邮箱即可，不绑卡不实名，可改NS到Cloudflare，适合Workers、Pages、简历站、临时反代；4. 青小蛙手机注册卡住，疑网络卡/人多服务器撑不住，电脑成功并收到消息；5. 需考虑一年后是否舍得扔，可去论坛交流分享；6. 注意该域名可降低准入门槛（？）。 字数约200。需要包含所有要点。注意“按顺序分要点输出”可能不要编号？可以编号。需要输出关键词行然后换行。用户要求“先提取出5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br /><br />总结:'” 输出应:
 .cv域名、ola.cv、优惠码HAXIN26、首年免费、≥7位
-<br><br>总结: 1. ...
-这里换行后直接<br><br>总结。关键词行后换行。必须保留2个<br>在总结之前。没问题。注意HTML br显示为换行。需要确保“总结:”二字前有<br><br>。关键词在同一行。总结200字内。可以用中文分号。需要不要用markdown？直接文本。最终回答简洁。
+<br /><br />总结: 1. ...
+这里换行后直接<br /><br />总结。关键词行后换行。必须保留2个<br />在总结之前。没问题。注意HTML br显示为换行。需要确保“总结:”二字前有<br /><br />。关键词在同一行。总结200字内。可以用中文分号。需要不要用markdown？直接文本。最终回答简洁。
 
 Need check nuance: "注意，该域名可以让你拿下 的准入门槛。" 原文可能被截断，可能是“拿下 .cv 的准入门槛”？不要瞎补。总结中可以写“文末提醒该域名可降低准入门槛”但不清楚。不过“包含所有要点”包括这个注意。可以写“并提示其可降低准入门槛”。这样安全？原文“该域名可以让你拿下 的准入门槛”缺名词，可能“拿下 Cloudflare 的准入门槛”？不。 但可以概述为“文末还提示该域名可降低准入门槛”。需要200字内。
 
 Let's draft:
 .cv域名、ola.cv、HAXIN26、首年$0、长度≥7位
-<br><br>总结: 1.论坛爆料ola.cv有优惠码HAXIN26，首年立减$10；2.7位以上标准域名原价$10，用码$0.00，仅首年，续费$10/年；6位及以下属溢价域名，用券也不免费；3.只需邮箱，不绑卡不实名，可改NS托管Cloudflare，适合Workers、Pages、简历站、临时反代；4.青小蛙手机注册卡住，疑因网络卡、注册人多服务器撑不住，电脑注册成功并收到消息；5.需考虑一年后是否舍得扔掉，可去论坛交流心得、分享域名；6.文末提示该域名可降低准入门槛。
+<br /><br />总结: 1.论坛爆料ola.cv有优惠码HAXIN26，首年立减$10；2.7位以上标准域名原价$10，用码$0.00，仅首年，续费$10/年；6位及以下属溢价域名，用券也不免费；3.只需邮箱，不绑卡不实名，可改NS托管Cloudflare，适合Workers、Pages、简历站、临时反代；4.青小蛙手机注册卡住，疑因网络卡、注册人多服务器撑不住，电脑注册成功并收到消息；5.需考虑一年后是否舍得扔掉，可去论坛交流心得、分享域名；6.文末提示该域名可降低准入门槛。
 
 Count Chinese chars: approx 210? Let's count roughly:
 关键词不计? 总结: 1.论坛爆料ola.cv有优惠码HAXIN26，首年立减$10； (30) 2.7位以上标准域名原价$10，用码$0.00，仅首年，续费$10/年；6位及以下属溢价域名，用券也不免费； (55) total 85. 3.只需邮箱，不绑卡不实名，可改NS托管Cloudflare，适合Workers、Pages、简历站、临时反代； (50) total135. 4.青小蛙手机注册卡住，疑因网络卡、注册人多服务器撑不住，电脑注册成功并收到消息； (40) 175. 5.需考虑一年后是否舍得扔掉，可去论坛交流心得、分享域名； (30) 205. 6.文末提示该域名可降低准入门槛。 (17) 222. Over 200. Need compress. 200字内。可以用更短。关键词行不计？总结需200字内。目标180。
@@ -791,10 +1260,10 @@ Count approximate:
 3 "仅需邮箱，不绑卡不实名，NS可托管Cloudflare，适合Workers、Pages、简历站、临时反代；" ~52 total134
 4 "青小蛙手机注册卡住，疑网络/人多致服务器撑不住，电脑成功并收到消息；" ~36 total170
 5 "一年后舍不舍得扔，可去论坛交流；" ~17 total187
-6 "文末称可降低准入门槛。" ~11 total198. Good. 200以内. Includes "论坛爆料"? 没明确论坛称，但第5去论坛. 开头 ola.cv 码. 关键词行. 注意"总结:"之前有<br><br>. Need "然后换行" means after keywords newline. We'll include newline. Final answer exactly. Need "同一行内输出" for keywords. Use "关键词："? They said提取出5个关键词，在同一行内输出. Could just line. It is fine. Then newline. Then <br><br>总结: ... Need preserve 2 <br>. Good.
+6 "文末称可降低准入门槛。" ~11 total198. Good. 200以内. Includes "论坛爆料"? 没明确论坛称，但第5去论坛. 开头 ola.cv 码. 关键词行. 注意"总结:"之前有<br /><br />. Need "然后换行" means after keywords newline. We'll include newline. Final answer exactly. Need "同一行内输出" for keywords. Use "关键词："? They said提取出5个关键词，在同一行内输出. Could just line. It is fine. Then newline. Then <br /><br />总结: ... Need preserve 2 <br />. Good.
 
-Need no extra. Final.</think>.cv域名、ola.cv、HAXIN26、首年$0、长度≥7位
-<br><br>总结: 1.ola.cv码HAXIN26首年减$10；2.7位以上标准域名原价$10，用码$0，仅首年，续费$10/年；6位及以下溢价几十到上千刀，用券不免费；3.仅需邮箱，不绑卡不实名，NS可托管Cloudflare，适合Workers、Pages、简历站、临时反代；4.青小蛙手机注册卡住，疑网络/人多致服务器撑不住，电脑成功并收到消息；5.一年后舍不舍得扔，可去论坛交流；6.文末称可降低准入门槛。 <div>
+Need no extra. Final..cv域名、ola.cv、HAXIN26、首年$0、长度≥7位
+<br /><br />总结: 1.ola.cv码HAXIN26首年减$10；2.7位以上标准域名原价$10，用码$0，仅首年，续费$10/年；6位及以下溢价几十到上千刀，用券不免费；3.仅需邮箱，不绑卡不实名，NS可托管Cloudflare，适合Workers、Pages、简历站、临时反代；4.青小蛙手机注册卡住，疑网络/人多致服务器撑不住，电脑成功并收到消息；5.一年后舍不舍得扔，可去论坛交流；6.文末称可降低准入门槛。 <div>
 <figure class="wp-block-image size-full"><img alt="赛博领鸡蛋：1年免费 .cv 顶级域名 23" class="wp-image-61496" src="https://www.appinn.com/wp-content/uploads/2026/12/E8B59BE58D9AE9A286E9B8A1E89B8B-.CV-E59F9FE5908DE9A696E5B9B40E58583.jpg" title="赛博领鸡蛋：1年免费 .cv 顶级域名 25" /></figure>
 
 
@@ -883,9 +1352,7 @@ Need no extra. Final.</think>.cv域名、ola.cv、HAXIN26、首年$0、长度≥
 <p><a href="https://www.appinn.com/eggs-1year-cv-domain/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/eggs-1year-cv-domain/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
 ]]></content:encoded>
 <pubDate>Fri, 11 Dec 2026 02:39:33 +0000</pubDate>
-<pubDate>Fri, 11 Dec 2026 02:39:33 +0000</pubDate>
 </item>
-
 <item>
 <title>中国城市制霸：点亮你去过的中国城市</title>
 <link>https://www.appinn.com/china-ex-city/</link>

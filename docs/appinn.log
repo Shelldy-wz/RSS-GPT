@@ -259,3 +259,18 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [赛博领鸡蛋：1年免费 .cv 顶级域名](https://www.appinn.com/eggs-1year-cv-domain/)
 append_entries: 4
 Finish: 2026-12-11 16:20:20.407598
+------------------------------------------------------
+Started: 2026-12-12 15:30:57.449898
+Existing_entries: 57
+Fetching from https://www.appinn.com/feed/
+Token length: 1614
+Summarized using deepseek-v4.1-flash-1017
+Append: [Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力](https://www.appinn.com/portable-markdown/)
+Token length: 687
+Summarized using deepseek-v4.1-flash-1017
+Append: [腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起](https://www.appinn.com/tencent-cloud-261212/)
+Token length: 577
+Summarized using deepseek-v4.1-flash-1017
+Append: [本周赛博领鸡蛋（12.11~12.17）：《碧海黑帆》《Horn》｜锁区](https://www.appinn.com/eggs-261211/)
+append_entries: 3
+Finish: 2026-12-12 15:31:43.602255

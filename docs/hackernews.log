@@ -686,3 +686,11 @@ Append: [Evangelion UI](https://www.ff.bio/ui/evangelion)
 Append: [IPLisp: A Lisp 1.5 written in IPL-V](https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp)
 append_entries: 20
 Finish: 2026-12-11 16:18:11.494305
+------------------------------------------------------
+Started: 2026-12-12 15:30:27.072734
+Existing_entries: 298
+Fetching from https://hnrss.org/frontpage
+Fetch error: HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<HTTPSConnection(host='hnrss.org', port=443) at 0x7fb9cdde7d90>, 'Connection to hnrss.org timed out. (connect timeout=30)'))
+Fetch failed from https://hnrss.org/frontpage
+append_entries: 0
+error when rendering xml, skip docs/hackernews
