@@ -414,3 +414,12 @@ Existing_entries: 122
 Fetching from https://www.seroundtable.com/index.rdf
 append_entries: 0
 Finish: 2026-12-12 15:30:26.368675
+------------------------------------------------------
+Started: 2026-12-13 14:17:30.956936
+Existing_entries: 122
+Fetching from https://www.seroundtable.com/index.rdf
+Token length: 237
+Summarized using deepseek-v4.1-flash-1017
+Append: [Google Drops Its Seasonal Holidays Doodle](https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html)
+append_entries: 1
+Finish: 2026-12-13 14:17:39.092360

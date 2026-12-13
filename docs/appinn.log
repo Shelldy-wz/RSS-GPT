@@ -274,3 +274,21 @@ Summarized using deepseek-v4.1-flash-1017
 Append: [本周赛博领鸡蛋（12.11~12.17）：《碧海黑帆》《Horn》｜锁区](https://www.appinn.com/eggs-261211/)
 append_entries: 3
 Finish: 2026-12-12 15:31:43.602255
+------------------------------------------------------
+Started: 2026-12-13 14:18:42.507856
+Existing_entries: 60
+Fetching from https://www.appinn.com/feed/
+Token length: 1958
+Summarized using deepseek-v4.1-flash-1017
+Append: [微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能](https://www.appinn.com/pwa-cross-site-install/)
+Token length: 904
+Summarized using deepseek-v4.1-flash-1017
+Append: [28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩](https://www.appinn.com/pal98-hd/)
+Token length: 912
+Summarized using deepseek-v4.1-flash-1017
+Append: [iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面](https://www.appinn.com/iterm2-3-7-10/)
+Token length: 2027
+Summarized using deepseek-v4.1-flash-1017
+Append: [Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞](https://www.appinn.com/strata-0-2-30/)
+append_entries: 4
+Finish: 2026-12-13 14:19:04.872311

@@ -5,12 +5,817 @@
 <link>https://www.appinn.com</link>
 
 <item>
+<title>微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能</title>
+<link>https://www.appinn.com/pwa-cross-site-install/</link>
+<guid>https://www.appinn.com/pwa-cross-site-install/</guid>
+<content:encoded><![CDATA[
+<div> @user 请用中文总结这篇文章，先提取出5个关键词，在同一行内输出，然后换行，用中文在200字内写一个包含所有要点的总结，按顺序分要点输出，并按照以下格式输出'<br><br>总结:'，<br>是HTML的换行符，输出时必须保留2个，并且必须在'总结:'二字之前。 Good.PWA Web Install API 跨站安装 Chrome Edge 158
+
+<br><br>总结:
+1. 微软2026年12月10日介绍与谷歌合作的Web Install API，桌面Chrome 158、Edge 158起支持第三方网站跨站发起PWA安装。
+2. PWA是可通过浏览器安装、独立窗口运行的网页应用，支持离线、通知等功能并随网站更新。
+3. 此前安装需访问目标网站并通过浏览器入口操作；现在可在当前网页直接点击按钮确认安装，无需跳转。
+4. HTML新增<install>元素，用manifest属性指定目标应用清单，安装须用户确认。
+5. 第三方PWA应用商店因此成为可能，但Android和iOS暂不支持跨站安装。 <div>
+<figure class="wp-block-image size-full"><img alt="Chrome 和 Edge 浏览器图标，以及网页应用从商店安装到独立窗口的示意图" class="wp-image-61590" src="https://www.appinn.com/wp-content/uploads/2026/12/pwa-cross-site-install-cover.jpg" title="微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能 1" /></figure>
+
+
+
+<p class="wp-block-paragraph">2026 年 12 月 10 日，微软发文介绍了与谷歌合作开发的 Web Install API。从桌面版 Chrome 158、Edge 158 开始，第三方网站也可以直接发起 PWA 应用的安装。</p>
+
+
+
+<p class="wp-block-paragraph">简单来说，以后任何网站都可以成为一个 PWA 应用商店。</p>
+
+
+
+<h2 class="wp-block-heading">什么是 PWA？</h2>
+
+
+
+<p class="wp-block-paragraph">PWA（Progressive Web App，渐进式 Web 应用）是一种可以通过浏览器安装、像普通软件一样打开的网页应用。</p>
+
+
+
+<p class="wp-block-paragraph">它不需要传统的 exe、dmg 安装包，通过浏览器就能完成安装。</p>
+
+
+
+<p class="wp-block-paragraph">安装后的 PWA 应用可以：</p>
+
+
+
+<ul class="wp-block-list">
+<li>拥有独立的应用图标和窗口</li>
+
+
+
+<li>从开始菜单、启动台等入口直接启动</li>
+
+
+
+<li>隐藏浏览器地址栏，像普通软件一样使用</li>
+
+
+
+<li>根据开发者的实现，支持离线使用、消息通知、后台同步等功能</li>
+
+
+
+<li>随网站更新，无需手动下载安装包</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">常见的 PWA 应用有哪些？</h2>
+
+
+
+<p class="wp-block-paragraph">以下是一些熟悉的网页应用，可以通过浏览器的常规安装入口体验独立窗口。</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>应用</th><th>用途</th><th>网址</th></tr></thead><tbody><tr><td>Photopea</td><td>在线图像编辑</td><td><a href="https://www.photopea.com/" rel="noopener" target="_blank">photopea.com</a></td></tr><tr><td>Squoosh</td><td>在线图片压缩</td><td><a href="https://squoosh.app/" rel="noopener" target="_blank">squoosh.app</a></td></tr><tr><td>Excalidraw</td><td>手绘风格白板</td><td><a href="https://excalidraw.com/" rel="noopener" target="_blank">excalidraw.com</a></td></tr><tr><td>Google Maps</td><td>在线地图</td><td><a href="https://maps.google.com/" rel="noopener" target="_blank">maps.google.com</a></td></tr><tr><td>StackEdit</td><td>Markdown 编辑器</td><td><a href="https://stackedit.io/" rel="noopener" target="_blank">stackedit.io</a></td></tr><tr><td>小众软件论坛</td><td>社区</td><td><a href="https://meta.appinn.net" rel="noopener" target="_blank">meta.appinn.net</a></td></tr><tr><td>批量版 Squoosh</td><td>批量图片压缩</td><td><a href="https://squoosh.appinn.com/" rel="noopener" target="_blank">squoosh.appinn.com</a></td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">以小众软件论坛为例，添加为 PWA 应用之后，会有一种这是一个 APP、软件的<strong>感觉</strong>。没错，就是视觉上的感觉，其他用起来没什么区别。但是如果是一个工具类 PWA 应用，是可以离线使用的，比如上面提到的<a href="https://squoosh.appinn.com/" rel="noopener" target="_blank">批量版 Squoosh</a>。</p>
+
+
+
+<h2 class="wp-block-heading">与此前有什么区别？</h2>
+
+
+
+<p class="wp-block-paragraph">实际上，Chrome 和 Edge 早在多年前就已经支持安装 PWA 应用了。</p>
+
+
+
+<p class="wp-block-paragraph">甚至 PWA 本身就是 Google 发起的。2015 年 6 月 15 日，时任 Google Chrome 工程师的 Alex Russell 在个人博客上介绍了他和设计师 Frances Berriman 共同提出并命名的概念，后来广为人知的名字就是 <strong>Progressive Web Apps（渐进式 Web 应用）</strong>。</p>
+
+
+
+<p class="wp-block-paragraph">此前，安装一个 PWA 应用，通常需要先访问它的官方网站，然后点击浏览器地址栏中的安装图标，或者通过浏览器菜单完成安装。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能 1" class="wp-image-61592" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-13-at-9.03.46-PM402x.avif" title="微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能 2" /></figure>
+
+
+
+<p class="wp-block-paragraph">开发者也可以通过 <code>beforeinstallprompt</code> 事件，在自己的网站上提供安装按钮，但受到浏览器触发条件的限制，也无法直接安装其他网站的 PWA。</p>
+
+
+
+<p class="wp-block-paragraph">这次新增的是由浏览器处理的跨站安装。读者在小众软件看到一款应用，可以留在这篇文章里发起安装。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>以前的安装流程</strong></p>
+
+
+
+<p class="wp-block-paragraph">在小众软件发现应用 → 打开应用官网 → 找到浏览器的安装入口 → 确认安装。</p>
+
+
+
+<p class="wp-block-paragraph"><strong>现在的安装流程</strong></p>
+
+
+
+<p class="wp-block-paragraph">在小众软件发现应用 → 点文章里的安装按钮 → 在浏览器弹窗中确认。整个过程无需离开当前网页。</p>
+
+
+
+<figure class="wp-block-table"><table><thead><tr><th>功能</th><th>此前</th><th>现在</th></tr></thead><tbody><tr><td>安装当前网站的 PWA</td><td>支持</td><td>支持</td></tr><tr><td>自定义安装按钮</td><td>有条件支持</td><td>支持</td></tr><tr><td>浏览器原生网页安装按钮</td><td>不支持</td><td>支持</td></tr><tr><td>直接安装其他网站的 PWA</td><td>不支持</td><td>支持</td></tr><tr><td>第三方网站集中提供安装服务</td><td>不支持原生跨站安装</td><td>支持</td></tr><tr><td>静默安装</td><td>不支持</td><td>不支持</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading">HTML 新增了一个标签</h2>
+
+
+
+<p class="wp-block-paragraph">支持这一功能的浏览器可以把 HTML 的 <code>&lt;install&gt;</code> 元素显示成原生安装按钮。网页用 <code>manifest</code> 属性指定目标应用的清单文件。</p>
+
+
+
+<pre class="wp-block-code"><code>&lt;install manifest="https://example.com/manifest.webmanifest"&gt;&lt;/install&gt;</code></pre>
+
+
+
+<p class="wp-block-paragraph">目标应用须符合 PWA 安装条件。上面的写法假设清单里已有 <code>id</code>。如果没有，页面还要用 <code>manifestId</code> 指定与应用相符的 ID。安装提示由浏览器提供，须经用户确认。</p>
+
+
+
+<h2 class="wp-block-heading">第三方 PWA 应用商店成为可能</h2>
+
+
+
+<p class="wp-block-paragraph">应该，会出现一波 PWA 应用商店吧，</p>
+
+
+
+<p class="wp-block-paragraph">以前，第三方 PWA 应用目录更多承担的是发现和导航功能。用户找到喜欢的应用之后，还需要跳转到官方网站进行安装。</p>
+
+
+
+<p class="wp-block-paragraph">现在，第三方网站可以同时承担软件发现、介绍、推荐和安装的功能。</p>
+
+
+
+<p class="wp-block-paragraph">微软做了一个 <a href="https://microsoftedge.github.io/Demos/pwa-store/" rel="noopener" target="_blank">Contoso 应用商店演示</a>，可以用支持此功能的浏览器体验跨站安装。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="微软 Contoso 网页应用商店与 Edge 的 PWAmp 安装确认弹窗" class="wp-image-61589" src="https://www.appinn.com/wp-content/uploads/2026/12/pwa-contoso-install-demo.avif" title="微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能 3" /></figure>
+
+
+
+<h2 class="wp-block-heading">哪些浏览器支持？</h2>
+
+
+
+<p class="wp-block-paragraph">Chrome 和 Edge 从 158 版起默认支持这项功能，覆盖 Windows、macOS、Linux 和 ChromeOS。Chrome 158 于 11 月 17 日进入桌面稳定版，Edge 158 于 11 月 19 日发布。微软在 12 月 10 日的文章中介绍了这一功能。</p>
+
+
+
+<p class="wp-block-paragraph">Android 和 iOS 虽然早已支持安装 PWA，但暂时还不支持这次新增的跨站安装功能。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/pwa-cross-site-install/</p>
+
+
+
+<p class="wp-block-paragraph">相关资料：</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/" rel="noopener" target="_blank">微软 Edge 官方公告</a></li>
+
+
+
+<li><a href="https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html" rel="noopener" target="_blank">Chrome 158 发布日志</a></li>
+
+
+
+<li><a href="https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/158" rel="noopener" target="_blank">Edge 158 发布说明</a></li>
+
+
+
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/install" rel="noopener" target="_blank">MDN 的 install 元素文档</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">PWA 曾经是上个时代的开发者，为了对抗 APP 时代而作出的一些尝试，可惜并没有能够阻挡 APP 成为新的霸主。</p>
+<p><a href="https://www.appinn.com/pwa-cross-site-install/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/pwa-cross-site-install/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
+]]></content:encoded>
+<pubDate>Sun, 13 Dec 2026 13:17:29 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 13:17:29 +0000</pubDate>
+</item>
+<item>
+<title>28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩</title>
+<link>https://www.appinn.com/pal98-hd/</link>
+<guid>https://www.appinn.com/pal98-hd/</guid>
+<content:encoded><![CDATA[
+<div> > <div>
+<p class="wp-block-paragraph">一位独立开发者基于开源游戏引擎 SDLPal，推出了《<strong>仙剑奇侠传 98 柔情版</strong>》的第三方高清重制版，对游戏地图、人物、过场动画、仙术特效进行了大规模高清化改造，并提供了完整的游戏资源，支持 iOS、Android、macOS 和原生鸿蒙系统。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩 2" class="wp-image-61584" src="https://www.appinn.com/wp-content/uploads/2026/12/E4BB99E58991E5A587E4BEA0E4BCA0E9AB98E6B885E9878DE588B6E5AFB9E6AF94.jpg" title="28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩 4" /></figure>
+
+
+
+<p class="wp-block-paragraph">感谢 暮光红叶 同学的推荐。</p>
+
+
+
+<h2 class="wp-block-heading">还是当年的仙剑</h2>
+
+
+
+<p class="wp-block-paragraph">这个名为 <strong>PAL98 HD</strong> 的项目，保留了原版游戏的剧情、数值、地图布局以及游戏难度，主要在画面和操作体验上下功夫。</p>
+
+
+
+<p class="wp-block-paragraph">高清重制涉及：</p>
+
+
+
+<ul class="wp-block-list">
+<li>5,407 帧过场动画</li>
+
+
+
+<li>223 张游戏地图</li>
+
+
+
+<li>6,160 张人物、怪物及物件素材</li>
+
+
+
+<li>837 帧仙术特效、100 个法术动效</li>
+
+
+
+<li>全新的对话、菜单和战斗界面</li>
+
+
+
+<li>60 FPS 平滑移动</li>
+
+
+
+<li>适配移动设备的触屏操作</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">如果你觉得高清画面少了点当年的味道，还可以随时一键切换回原版画面，不影响游戏进度和存档。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩 3" class="wp-image-61585" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-13-at-4.55.32-PM402x.avif" title="28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩 5" /></figure>
+
+
+
+<h2 class="wp-block-heading">还自带金手指</h2>
+
+
+
+<p class="wp-block-paragraph">考虑到当年玩仙剑的那批玩家，如今可能已经没有那么多时间走迷宫、打怪升级了，这个版本还内置了金手指：</p>
+
+
+
+<ul class="wp-block-list">
+<li>无敌</li>
+
+
+
+<li>一击必杀</li>
+
+
+
+<li>三倍经验</li>
+
+
+
+<li>穿墙</li>
+
+
+
+<li>怪物不追击</li>
+
+
+
+<li>学会全部仙术</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">可以单纯地重温一遍剧情，再见见李逍遥、赵灵儿、林月如、阿奴。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩 4" class="wp-image-61586" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-13-at-4.57.25-PM402x.avif" title="28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩 6" /></figure>
+
+
+
+<h2 class="wp-block-heading">自带完整游戏资源</h2>
+
+
+
+<p class="wp-block-paragraph">与不少需要玩家自行寻找原版游戏文件的开源游戏引擎不同，PAL98 HD 直接提供了完整的游戏资源包，大小为 1.89GB。</p>
+
+
+
+<p class="wp-block-paragraph">游戏程序本身只有几十 MB，支持：</p>
+
+
+
+<ul class="wp-block-list">
+<li>iPhone、iPad（需要自签名安装）</li>
+
+
+
+<li>macOS（Apple Silicon）</li>
+
+
+
+<li>Android（Android 12 及以上）</li>
+
+
+
+<li>原生鸿蒙（HarmonyOS 5.0.4 及以上）</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">四个平台共用同一份游戏资源包，首次运行时导入即可，后续更新游戏程序也不需要重新下载资源。</p>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://xj.pinrule.com/" rel="noopener" target="_blank">官网</a></li>
+
+
+
+<li><a href="https://github.com/jhaizhou-ops/pal98-hd" rel="noopener" target="_blank">GitHub</a></li>
+
+
+
+<li>资源下载（<a href="https://pan.baidu.com/s/1S-99_DlDBgi5h1TWd3EiBQ?pwd=275k" rel="noopener" target="_blank">百度</a>、<a href="https://pan.quark.cn/s/3b3cfb2ea7d8" rel="noopener" target="_blank">夸克</a>）</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">注意：PAL98 HD 是一个第三方重制项目，免费下载，其游戏引擎基于 SDLPal 二次开发，以 GPL-3.0 协议开源。</p>
+
+
+
+<p class="wp-block-paragraph">从 1998 年到 2026 年，已经过去了 28 年。不知道现在重新打开仙剑，还有多少人能不看攻略走出当年的迷宫。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/pal98-hd/</p>
+<p><a href="https://www.appinn.com/pal98-hd/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/pal98-hd/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
+]]></content:encoded>
+<pubDate>Sun, 13 Dec 2026 09:06:00 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 09:06:00 +0000</pubDate>
+</item>
+<item>
+<title>iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面</title>
+<link>https://www.appinn.com/iterm2-3-7-10/</link>
+<guid>https://www.appinn.com/iterm2-3-7-10/</guid>
+<content:encoded><![CDATA[
+<div> # 关键词
+iTerm2、丰富标签页、垂直标签页、设置界面、AI编程工具
+
+<br><br>总结:
+1. iTerm2 于12月11日发布 3.7.10 正式版及 3.7.11 Beta 1，免费开源，支持 macOS 13 及以上。
+2. 新增“丰富标签页”，可显示标签名称、工作目录、正在运行的程序及工作状态，尤其方便同时运行多个 Claude Code。
+3. 开启丰富标签页后建议将标签页移到左侧；新垂直标签页支持搜索名称与工作目录，并可按自定义、任务状态、工作目录分类。
+4. 3.7.11 Beta 1 重新设计了设置界面，采用类似 macOS 系统设置的侧边栏布局，带搜索框及前进后退按钮。
+5. 设置仍较复杂，可在设置中开启 Beta 体验新界面。 <div>
+<p class="wp-block-paragraph">macOS 下著名的免费、开源<a href="https://www.appinn.com/terminal-tty-and-shell/">终端</a>工具 <strong>iTerm2</strong> 在 12 月 11 日发布了 3.7.10 正式版，以及同期的 3.7.11 Beta 1 测试版。</p>
+
+
+
+<p class="wp-block-paragraph">青小蛙更新之后，感受最明显的是三个变化：标签页可以显示更多信息（但是太大了）、垂直标签页支持搜索和分类，以及全新的设置界面。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面 5" class="wp-image-61577" src="https://www.appinn.com/wp-content/uploads/2026/12/iTerm2-E69BB4E696B0-E69BB4E4B8B0E5AF8CE79A84E6A087E7ADBEE9A1B5.jpg" title="iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面 7" /></figure>
+
+
+
+<h2 class="wp-block-heading">丰富标签页（Rich Tabs）</h2>
+
+
+
+<p class="wp-block-paragraph">新版 iTerm2 新增了一个名为「丰富标签页」的功能，可以在标签页中显示多行信息，包括：</p>
+
+
+
+<ul class="wp-block-list">
+<li>标签页名称</li>
+
+
+
+<li>当前工作目录</li>
+
+
+
+<li>正在运行的程序</li>
+
+
+
+<li>程序的工作状态</li>
+</ul>
+
+
+
+<figure class="wp-block-image size-full"><img alt="iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面 6" class="wp-image-61578" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-13-at-3.55.15-PM402x.avif" title="iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面 8" /></figure>
+
+
+
+<p class="wp-block-paragraph">此前 iTerm2 就已经支持显示 Claude Code 的工作状态了，而这次则进一步丰富了标签页的信息展示方式。</p>
+
+
+
+<p class="wp-block-paragraph">比如同时运行多个 Claude Code，可以直接在标签页上看到它们分别在哪个项目目录工作、正在运行什么程序，以及是否在等待你的操作。</p>
+
+
+
+<p class="wp-block-paragraph">在「设置 > 配置文件 > 窗口和标签页」中的<code>显示丰富标签页内容</code>，可以开启这个功能，并选择需要显示的信息：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面 7" class="wp-image-61579" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-13-at-4.12.19-PM402x.avif" title="iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面 9" /></figure>
+
+
+
+<h2 class="wp-block-heading">新垂直标签页</h2>
+
+
+
+<p class="wp-block-paragraph">iTerm2 会在开启丰富标签页之后，建议你将标签页移动到窗口左侧。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面 8" class="wp-image-61580" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-13-at-2.18.44-PM402x.avif" title="iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面 10" /></figure>
+
+
+
+<p class="wp-block-paragraph">除了能够完整地显示多行信息，新版垂直标签页还在顶部增加了搜索框，以及分类按钮。</p>
+
+
+
+<p class="wp-block-paragraph">你可以搜索标签页名称、工作目录等信息，也可以按照以下方式排列标签页：</p>
+
+
+
+<ul class="wp-block-list">
+<li>自定义顺序</li>
+
+
+
+<li>按照任务状态分类</li>
+
+
+
+<li>按照工作目录分类</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">有点像浏览器的垂直标签页，不过这里管理的是一个个正在运行的终端任务。</p>
+
+
+
+<p class="wp-block-paragraph">尤其是同时使用多个 AI 编程工具的时候，按照任务状态分类，就能很方便地找到那些需要你介入的任务。</p>
+
+
+
+<h2 class="wp-block-heading">全新的设置界面（iTerm2 3.7.11 beta）</h2>
+
+
+
+<p class="wp-block-paragraph">另外，在最新的 iTerm2 3.7.11 Beta 1 测试版中，设置界面也被重新设计了。</p>
+
+
+
+<p class="wp-block-paragraph">采用了类似 macOS 系统设置的侧边栏布局，左侧是功能分类，右侧是具体设置，顶部还有搜索框、前进和后退按钮。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面 9" class="wp-image-61581" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-13-at-2.19.38-PM402x.avif" title="iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面 11" /></figure>
+
+
+
+<p class="wp-block-paragraph">虽然做了分类，但还是太复杂 <img alt="😂" class="wp-smiley" src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png" style="height: 1em;" /></p>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://iterm2.com/" rel="noopener" target="_blank">官网</a></li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">iTerm2 免费、开源，新版本支持 macOS 13 及以上系统。可以在设置中打开 Beta。</p>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：https://www.appinn.com/iterm2-3-7-10/</p>
+<p><a href="https://www.appinn.com/iterm2-3-7-10/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/iterm2-3-7-10/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
+]]></content:encoded>
+<pubDate>Sun, 13 Dec 2026 08:16:25 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 08:16:25 +0000</pubDate>
+</item>
+<item>
+<title>Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞</title>
+<link>https://www.appinn.com/strata-0-2-30/</link>
+<guid>https://www.appinn.com/strata-0-2-30/</guid>
+<content:encoded><![CDATA[
+<div> 
+ <div>
+<p class="wp-block-paragraph">青小蛙在今天 Strata 0.2.30 更新后，准备试试 Qwen4-35B-A3B 的新量化模型时，突然发现下载地址居然变成了 <code>cdn-lfs-cn-1.modelscope.cn</code>，并且多线程下载，速度直接跑满带宽，起飞啦。@<a href="https://www.appinn.com/strata-0-2-30/">Appinn</a></p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞 10" class="wp-image-61568" src="https://www.appinn.com/wp-content/uploads/2026/12/Strata-E69BB4E696B0-E694AFE68C81-ModelScope.jpg" title="Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞 12" /></figure>
+
+
+
+<p class="wp-block-paragraph">好家伙，Strata 已经支持魔搭社区（ModelScope）国内下载源了，而且默认就能自动选择，无需额外配置。</p>
+
+
+
+<p class="wp-block-paragraph">要知道以前尝试新模型最大的心结，除了硬盘不够，就是下载太麻烦了。尤其 Strata 这种对第三方下载的模型，动不动使脸色不识别的工具来说，从应用本身下载，是最方便的。</p>
+
+
+
+<h2 class="wp-block-heading">Strata 是什么？</h2>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.appinn.com/tag/strata/">Strata</a> 是一款免费、开源的本地大模型运行工具，支持 Windows、macOS 和 Linux，可以0配置，最低 6GB 显存的普通电脑运行本地大模型。</p>
+
+
+
+<p class="wp-block-paragraph">它的最大特点是能够在有限的显存下运行更大的模型，并通过专门优化的推理引擎，提高模型的输出速度。</p>
+
+
+
+<p class="wp-block-paragraph">此前青小蛙已经多次介绍过 Strata。</p>
+
+
+
+<h2 class="wp-block-heading">自动选择国内下载源</h2>
+
+
+
+<p class="wp-block-paragraph">Strata 现在提供了三种模型下载方式：</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Automatic</strong>：自动测速，选择更快的下载源（默认）</li>
+
+
+
+<li><strong>Hugging Face</strong>：使用 Hugging Face 下载源</li>
+
+
+
+<li><strong>ModelScope</strong>：优先使用魔搭国内下载源</li>
+</ul>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞 11" class="wp-image-61569" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-13-at-3.01.26-PM402x.avif" title="Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞 13" /></figure>
+
+
+
+<p class="wp-block-paragraph">在默认设置下，Strata 会在下载前花几秒钟对两个下载源进行测速，自动选择速度更快的一个。如果下载过程中遇到连接失败或者速度过慢，还会自动切换。</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img alt="Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞 12" class="wp-image-61567" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-13-at-2.50.15-PM402x.avif" style="width: 582px; height: auto;" title="Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞 14" /></figure>
+
+
+
+<p class="wp-block-paragraph">青小蛙并不知道具体哪个版本添加了这个功能，从上次 Qwen4 发布就没下过新模型了，今天测试的是 Qwen4-35B-A3B UD-Q4_K_XL。</p>
+
+
+
+<h2 class="wp-block-heading">下载功能也全面升级了</h2>
+
+
+
+<p class="wp-block-paragraph">除了增加国内下载源，Strata 近期还重写了整个模型下载服务，支持：</p>
+
+
+
+<ul class="wp-block-list">
+<li>后台下载与下载队列</li>
+
+
+
+<li>实时下载速度、剩余时间</li>
+
+
+
+<li>断点续传</li>
+
+
+
+<li>大文件分块下载</li>
+
+
+
+<li>慢速连接自动重试</li>
+
+
+
+<li>下载完成后自动校验文件</li>
+
+
+
+<li>导入已经下载到本地的模型文件</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">对于一个几十 GB 的模型，终于不用担心下载到一半失败后重新开始了。</p>
+
+
+
+<h2 class="wp-block-heading"><strong>Strata 0.2.30 还有哪些更新？</strong></h2>
+
+
+
+<h3 class="wp-block-heading"><strong>Qwen4-35B-A3B 模型升级至 v3</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Compact 和 Balanced 两个版本均迎来了新的模型文件：</p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>模型</th><th>v3 体积</th></tr><tr><td>Compact</td><td>15.3 GB</td></tr><tr><td>Balanced</td><td>24.9 GB</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">已经下载 v2 的用户，可以自行选择是否升级。Strata 会在新模型下载完成并通过校验后，才删除旧模型，下载中断也不会影响旧模型的正常使用。</p>
+
+
+
+<h3 class="wp-block-heading"><strong>显存不足时，自动切换推理引擎</strong></h3>
+
+
+
+<p class="wp-block-paragraph">由于 v3 模型体积有所增加，当 NVIDIA 或部分 Intel 显卡无法完整容纳模型时，Strata 会自动切换至主推理引擎，将专家权重放在内存中，其余部分放在显存中，以提高推理效率。</p>
+
+
+
+<p class="wp-block-paragraph">官方在 RTX 5070 12GB 上测试，相比旧模型和旧引擎组合，提示词处理速度提升至原来的 2～2.2 倍。</p>
+
+
+
+<p class="wp-block-paragraph">不过 AMD 显卡暂时继续使用原有的 q4-lite 引擎，升级 v3 后反而可能变慢。</p>
+
+
+
+<h2 class="wp-block-heading"><strong>推理引擎升级</strong></h2>
+
+
+
+<p class="wp-block-paragraph">随着支持的模型增多，Strata 的推理引擎版本也分为了好几个，并且有不同的版本：</p>
+
+
+
+<figure class="wp-block-table"><table><tbody><tr><th>模型</th><th>推理引擎</th><th>引擎版本</th></tr><tr><td>Qwen4-35B-A3B</td><td><code>strata-q4-lite</code></td><td><strong>0.1.79</strong></td></tr><tr><td>Qwen3.8-Flash-Next</td><td><code>strata-engine</code></td><td>0.1.73</td></tr><tr><td>Qwen3.6-35B-A3B</td><td><code>strata-engine</code></td><td>0.1.73</td></tr><tr><td>Ornith-1.5-35B-A3B</td><td><code>strata-engine</code></td><td>0.1.73</td></tr><tr><td>Inkling-2-Mini</td><td><code>strata-inkling</code></td><td>0.1.73</td></tr><tr><td>Ling-3.2-Air</td><td><code>strata-ling32</code></td><td>0.1.73</td></tr><tr><td>Tencent Hy4-Flash</td><td><code>strata-hy4</code></td><td>0.1.67</td></tr><tr><td>DeepSeek-V4.1-Flash</td><td><code>strata-dsv41</code></td><td>0.1.59</td></tr></tbody></table></figure>
+
+
+
+<p class="wp-block-paragraph">不过额外需要需要，不一定最新的引擎就是最快的。青小蛙在使用 Qwen3.8-Flash-Next 时，最快的是 0.1.58，此后的版本一直没有达到巅峰。</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞 13" class="wp-image-61570" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-13-at-3.06.53-PM402x.avif" title="Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞 15" /></figure>
+
+
+
+<p class="wp-block-paragraph">青小蛙会每次更新使用 <a href="https://llm-bench.io/benchmark-client" rel="noopener" target="_blank">llm-bench</a> 测试一次，用来对比质量和速度。</p>
+
+
+
+<p class="wp-block-paragraph">另外还包括：</p>
+
+
+
+<ul class="wp-block-list">
+<li>Intel Arc Pro B70 支持双卡张量并行推理。</li>
+
+
+
+<li>修复部分 AMD 显卡启动模型时的显存错误。</li>
+
+
+
+<li>修复 Strata 意外退出后无法正常更新的问题。</li>
+
+
+
+<li>多项图形界面和终端界面改进。</li>
+</ul>
+
+
+
+<h2 class="wp-block-heading">获取</h2>
+
+
+
+<p class="wp-block-paragraph">实际上，国内下载源功能从 12 月 5 日发布的 Strata 0.2.28 就已经开始支持，0.2.29 增加了图形界面的下载源设置，目前最新版本为 0.2.30。</p>
+
+
+
+<p class="wp-block-paragraph">已经安装 Strata 的同学，直接在软件内更新即可。</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://github.com/Niko1221/Strata" rel="noopener" target="_blank">GitHub</a></li>
+
+
+
+<li><a href="https://d.appinn.com/strata/" rel="noopener" target="_blank">搬运</a>（已更新至最新客户端和引擎）</li>
+</ul>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="wp-block-paragraph">原文：<a href="https://www.appinn.com/strata-0-2-30/">https://www.appinn.com/strata-0-2-30/</a></p>
+
+
+
+<p class="wp-block-paragraph">不过，当前的新下载功能可能有 bug，青小蛙每次加载模型时，都会出现下载界面，并卡很久，也不知道在干什么&#8230;</p>
+
+
+
+<blockquote class="wp-block-quote is-style-appinn-info is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">5分钟以后更新</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">虽然，但是，我也不想&#8230;结果很尴尬：</p>
+
+
+
+<figure class="wp-block-image size-full"><img alt="Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞 14" class="wp-image-59041" height="626" src="https://www.appinn.com/wp-content/uploads/2026/12/screenshot-2026-12-13-at-3.29.57-PM@2x.avif" title="Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞 16" width="1522" /></figure>
+<p><a href="https://www.appinn.com/strata-0-2-30/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/strata-0-2-30/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
+]]></content:encoded>
+<pubDate>Sun, 13 Dec 2026 07:19:24 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 07:19:24 +0000</pubDate>
+</item>
+
+<item>
 <title>Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力</title>
 <link>https://www.appinn.com/portable-markdown/</link>
 <guid>https://www.appinn.com/portable-markdown/</guid>
 <content:encoded><![CDATA[
 <div> 关键词：Portable Markdown、纯文本、排版、AI、开源
-<br><br>总结: 1. PMD是UTF-8纯文本格式，可存正文、图片、字体、样式、布局、表单、公式和签名。2. 针对Markdown图片易丢、显示不一、难精确排版，以及PDF难编辑、Word复杂。3. 它纯文本可改、内嵌资源、固定排版、支持表单公式和Git。4. 适合AI生成结构化文档，人类修改后导出PDF，AI读取无需还原结构。5. 已有规范、Rust实现pmd-rs（MIT）、转换导出、校验、表单计算、WASM阅读器及示例；但处早期，规范未1.0、中文字体需配置、缺成熟编辑器，用户规模待验证，未来可期。 <div>
+<br /><br />总结: 1. PMD是UTF-8纯文本格式，可存正文、图片、字体、样式、布局、表单、公式和签名。2. 针对Markdown图片易丢、显示不一、难精确排版，以及PDF难编辑、Word复杂。3. 它纯文本可改、内嵌资源、固定排版、支持表单公式和Git。4. 适合AI生成结构化文档，人类修改后导出PDF，AI读取无需还原结构。5. 已有规范、Rust实现pmd-rs（MIT）、转换导出、校验、表单计算、WASM阅读器及示例；但处早期，规范未1.0、中文字体需配置、缺成熟编辑器，用户规模待验证，未来可期。 <div>
 <p class="has-background wp-block-paragraph">Portable Markdown（简称 PMD）是一种新的开放文档格式，它试图将 Markdown 的简单易读、PDF 的精确排版，以及 Word 文档的可编辑性融为一体。@Appinn</p>
 
 
@@ -231,14 +1036,13 @@
 <p><a href="https://www.appinn.com/portable-markdown/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/portable-markdown/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
 ]]></content:encoded>
 <pubDate>Sat, 12 Dec 2026 14:28:26 +0000</pubDate>
-<pubDate>Sat, 12 Dec 2026 14:28:26 +0000</pubDate>
 </item>
 <item>
 <title>腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起</title>
 <link>https://www.appinn.com/tencent-cloud-261212/</link>
 <guid>https://www.appinn.com/tencent-cloud-261212/</guid>
 <content:encoded><![CDATA[
-<div> 腾讯云12.12、.xyz域名免费、轻量服务器58元/年、同价续费、蹲点抢购<br><br>总结: 1.腾讯云12.12秒杀狂欢，链接有返利，截止2026-12-31 23:59:59。2..xyz首年免费，适合年抛；6～9位纯数字10年不足100元，自定义需正价。3.轻量服务器58元/年起，可建站、Docker、RSS、定时任务、学Linux、内网穿透；4核8G12M 298元/年值得抢。4.部分需蹲点，多数可直接买，对象存储等按需。5.新购限1次且7配置选1；同价续费限1次，需未到期实例，自动续费/调配置不享。 <div>
+<div> 腾讯云12.12、.xyz域名免费、轻量服务器58元/年、同价续费、蹲点抢购<br /><br />总结: 1.腾讯云12.12秒杀狂欢，链接有返利，截止2026-12-31 23:59:59。2..xyz首年免费，适合年抛；6～9位纯数字10年不足100元，自定义需正价。3.轻量服务器58元/年起，可建站、Docker、RSS、定时任务、学Linux、内网穿透；4核8G12M 298元/年值得抢。4.部分需蹲点，多数可直接买，对象存储等按需。5.新购限1次且7配置选1；同价续费限1次，需未到期实例，自动续费/调配置不享。 <div>
 <p class="wp-block-paragraph">腾讯云开启了 12.12 秒杀狂欢活动，价格给力，<strong>.xyz 域名免费、轻量应用服务器 58 元/年起</strong>。部分产品需要蹲点抢购，大多数可以直接购买。</p>
 
 
@@ -375,14 +1179,13 @@
 <p><a href="https://www.appinn.com/tencent-cloud-261212/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/tencent-cloud-261212/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
 ]]></content:encoded>
 <pubDate>Sat, 12 Dec 2026 08:54:27 +0000</pubDate>
-<pubDate>Sat, 12 Dec 2026 08:54:27 +0000</pubDate>
 </item>
 <item>
 <title>本周赛博领鸡蛋（12.11~12.17）：《碧海黑帆》《Horn》｜锁区</title>
 <link>https://www.appinn.com/eggs-261211/</link>
 <guid>https://www.appinn.com/eggs-261211/</guid>
 <content:encoded><![CDATA[
-<div> Epic喜加一、碧海黑帆、Horn、锁区、Steam评价<br><br>总结: 1.本周Epic送2款：电脑端《碧海黑帆》豪华版，手机端《Horn》。2.均锁区：前者锁区，后者iOS版锁区。3.碧海黑帆是印度洋开放世界海盗动作RPG，可驾船配装海战、走位开火、组队世界事件；Steam总评褒贬不一（526篇54%），近期多半好评（43篇72%），2024-2-16电脑版，支持中文。4.Horn是触屏手势第三人称动作冒险，铁匠学徒Horn用剑、弩、号角打怪解谜；2012-8-16 iOS版，附Android与iOS锁区链接。5.赛博鸡蛋一般般，主要领不到。 <div>
+<div> Epic喜加一、碧海黑帆、Horn、锁区、Steam评价<br /><br />总结: 1.本周Epic送2款：电脑端《碧海黑帆》豪华版，手机端《Horn》。2.均锁区：前者锁区，后者iOS版锁区。3.碧海黑帆是印度洋开放世界海盗动作RPG，可驾船配装海战、走位开火、组队世界事件；Steam总评褒贬不一（526篇54%），近期多半好评（43篇72%），2024-2-16电脑版，支持中文。4.Horn是触屏手势第三人称动作冒险，铁匠学徒Horn用剑、弩、号角打怪解谜；2012-8-16 iOS版，附Android与iOS锁区链接。5.赛博鸡蛋一般般，主要领不到。 <div>
 <p class="wp-block-paragraph">本周<a href="https://www.appinn.com/tag/%e8%b5%9b%e5%8d%9a%e9%a2%86%e9%b8%a1%e8%9b%8b/">赛博领鸡蛋</a> Epic 送出 2 款游戏：电脑端可领取《碧海黑帆 / Skull and Bones Deluxe Edition》；手机端可领取《Horn》。</p>
 
 
@@ -473,9 +1276,7 @@
 <p><a href="https://www.appinn.com/eggs-261211/">[ 点击前往获取链接 ]</a></p><hr /><p><a href="https://www.appinn.com/copyright/?utm_source=feeds&amp;utm_medium=copyright&amp;utm_campaign=feeds" title="版权声明">&#169;</a>2026 青小蛙 for <a href="https://www.appinn.com/?utm_source=feeds&amp;utm_medium=appinn&amp;utm_campaign=feeds" title="本文来自小众软件">小众软件</a> | <a href="https://www.appinn.com/join-us/?utm_source=feeds&amp;utm_medium=joinus&amp;utm_campaign=feeds" title="加入小众软件">加入我们</a> | <a href="https://meta.appinn.net/c/faxian/?utm_source=feeds&amp;utm_medium=contribute&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="给小众软件投稿">投稿</a> | <a href="https://www.appinn.com/feeds-subscribe/?utm_source=feeds&amp;utm_medium=feedsubscribe&amp;utm_campaign=feeds" rel="noopener" target="_blank" title="可以分类订阅小众，Windows/MAC/游戏"><span style="color: red;">订阅指南</span></a><br /><a href="https://www.appinn.com/eggs-261211/#comments" title="to the comments">点击这里留言、和原作者一起评论</a></p>
 ]]></content:encoded>
 <pubDate>Sat, 12 Dec 2026 08:33:26 +0000</pubDate>
-<pubDate>Sat, 12 Dec 2026 08:33:26 +0000</pubDate>
 </item>
-
 <item>
 <title>26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版</title>
 <link>https://www.appinn.com/videoproc-26/</link>
